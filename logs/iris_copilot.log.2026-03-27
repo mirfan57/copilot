@@ -1,0 +1,2 @@
+2026-03-27 17:57:27 - root - INFO - Request: GET http://4.242.57.122/docs user_id=n/a
+2026-03-27 17:57:27 - root - INFO - Response: 200 user_id=n/a processing_time=0.0016s

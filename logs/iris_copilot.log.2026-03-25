@@ -1,0 +1,708 @@
+2026-03-25 01:46:57 - root - INFO - Request: GET http://4.242.57.122/redoc user_id=n/a
+2026-03-25 01:46:57 - root - INFO - Response: 200 user_id=n/a processing_time=0.0015s
+2026-03-25 01:46:58 - root - INFO - Request: GET http://4.242.57.122/redoc user_id=n/a
+2026-03-25 01:46:58 - root - INFO - Response: 200 user_id=n/a processing_time=0.0009s
+2026-03-25 01:47:09 - root - INFO - Request: GET http://4.242.57.122/redoc user_id=n/a
+2026-03-25 01:47:09 - root - INFO - Response: 200 user_id=n/a processing_time=0.0047s
+2026-03-25 01:47:12 - root - INFO - Request: GET http://4.242.57.122/redoc user_id=n/a
+2026-03-25 01:47:12 - root - INFO - Response: 200 user_id=n/a processing_time=0.0009s
+2026-03-25 01:47:12 - root - INFO - Request: GET http://4.242.57.122/redoc user_id=n/a
+2026-03-25 01:47:12 - root - INFO - Response: 200 user_id=n/a processing_time=0.0009s
+2026-03-25 01:47:13 - root - INFO - Request: GET http://4.242.57.122/redoc user_id=n/a
+2026-03-25 01:47:13 - root - INFO - Response: 200 user_id=n/a processing_time=0.0010s
+2026-03-25 07:09:42 - root - INFO - Request: POST http://iriscopilot.irisbusiness.com/api/v1/process-document-intelligence user_id=sharanya.balachandran@irisbusiness.com
+2026-03-25 07:09:42 - app.routers.document_processing - INFO - Document processing started with generated document_id: 7d694138-ef55-4a64-9677-51abffd39968, store_images: False, session_id: None
+2026-03-25 07:09:42 - app.routers.document_processing - INFO - Processing file: RF ENI - Enimoov AR DM 2024 Training_03-25-2026.docx with document_id: 7d694138-ef55-4a64-9677-51abffd39968
+2026-03-25 07:09:42 - app.core.auth - INFO - ✅ Azure credentials: USING ENVIRONMENT VARIABLES (.env)
+2026-03-25 07:09:42 - app.services.document_processor - INFO - Starting document processing pipeline for 7d694138-ef55-4a64-9677-51abffd39968
+2026-03-25 07:09:42 - app.services.token_tracker - INFO - Token tracking initialized for document: 7d694138-ef55-4a64-9677-51abffd39968
+2026-03-25 07:09:42 - app.services.document_processor - INFO - Processing mode: dual_input (DOCX: RF ENI - Enimoov AR DM 2024 Training_03-25-2026.docx, PDF: RF ENI - Enimoov AR DM 2024 Training_03-25-2026.pdf)
+2026-03-25 07:09:42 - app.services.document_processor - INFO - Created directory structure for 7d694138-ef55-4a64-9677-51abffd39968
+2026-03-25 07:09:43 - app.services.document_processor - INFO - Version for document_title=RF ENI - Enimoov AR DM 2024 Training 03-25-2026 (user_id=sharanya.balachandran@irisbusiness.com): max_ver=0 -> version=1
+2026-03-25 07:09:43 - app.services.document_processor - INFO - Wrote DOCX to temp for processing: /app/processed_docs/7d694138-ef55-4a64-9677-51abffd39968/temp/RF ENI - Enimoov AR DM 2024 Training_03-25-2026.docx
+2026-03-25 07:09:43 - app.services.document_processor - INFO - Wrote PDF to temp for processing: /app/processed_docs/7d694138-ef55-4a64-9677-51abffd39968/temp/RF ENI - Enimoov AR DM 2024 Training_03-25-2026.pdf
+2026-03-25 07:09:43 - app.services.document_processor - INFO - PDF detected, skipping conversion: RF ENI - Enimoov AR DM 2024 Training_03-25-2026.pdf
+2026-03-25 07:09:43 - app.services.document_processor - INFO - Using provided PDF for processing: /app/processed_docs/7d694138-ef55-4a64-9677-51abffd39968/temp/RF ENI - Enimoov AR DM 2024 Training_03-25-2026.pdf
+2026-03-25 07:09:43 - app.services.document_processor - INFO - PDF validation successful: 66 pages, 761354 bytes
+2026-03-25 07:09:43 - app.services.document_processor - INFO - Enhanced table extraction from DOCX to CSV: RF ENI - Enimoov AR DM 2024 Training_03-25-2026.docx
+2026-03-25 07:09:43 - app.services.enhanced_table_processor - INFO - Enhanced table extraction from DOCX: RF ENI - Enimoov AR DM 2024 Training_03-25-2026.docx
+2026-03-25 07:09:43 - app.services.enhanced_table_processor - INFO - No tables found in the document
+2026-03-25 07:09:43 - app.services.document_processor - INFO - Table extraction completed
+2026-03-25 07:09:43 - app.services.document_processor - INFO - Extracting text and high-fidelity images from PDF: RF ENI - Enimoov AR DM 2024 Training_03-25-2026.pdf
+2026-03-25 07:09:43 - app.services.document_processor - INFO - Processing 66 actual pages from PDF
+2026-03-25 07:09:43 - app.services.document_processor - INFO - PDF extraction completed: 66 pages processed, 0 real page images saved
+2026-03-25 07:09:43 - app.services.document_processor - INFO - Text/image extraction completed with stats: {'total_pages': 66, 'extracted_pages': 66, 'extracted_images': 0, 'source_format': 'pdf_high_fidelity'}
+2026-03-25 07:09:43 - app.services.document_processor - INFO - Extracting TOC from PDF: RF ENI - Enimoov AR DM 2024 Training_03-25-2026.pdf
+2026-03-25 07:09:43 - app.services.document_processor - INFO - No TOC found in PDF outline
+2026-03-25 07:09:44 - app.services.document_processor - INFO - TOC saved to /app/processed_docs/7d694138-ef55-4a64-9677-51abffd39968/original/toc.json
+2026-03-25 07:09:44 - app.services.document_processor - INFO - Starting intelligent section-aware document chunking
+2026-03-25 07:09:44 - app.services.document_processor - INFO - Empty TOC file, proceeding without section awareness
+2026-03-25 07:09:44 - app.services.document_processor - INFO - Loaded TOC with 0 sections for section-aware chunking
+2026-03-25 07:09:44 - app.services.document_processor - INFO - Using in-memory page contents for chunking (66 pages)
+2026-03-25 07:09:44 - app.services.document_processor - INFO - Section-aware chunking completed: 119 chunks from 64 pages - Table: 82, Semantic: 14, List: 0, Single: 1, Sections: 0
+2026-03-25 07:09:44 - app.services.document_processor - INFO - 📋 Ignored 2 pages due to quality issues
+2026-03-25 07:09:44 - app.services.document_processor - INFO - Chunking completed with stats: {'chunks_created': 119, 'pages_processed': 66, 'total_words': 32591, 'average_chunk_size': 273, 'chunk_type_stats': {'semantic_chunk': 14, 'table_chunk': 82, 'list_chunk': 0, 'single_chunk': 1, 'word_split_chunk': 22}, 'section_aware': True, 'toc_sections_used': 0}
+2026-03-25 07:09:44 - app.services.document_processor - INFO - Starting vector embedding processing for document 7d694138-ef55-4a64-9677-51abffd39968
+2026-03-25 07:09:44 - app.services.vector_service - INFO - Collection 'iris_doc_sharanya.balachandran@irisbusiness.com' already exists
+2026-03-25 07:09:46 - app.services.vector_service - INFO - Created payload indexes for collection: iris_doc_sharanya.balachandran@irisbusiness.com (including section_title, data_category, store, and is_priority indexes)
+2026-03-25 07:09:46 - app.services.vector_service - INFO - Deleted all points for document 7d694138-ef55-4a64-9677-51abffd39968
+2026-03-25 07:09:46 - app.services.document_processor - INFO - Cleaned up existing vectors for document 7d694138-ef55-4a64-9677-51abffd39968
+2026-03-25 07:09:46 - app.services.document_processor - INFO - Found 119 chunks to process
+2026-03-25 07:09:47 - app.services.vector_service - INFO - Created payload indexes for collection: iris_doc_sharanya.balachandran@irisbusiness.com (including section_title, data_category, store, and is_priority indexes)
+2026-03-25 07:09:55 - app.services.vector_service - INFO - Successfully upserted 119 points for document 7d694138-ef55-4a64-9677-51abffd39968 in 2 batches
+2026-03-25 07:09:55 - app.services.document_processor - INFO - Successfully created 119 embeddings for document 7d694138-ef55-4a64-9677-51abffd39968 in collection iris_doc_sharanya.balachandran@irisbusiness.com
+2026-03-25 07:09:55 - app.services.document_processor - INFO - Vector embedding processing completed with stats: {'embeddings_created': 119, 'chunks_processed': 119, 'document_title': 'RF ENI - Enimoov AR DM 2024 Training 03-25-2026', 'collection_name': 'iris_doc_sharanya.balachandran@irisbusiness.com', 'collection_stats': {'collection_name': 'iris_doc_sharanya.balachandran@irisbusiness.com', 'collection_exists': True, 'vectors_count': 6566, 'indexed_vectors_count': 0, 'points_count': 6566, 'segments_count': 6, 'config': {'vector_size': 384, 'distance': 'Cosine'}}, 'embedding_model': 'Snowflake/snowflake-arctic-embed-s', 'embedding_dimension': 384}
+2026-03-25 07:09:55 - app.services.document_processor - INFO - Starting table metadata extraction for document 7d694138-ef55-4a64-9677-51abffd39968
+2026-03-25 07:09:55 - app.services.document_processor - INFO - DOCX: /app/processed_docs/7d694138-ef55-4a64-9677-51abffd39968/temp/RF ENI - Enimoov AR DM 2024 Training_03-25-2026.docx, PDF: /app/processed_docs/7d694138-ef55-4a64-9677-51abffd39968/temp/RF ENI - Enimoov AR DM 2024 Training_03-25-2026.pdf
+2026-03-25 07:09:55 - app.services.table_matcher - INFO - Optimized Table Matcher initialized
+2026-03-25 07:09:55 - app.services.table_metadata_extractor - INFO - Table Metadata Extractor initialized
+2026-03-25 07:09:55 - app.services.document_processor - INFO - Table metadata extraction completed with stats: {'metadata_extracted': 0, 'tables_matched': 0, 'pdf_tables_detected': 0}
+2026-03-25 07:09:55 - app.services.document_processor - INFO - Starting table summarization processing for document 7d694138-ef55-4a64-9677-51abffd39968
+2026-03-25 07:09:55 - app.services.vector_service - INFO - Collection 'iris_tables_sharanya.balachandran@irisbusiness.com' already exists
+2026-03-25 07:09:57 - app.services.vector_service - INFO - Created payload indexes for collection: iris_tables_sharanya.balachandran@irisbusiness.com (including section_title, data_category, store, and is_priority indexes)
+2026-03-25 07:09:57 - app.services.document_processor - INFO - No table CSV files found - skipping table summarization
+2026-03-25 07:09:57 - app.services.document_processor - INFO - Table summarization completed with stats: {'tables_processed': 0, 'summaries_created': 0, 'batches_processed': 0, 'tables_skipped': 0}
+2026-03-25 07:09:57 - app.services.document_processor - INFO - Document processing completed - ready for semantic search queries
+2026-03-25 07:09:57 - app.services.token_tracker - INFO - Token usage saved to processed_docs/7d694138-ef55-4a64-9677-51abffd39968/token_usage.json
+2026-03-25 07:09:57 - app.services.collection_stats_service - WARNING - Table metadata file not found: /app/processed_docs/7d694138-ef55-4a64-9677-51abffd39968/table_metadata.json
+2026-03-25 07:09:57 - app.services.document_processor - INFO - Document processing completed successfully for 7d694138-ef55-4a64-9677-51abffd39968
+2026-03-25 07:09:57 - app.services.document_processor - INFO - Document metadata saved to /app/processed_docs/7d694138-ef55-4a64-9677-51abffd39968/metadata.json
+2026-03-25 07:09:57 - app.routers.document_processing - INFO - Document processing completed successfully for document_id: 7d694138-ef55-4a64-9677-51abffd39968
+2026-03-25 07:09:57 - root - INFO - Response: 200 user_id=sharanya.balachandran@irisbusiness.com processing_time=15.0434s
+2026-03-25 07:21:44 - root - INFO - Request: POST http://iriscopilot.irisbusiness.com/api/v1/process-document-intelligence user_id=sharanya.balachandran@irisbusiness.com
+2026-03-25 07:21:45 - app.routers.document_processing - INFO - Document processing started with generated document_id: 53da2064-787f-4322-adce-c6241b1a4a49, store_images: False, session_id: None
+2026-03-25 07:21:45 - app.routers.document_processing - INFO - Processing file: ENI - Enimoov AR DM 2024_03-25-2026.docx with document_id: 53da2064-787f-4322-adce-c6241b1a4a49
+2026-03-25 07:21:45 - app.core.auth - INFO - ✅ Azure credentials: USING ENVIRONMENT VARIABLES (.env)
+2026-03-25 07:21:45 - app.services.document_processor - INFO - Starting document processing pipeline for 53da2064-787f-4322-adce-c6241b1a4a49
+2026-03-25 07:21:45 - app.services.token_tracker - INFO - Token tracking initialized for document: 53da2064-787f-4322-adce-c6241b1a4a49
+2026-03-25 07:21:45 - app.services.document_processor - INFO - Processing mode: dual_input (DOCX: ENI - Enimoov AR DM 2024_03-25-2026.docx, PDF: ENI - Enimoov AR DM 2024_03-25-2026.pdf)
+2026-03-25 07:21:45 - app.services.document_processor - INFO - Created directory structure for 53da2064-787f-4322-adce-c6241b1a4a49
+2026-03-25 07:21:45 - app.services.document_processor - INFO - Version for document_title=ENI - Enimoov AR DM 2024 03-25-2026 (user_id=sharanya.balachandran@irisbusiness.com): max_ver=0 -> version=1
+2026-03-25 07:21:45 - app.services.document_processor - INFO - Wrote DOCX to temp for processing: /app/processed_docs/53da2064-787f-4322-adce-c6241b1a4a49/temp/ENI - Enimoov AR DM 2024_03-25-2026.docx
+2026-03-25 07:21:45 - app.services.document_processor - INFO - Wrote PDF to temp for processing: /app/processed_docs/53da2064-787f-4322-adce-c6241b1a4a49/temp/ENI - Enimoov AR DM 2024_03-25-2026.pdf
+2026-03-25 07:21:45 - app.services.document_processor - INFO - PDF detected, skipping conversion: ENI - Enimoov AR DM 2024_03-25-2026.pdf
+2026-03-25 07:21:45 - app.services.document_processor - INFO - Using provided PDF for processing: /app/processed_docs/53da2064-787f-4322-adce-c6241b1a4a49/temp/ENI - Enimoov AR DM 2024_03-25-2026.pdf
+2026-03-25 07:21:45 - app.services.document_processor - INFO - PDF validation successful: 66 pages, 752387 bytes
+2026-03-25 07:21:45 - app.services.document_processor - INFO - Enhanced table extraction from DOCX to CSV: ENI - Enimoov AR DM 2024_03-25-2026.docx
+2026-03-25 07:21:45 - app.services.enhanced_table_processor - INFO - Enhanced table extraction from DOCX: ENI - Enimoov AR DM 2024_03-25-2026.docx
+2026-03-25 07:21:45 - app.services.enhanced_table_processor - INFO - No tables found in the document
+2026-03-25 07:21:45 - app.services.document_processor - INFO - Table extraction completed
+2026-03-25 07:21:45 - app.services.document_processor - INFO - Extracting text and high-fidelity images from PDF: ENI - Enimoov AR DM 2024_03-25-2026.pdf
+2026-03-25 07:21:45 - app.services.document_processor - INFO - Processing 66 actual pages from PDF
+2026-03-25 07:21:46 - app.services.document_processor - INFO - PDF extraction completed: 66 pages processed, 0 real page images saved
+2026-03-25 07:21:46 - app.services.document_processor - INFO - Text/image extraction completed with stats: {'total_pages': 66, 'extracted_pages': 66, 'extracted_images': 0, 'source_format': 'pdf_high_fidelity'}
+2026-03-25 07:21:46 - app.services.document_processor - INFO - Extracting TOC from PDF: ENI - Enimoov AR DM 2024_03-25-2026.pdf
+2026-03-25 07:21:46 - app.services.document_processor - INFO - No TOC found in PDF outline
+2026-03-25 07:21:46 - app.services.document_processor - INFO - TOC saved to /app/processed_docs/53da2064-787f-4322-adce-c6241b1a4a49/original/toc.json
+2026-03-25 07:21:46 - app.services.document_processor - INFO - Starting intelligent section-aware document chunking
+2026-03-25 07:21:46 - app.services.document_processor - INFO - Empty TOC file, proceeding without section awareness
+2026-03-25 07:21:46 - app.services.document_processor - INFO - Loaded TOC with 0 sections for section-aware chunking
+2026-03-25 07:21:46 - app.services.document_processor - INFO - Using in-memory page contents for chunking (66 pages)
+2026-03-25 07:21:47 - app.services.document_processor - INFO - Section-aware chunking completed: 119 chunks from 64 pages - Table: 81, Semantic: 15, List: 0, Single: 1, Sections: 0
+2026-03-25 07:21:47 - app.services.document_processor - INFO - 📋 Ignored 2 pages due to quality issues
+2026-03-25 07:21:47 - app.services.document_processor - INFO - Chunking completed with stats: {'chunks_created': 119, 'pages_processed': 66, 'total_words': 32564, 'average_chunk_size': 273, 'chunk_type_stats': {'semantic_chunk': 15, 'table_chunk': 81, 'list_chunk': 0, 'single_chunk': 1, 'word_split_chunk': 22}, 'section_aware': True, 'toc_sections_used': 0}
+2026-03-25 07:21:47 - app.services.document_processor - INFO - Starting vector embedding processing for document 53da2064-787f-4322-adce-c6241b1a4a49
+2026-03-25 07:21:47 - app.services.vector_service - INFO - Collection 'iris_doc_sharanya.balachandran@irisbusiness.com' already exists
+2026-03-25 07:21:48 - app.services.vector_service - INFO - Created payload indexes for collection: iris_doc_sharanya.balachandran@irisbusiness.com (including section_title, data_category, store, and is_priority indexes)
+2026-03-25 07:21:48 - app.services.vector_service - INFO - Deleted all points for document 53da2064-787f-4322-adce-c6241b1a4a49
+2026-03-25 07:21:48 - app.services.document_processor - INFO - Cleaned up existing vectors for document 53da2064-787f-4322-adce-c6241b1a4a49
+2026-03-25 07:21:48 - app.services.document_processor - INFO - Found 119 chunks to process
+2026-03-25 07:21:50 - app.services.vector_service - INFO - Created payload indexes for collection: iris_doc_sharanya.balachandran@irisbusiness.com (including section_title, data_category, store, and is_priority indexes)
+2026-03-25 07:21:58 - app.services.vector_service - INFO - Successfully upserted 119 points for document 53da2064-787f-4322-adce-c6241b1a4a49 in 2 batches
+2026-03-25 07:21:58 - app.services.document_processor - INFO - Successfully created 119 embeddings for document 53da2064-787f-4322-adce-c6241b1a4a49 in collection iris_doc_sharanya.balachandran@irisbusiness.com
+2026-03-25 07:21:58 - app.services.document_processor - INFO - Vector embedding processing completed with stats: {'embeddings_created': 119, 'chunks_processed': 119, 'document_title': 'ENI - Enimoov AR DM 2024 03-25-2026', 'collection_name': 'iris_doc_sharanya.balachandran@irisbusiness.com', 'collection_stats': {'collection_name': 'iris_doc_sharanya.balachandran@irisbusiness.com', 'collection_exists': True, 'vectors_count': 6685, 'indexed_vectors_count': 0, 'points_count': 6685, 'segments_count': 6, 'config': {'vector_size': 384, 'distance': 'Cosine'}}, 'embedding_model': 'Snowflake/snowflake-arctic-embed-s', 'embedding_dimension': 384}
+2026-03-25 07:21:58 - app.services.document_processor - INFO - Starting table metadata extraction for document 53da2064-787f-4322-adce-c6241b1a4a49
+2026-03-25 07:21:58 - app.services.document_processor - INFO - DOCX: /app/processed_docs/53da2064-787f-4322-adce-c6241b1a4a49/temp/ENI - Enimoov AR DM 2024_03-25-2026.docx, PDF: /app/processed_docs/53da2064-787f-4322-adce-c6241b1a4a49/temp/ENI - Enimoov AR DM 2024_03-25-2026.pdf
+2026-03-25 07:21:58 - app.services.table_matcher - INFO - Optimized Table Matcher initialized
+2026-03-25 07:21:58 - app.services.table_metadata_extractor - INFO - Table Metadata Extractor initialized
+2026-03-25 07:21:58 - app.services.document_processor - INFO - Table metadata extraction completed with stats: {'metadata_extracted': 0, 'tables_matched': 0, 'pdf_tables_detected': 0}
+2026-03-25 07:21:58 - app.services.document_processor - INFO - Starting table summarization processing for document 53da2064-787f-4322-adce-c6241b1a4a49
+2026-03-25 07:21:58 - app.services.vector_service - INFO - Collection 'iris_tables_sharanya.balachandran@irisbusiness.com' already exists
+2026-03-25 07:21:59 - app.services.vector_service - INFO - Created payload indexes for collection: iris_tables_sharanya.balachandran@irisbusiness.com (including section_title, data_category, store, and is_priority indexes)
+2026-03-25 07:21:59 - app.services.document_processor - INFO - No table CSV files found - skipping table summarization
+2026-03-25 07:21:59 - app.services.document_processor - INFO - Table summarization completed with stats: {'tables_processed': 0, 'summaries_created': 0, 'batches_processed': 0, 'tables_skipped': 0}
+2026-03-25 07:21:59 - app.services.document_processor - INFO - Document processing completed - ready for semantic search queries
+2026-03-25 07:21:59 - app.services.token_tracker - INFO - Token usage saved to processed_docs/53da2064-787f-4322-adce-c6241b1a4a49/token_usage.json
+2026-03-25 07:21:59 - app.services.collection_stats_service - WARNING - Table metadata file not found: /app/processed_docs/53da2064-787f-4322-adce-c6241b1a4a49/table_metadata.json
+2026-03-25 07:21:59 - app.services.document_processor - INFO - Document processing completed successfully for 53da2064-787f-4322-adce-c6241b1a4a49
+2026-03-25 07:21:59 - app.services.document_processor - INFO - Document metadata saved to /app/processed_docs/53da2064-787f-4322-adce-c6241b1a4a49/metadata.json
+2026-03-25 07:21:59 - app.routers.document_processing - INFO - Document processing completed successfully for document_id: 53da2064-787f-4322-adce-c6241b1a4a49
+2026-03-25 07:21:59 - root - INFO - Response: 200 user_id=sharanya.balachandran@irisbusiness.com processing_time=15.2197s
+2026-03-25 07:22:05 - root - INFO - Request: POST http://iriscopilot.irisbusiness.com/api/v1/query/document user_id=sharanya.balachandran@irisbusiness.com
+2026-03-25 07:22:05 - app.routers.query - INFO - Received query request for document 53da2064-787f-4322-adce-c6241b1a4a49, conversation_id: None, enable_reranking: None
+2026-03-25 07:22:05 - app.routers.query - INFO - Generated new conversation_id: 8a9cb765-40d2-46b9-8b09-de0b3e4a9d1e
+2026-03-25 07:22:06 - app.services.database - INFO - No conversation history found for document 53da2064-787f-4322-adce-c6241b1a4a49, conversation 8a9cb765-40d2-46b9-8b09-de0b3e4a9d1e
+2026-03-25 07:22:06 - app.core.auth - INFO - ✅ Azure credentials: USING ENVIRONMENT VARIABLES (.env)
+2026-03-25 07:22:06 - app.services.chatbot - INFO - Processing query for document 53da2064-787f-4322-adce-c6241b1a4a49: What is the Costs for raw materials, supplies, consumables
+2026-03-25 07:22:06 - app.services.token_tracker - INFO - Token tracking initialized for document: 53da2064-787f-4322-adce-c6241b1a4a49
+2026-03-25 07:22:06 - app.services.chatbot - INFO - Starting new conversation - adding system prompt
+2026-03-25 07:22:06 - app.services.chatbot - INFO - LLM iteration 1
+2026-03-25 07:22:08 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 1473, Output: 37, Total: 1510, Cost: $0.003242
+2026-03-25 07:22:08 - app.services.chatbot - INFO - LLM response (iteration 1): None
+2026-03-25 07:22:08 - app.services.chatbot - INFO - LLM requested 1 function calls
+2026-03-25 07:22:08 - app.services.chatbot - INFO - Function call arguments: {'query': 'Costs for raw materials, supplies, consumables', 'data_category': 'consolidated', 'retrieve_priority_tables': True}
+2026-03-25 07:22:08 - app.services.chatbot - INFO - Executing function: combined_search with args: {'query': 'Costs for raw materials, supplies, consumables', 'data_category': 'consolidated', 'retrieve_priority_tables': True}
+2026-03-25 07:22:08 - app.services.retrieval - INFO - Starting semantic search for document 53da2064-787f-4322-adce-c6241b1a4a49 with query: 'Costs for raw materials, supplies, consumables...'
+2026-03-25 07:22:08 - app.services.retrieval - INFO - No chunk_types specified, searching all chunk types
+2026-03-25 07:22:08 - app.services.vector_service - INFO - 🔍 VECTOR SEARCH: Retrieving 50 candidates for reranking (rerank_top_k=50, limit=20)
+2026-03-25 07:22:10 - app.services.vector_service - INFO - Created payload indexes for collection: iris_doc_sharanya.balachandran@irisbusiness.com (including section_title, data_category, store, and is_priority indexes)
+2026-03-25 07:22:10 - app.services.vector_service - INFO - Qdrant vector search took 0.251 seconds
+2026-03-25 07:22:10 - app.services.vector_service - INFO - Vector search found 50 results for query: 'Costs for raw materials, supplies, consumables...' (total: 0.277s)
+2026-03-25 07:22:10 - app.services.vector_service - INFO - 📊 INITIAL RESULTS: Found 50 candidates from vector search
+2026-03-25 07:22:10 - app.services.vector_service - INFO - 🔄 RERANKING: Starting reranking of 50 candidates
+2026-03-25 07:22:10 - app.services.vector_service - INFO - Applying reranking to 50 candidates
+2026-03-25 07:22:10 - app.services.reranking - INFO - Starting reranking for 50 candidates with query: 'Costs for raw materials, supplies, consumables...'
+2026-03-25 07:22:10 - app.services.reranking - INFO - Computing reranking scores for 50 pairs...
+2026-03-25 07:22:13 - app.services.reranking - INFO - Reranking computation took 2.842 seconds
+2026-03-25 07:22:13 - app.services.reranking - INFO - Reranking completed in 2.842 seconds. Returned 20 results from 50 candidates
+2026-03-25 07:22:13 - app.services.reranking - INFO - Rank improvements: #14→#1, #26→#2, #22→#3
+2026-03-25 07:22:13 - app.services.vector_service - INFO - ✅ RERANKING COMPLETE: Returned 20 final results (took 2.842s)
+2026-03-25 07:22:13 - app.services.vector_service - INFO - 📤 FINAL OUTPUT: Returning 20 reranked results to LLM
+2026-03-25 07:22:13 - app.services.retrieval - INFO - Semantic search completed in 4.83 seconds
+2026-03-25 07:22:13 - app.services.retrieval - INFO - Starting table search for document 53da2064-787f-4322-adce-c6241b1a4a49 with query: 'Costs for raw materials, supplies, consumables...'
+2026-03-25 07:22:13 - app.services.vector_service - INFO - 🔍 VECTOR SEARCH: Retrieving 50 candidates for reranking (rerank_top_k=50, limit=20)
+2026-03-25 07:22:14 - app.services.vector_service - INFO - Created payload indexes for collection: iris_tables_sharanya.balachandran@irisbusiness.com (including section_title, data_category, store, and is_priority indexes)
+2026-03-25 07:22:14 - app.services.vector_service - INFO - Qdrant vector search took 0.077 seconds
+2026-03-25 07:22:14 - app.services.vector_service - INFO - Vector search found 0 results for query: 'Costs for raw materials, supplies, consumables...' (total: 0.108s)
+2026-03-25 07:22:14 - app.services.vector_service - INFO - 📊 INITIAL RESULTS: Found 0 candidates from vector search
+2026-03-25 07:22:14 - app.services.vector_service - INFO - ⚠️ SKIPPING RERANKING: Insufficient candidates (0 < 3)
+2026-03-25 07:22:14 - app.services.vector_service - INFO - Skipping reranking: insufficient candidates (0)
+2026-03-25 07:22:14 - app.services.vector_service - INFO - 📤 FINAL OUTPUT: Returning 0 results to LLM
+2026-03-25 07:22:14 - app.services.retrieval - INFO - No table search results found for query: 'Costs for raw materials, supplies, consumables'
+2026-03-25 07:22:14 - app.services.chatbot - INFO - Executed combined_search in iteration 1, call 1: Found 20 sections and 0 tables
+2026-03-25 07:22:18 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 31486, Output: 113, Total: 31599, Cost: $0.063876
+2026-03-25 07:22:18 - app.services.chatbot - INFO - Evaluate and respond response: {"continue":"no","remove_old_context_fully":"no","feedback":"","final_answer":"The costs for raw materials, supplies, consumables (\"Costi per materie prime, sussidiarie, di consumo e merci\") for the consolidated group were 3,703,624 thousand euros in 2024 and 3,729,433 thousand euros in 2023. Including the change in inventories (-19,676 thousand euros in 2024), the total cost was 3,683,948 thousand euros in 2024."}
+2026-03-25 07:22:18 - app.services.chatbot - INFO - Evaluate and respond result: continue=no, remove_old_context_fully=no
+2026-03-25 07:22:18 - app.services.chatbot - INFO - Iteration loop terminated after 1 iterations (evaluation: no)
+2026-03-25 07:22:18 - app.services.token_tracker - INFO - Token usage saved to processed_docs/53da2064-787f-4322-adce-c6241b1a4a49/token_usage.json
+2026-03-25 07:22:18 - app.services.chatbot - INFO - Extracted metadata for 16 unique sources
+2026-03-25 07:22:18 - app.services.context_manager - INFO - Context management: No cleanup needed (915/128000 tokens, 0.7%)
+2026-03-25 07:22:18 - app.services.database - INFO - Saved conversation history for document 53da2064-787f-4322-adce-c6241b1a4a49, conversation 8a9cb765-40d2-46b9-8b09-de0b3e4a9d1e
+2026-03-25 07:22:18 - app.services.conversation_persistence - INFO - Saved new conversation with system prompt and 3 messages
+2026-03-25 07:22:18 - app.routers.query - INFO - Query processed successfully for document 53da2064-787f-4322-adce-c6241b1a4a49 in 13.05s - Input tokens: 32959, Output tokens: 150, Total cost: $0.067118
+2026-03-25 07:22:18 - root - INFO - Response: 200 user_id=sharanya.balachandran@irisbusiness.com processing_time=13.0499s
+2026-03-25 08:22:39 - root - INFO - Request: POST http://iriscopilot.irisbusiness.com/api/v1/content-generation/generate user_id=sharanya.balachandran@irisbusiness.com
+2026-03-25 08:22:39 - app.routers.content_generation - INFO - Received content generation request for document 7d694138-ef55-4a64-9677-51abffd39968, conversation_id: 8a9cb765-40d2-46b9-8b09-de0b3e4a9d1e
+2026-03-25 08:22:39 - app.routers.content_generation - INFO - Content request: Please tell what acocunting policy can i write for inventories...please give the answer in italian
+2026-03-25 08:22:39 - app.routers.content_generation - INFO - Using provided conversation_id: 8a9cb765-40d2-46b9-8b09-de0b3e4a9d1e
+2026-03-25 08:22:39 - app.services.content_generation - INFO - Starting content generation for document 7d694138-ef55-4a64-9677-51abffd39968
+2026-03-25 08:22:40 - app.services.content_generation - INFO - Generated 4 search queries via function calling
+2026-03-25 08:22:40 - app.services.content_generation - INFO - Executing 4 queries in parallel (max 4 concurrent)
+2026-03-25 08:22:40 - app.services.content_generation - INFO - Executing query 1: Principali politiche contabili per le rimanenze secondo i principi contabili italiani
+2026-03-25 08:22:40 - app.services.chatbot - INFO - Processing query for document 7d694138-ef55-4a64-9677-51abffd39968: Principali politiche contabili per le rimanenze secondo i principi contabili italiani
+2026-03-25 08:22:40 - app.services.token_tracker - INFO - Token tracking initialized for document: 7d694138-ef55-4a64-9677-51abffd39968
+2026-03-25 08:22:40 - app.services.chatbot - INFO - Starting new conversation - adding system prompt
+2026-03-25 08:22:40 - app.services.chatbot - INFO - LLM iteration 1
+2026-03-25 08:22:41 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 1477, Output: 45, Total: 1522, Cost: $0.003314
+2026-03-25 08:22:41 - app.services.chatbot - INFO - LLM response (iteration 1): None
+2026-03-25 08:22:41 - app.services.chatbot - INFO - LLM requested 1 function calls
+2026-03-25 08:22:41 - app.services.chatbot - INFO - Function call arguments: {'query': 'principali politiche contabili per le rimanenze secondo i principi contabili italiani', 'data_category': 'consolidated', 'retrieve_priority_tables': False}
+2026-03-25 08:22:41 - app.services.chatbot - INFO - Executing function: combined_search with args: {'query': 'principali politiche contabili per le rimanenze secondo i principi contabili italiani', 'data_category': 'consolidated', 'retrieve_priority_tables': False}
+2026-03-25 08:22:41 - app.services.retrieval - INFO - Starting semantic search for document 7d694138-ef55-4a64-9677-51abffd39968 with query: 'principali politiche contabili per le rimanenze secondo i principi contabili italiani...'
+2026-03-25 08:22:41 - app.services.retrieval - INFO - No chunk_types specified, searching all chunk types
+2026-03-25 08:22:42 - app.services.retrieval - WARNING - No vectors found for semantic search - document may not be processed yet
+2026-03-25 08:22:42 - app.services.retrieval - INFO - Starting table search for document 7d694138-ef55-4a64-9677-51abffd39968 with query: 'principali politiche contabili per le rimanenze secondo i principi contabili italiani...'
+2026-03-25 08:22:42 - app.services.retrieval - WARNING - No table vectors found for document 7d694138-ef55-4a64-9677-51abffd39968
+2026-03-25 08:22:42 - app.services.chatbot - INFO - Executed combined_search in iteration 1, call 1: Found 0 sections and 0 tables
+2026-03-25 08:22:44 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 2152, Output: 73, Total: 2225, Cost: $0.004888
+2026-03-25 08:22:44 - app.services.chatbot - INFO - Evaluate and respond response: {"continue":"yes","remove_old_context_fully":"yes","feedback":"No information was found regarding accounting policies for inventories (rimanenze) or specific reference to Italian accounting principles. There is no context to answer the user's question. Retry with a broader search or target relevant sections such as accounting policy notes or explanations on inventory valuation.","final_answer":null}
+2026-03-25 08:22:44 - app.services.chatbot - INFO - Evaluate and respond result: continue=yes, remove_old_context_fully=yes
+2026-03-25 08:22:44 - app.services.chatbot - INFO - Clearing function call context and continuing to iteration 2
+2026-03-25 08:22:44 - app.services.chatbot - INFO - Continuing to iteration 2 with feedback: No information was found regarding accounting policies for inventories (rimanenze) or specific reference to Italian accounting principles. There is no context to answer the user's question. Retry with a broader search or target relevant sections such as accounting policy notes or explanations on inventory valuation.
+2026-03-25 08:22:44 - app.services.chatbot - INFO - LLM iteration 2
+2026-03-25 08:22:45 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 1378, Output: 62, Total: 1440, Cost: $0.003252
+2026-03-25 08:22:45 - app.services.chatbot - INFO - LLM response (iteration 2): None
+2026-03-25 08:22:45 - app.services.chatbot - INFO - LLM requested 1 function calls
+2026-03-25 08:22:45 - app.services.chatbot - INFO - Function call arguments: {'query': 'politiche contabili rimanenze principi contabili italiani', 'chunk_types': ['semantic_chunk', 'table_chunk'], 'section_filters': ['Nota integrativa', 'Principi contabili'], 'data_category': 'consolidated', 'retrieve_priority_tables': False}
+2026-03-25 08:22:45 - app.services.chatbot - INFO - Executing function: combined_search with args: {'query': 'politiche contabili rimanenze principi contabili italiani', 'chunk_types': ['semantic_chunk', 'table_chunk'], 'section_filters': ['Nota integrativa', 'Principi contabili'], 'data_category': 'consolidated', 'retrieve_priority_tables': False}
+2026-03-25 08:22:45 - app.services.retrieval - INFO - Starting semantic search for document 7d694138-ef55-4a64-9677-51abffd39968 with query: 'politiche contabili rimanenze principi contabili italiani...'
+2026-03-25 08:22:45 - app.services.retrieval - INFO - Applying section filters: ['Nota integrativa', 'Principi contabili']
+2026-03-25 08:22:45 - app.services.retrieval - WARNING - No vectors found for semantic search - document may not be processed yet
+2026-03-25 08:22:45 - app.services.retrieval - INFO - Starting table search for document 7d694138-ef55-4a64-9677-51abffd39968 with query: 'politiche contabili rimanenze principi contabili italiani...'
+2026-03-25 08:22:45 - app.services.retrieval - WARNING - No table vectors found for document 7d694138-ef55-4a64-9677-51abffd39968
+2026-03-25 08:22:45 - app.services.chatbot - INFO - Executed combined_search in iteration 2, call 1: Found 0 sections and 0 tables
+2026-03-25 08:22:46 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 2085, Output: 84, Total: 2169, Cost: $0.004842
+2026-03-25 08:22:46 - app.services.chatbot - INFO - Evaluate and respond response: {"continue":"yes","remove_old_context_fully":"yes","feedback":"No information was found regarding accounting policies for inventories or Italian accounting principles. Retry with a broader search, targeting sections such as 'Nota integrativa', 'Principi contabili', 'Criteri di valutazione', accounting policies, or inventory valuation explanations. Also, remove section filters to allow for more expansive searching.","final_answer":null}
+2026-03-25 08:22:46 - app.services.chatbot - INFO - Evaluate and respond result: continue=yes, remove_old_context_fully=yes
+2026-03-25 08:22:46 - app.services.chatbot - INFO - Clearing function call context and continuing to iteration 3
+2026-03-25 08:22:46 - app.services.chatbot - INFO - Continuing to iteration 3 with feedback: No information was found regarding accounting policies for inventories or Italian accounting principles. Retry with a broader search, targeting sections such as 'Nota integrativa', 'Principi contabili', 'Criteri di valutazione', accounting policies, or inventory valuation explanations. Also, remove section filters to allow for more expansive searching.
+2026-03-25 08:22:46 - app.services.chatbot - INFO - LLM iteration 3
+2026-03-25 08:22:48 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 1389, Output: 58, Total: 1447, Cost: $0.003242
+2026-03-25 08:22:48 - app.services.chatbot - INFO - LLM response (iteration 3): None
+2026-03-25 08:22:48 - app.services.chatbot - INFO - LLM requested 1 function calls
+2026-03-25 08:22:48 - app.services.chatbot - INFO - Function call arguments: {'query': 'principali politiche contabili per le rimanenze secondo i principi contabili italiani criteri di valutazione delle rimanenze principi contabili italiani', 'data_category': 'consolidated', 'retrieve_priority_tables': False}
+2026-03-25 08:22:48 - app.services.chatbot - INFO - Executing function: combined_search with args: {'query': 'principali politiche contabili per le rimanenze secondo i principi contabili italiani criteri di valutazione delle rimanenze principi contabili italiani', 'data_category': 'consolidated', 'retrieve_priority_tables': False}
+2026-03-25 08:22:48 - app.services.retrieval - INFO - Starting semantic search for document 7d694138-ef55-4a64-9677-51abffd39968 with query: 'principali politiche contabili per le rimanenze secondo i principi contabili italiani criteri di val...'
+2026-03-25 08:22:48 - app.services.retrieval - INFO - No chunk_types specified, searching all chunk types
+2026-03-25 08:22:48 - app.services.retrieval - WARNING - No vectors found for semantic search - document may not be processed yet
+2026-03-25 08:22:48 - app.services.retrieval - INFO - Starting table search for document 7d694138-ef55-4a64-9677-51abffd39968 with query: 'principali politiche contabili per le rimanenze secondo i principi contabili italiani criteri di val...'
+2026-03-25 08:22:48 - app.services.retrieval - WARNING - No table vectors found for document 7d694138-ef55-4a64-9677-51abffd39968
+2026-03-25 08:22:48 - app.services.chatbot - INFO - Executed combined_search in iteration 3, call 1: Found 0 sections and 0 tables
+2026-03-25 08:22:52 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 2103, Output: 110, Total: 2213, Cost: $0.005086
+2026-03-25 08:22:52 - app.services.chatbot - INFO - Evaluate and respond response: {"continue":"yes","remove_old_context_fully":"yes","feedback":"Nessuna informazione è stata trovata. Effettua una nuova ricerca espandendo verso sezioni come 'Criteri di valutazione', 'Nota integrativa', 'Principi contabili', o cerca riferimenti generici alle rimanenze e alla loro valutazione secondo la normativa italiana. Prova una ricerca semantic_search per localizzare la sezione rilevante in modo da individuare le politiche contabili specifiche.","final_answer":null}
+2026-03-25 08:22:52 - app.services.chatbot - INFO - Evaluate and respond result: continue=yes, remove_old_context_fully=yes
+2026-03-25 08:22:52 - app.services.chatbot - INFO - Clearing function call context and continuing to iteration 4
+2026-03-25 08:22:52 - app.services.chatbot - INFO - Continuing to iteration 4 with feedback: Nessuna informazione è stata trovata. Effettua una nuova ricerca espandendo verso sezioni come 'Criteri di valutazione', 'Nota integrativa', 'Principi contabili', o cerca riferimenti generici alle rimanenze e alla loro valutazione secondo la normativa italiana. Prova una ricerca semantic_search per localizzare la sezione rilevante in modo da individuare le politiche contabili specifiche.
+2026-03-25 08:22:52 - app.services.chatbot - WARNING - Reached max iterations (3) without final answer - generating response with accumulated context
+2026-03-25 08:22:54 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 983, Output: 178, Total: 1161, Cost: $0.003390
+2026-03-25 08:22:54 - app.services.chatbot - INFO - Generated final answer using accumulated context after 3 iterations
+2026-03-25 08:22:54 - app.services.token_tracker - INFO - Token usage saved to processed_docs/7d694138-ef55-4a64-9677-51abffd39968/token_usage.json
+2026-03-25 08:22:54 - app.services.chatbot - INFO - Extracted metadata for 0 unique sources
+2026-03-25 08:22:54 - app.services.content_generation - INFO - Executing query 2: Esempi di policy contabile per la valutazione delle rimanenze in bilancio
+2026-03-25 08:22:54 - app.services.chatbot - INFO - Processing query for document 7d694138-ef55-4a64-9677-51abffd39968: Esempi di policy contabile per la valutazione delle rimanenze in bilancio
+2026-03-25 08:22:54 - app.services.token_tracker - INFO - Token tracking initialized for document: 7d694138-ef55-4a64-9677-51abffd39968
+2026-03-25 08:22:54 - app.services.chatbot - INFO - Starting new conversation - adding system prompt
+2026-03-25 08:22:54 - app.services.chatbot - INFO - LLM iteration 1
+2026-03-25 08:22:55 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 1478, Output: 42, Total: 1520, Cost: $0.003292
+2026-03-25 08:22:55 - app.services.chatbot - INFO - LLM response (iteration 1): None
+2026-03-25 08:22:55 - app.services.chatbot - INFO - LLM requested 1 function calls
+2026-03-25 08:22:55 - app.services.chatbot - INFO - Function call arguments: {'query': 'policy contabile per la valutazione delle rimanenze in bilancio', 'data_category': 'consolidated', 'retrieve_priority_tables': False}
+2026-03-25 08:22:55 - app.services.chatbot - INFO - Executing function: combined_search with args: {'query': 'policy contabile per la valutazione delle rimanenze in bilancio', 'data_category': 'consolidated', 'retrieve_priority_tables': False}
+2026-03-25 08:22:55 - app.services.retrieval - INFO - Starting semantic search for document 7d694138-ef55-4a64-9677-51abffd39968 with query: 'policy contabile per la valutazione delle rimanenze in bilancio...'
+2026-03-25 08:22:55 - app.services.retrieval - INFO - No chunk_types specified, searching all chunk types
+2026-03-25 08:22:55 - app.services.retrieval - WARNING - No vectors found for semantic search - document may not be processed yet
+2026-03-25 08:22:55 - app.services.retrieval - INFO - Starting table search for document 7d694138-ef55-4a64-9677-51abffd39968 with query: 'policy contabile per la valutazione delle rimanenze in bilancio...'
+2026-03-25 08:22:55 - app.services.retrieval - WARNING - No table vectors found for document 7d694138-ef55-4a64-9677-51abffd39968
+2026-03-25 08:22:55 - app.services.chatbot - INFO - Executed combined_search in iteration 1, call 1: Found 0 sections and 0 tables
+2026-03-25 08:22:56 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 2145, Output: 108, Total: 2253, Cost: $0.005154
+2026-03-25 08:22:56 - app.services.chatbot - INFO - Evaluate and respond response: {"continue":"yes","remove_old_context_fully":"no","feedback":"The search did not return any results or policy examples related to inventory (rimanenze) accounting in the financial statements or notes. Try searching for broader or related terms such as 'valutazione rimanenze', 'criteri di contabilizzazione delle rimanenze', or check both consolidated and standalone contexts. Also, search for sections like 'principi contabili' or 'note esplicative' that commonly contain accounting policies.","final_answer":null}
+2026-03-25 08:22:56 - app.services.chatbot - INFO - Evaluate and respond result: continue=yes, remove_old_context_fully=no
+2026-03-25 08:22:56 - app.services.chatbot - INFO - Continuing to iteration 2 with feedback: The search did not return any results or policy examples related to inventory (rimanenze) accounting in the financial statements or notes. Try searching for broader or related terms such as 'valutazione rimanenze', 'criteri di contabilizzazione delle rimanenze', or check both consolidated and standalone contexts. Also, search for sections like 'principi contabili' or 'note esplicative' that commonly contain accounting policies.
+2026-03-25 08:22:56 - app.services.chatbot - INFO - LLM iteration 2
+2026-03-25 08:22:57 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 1803, Output: 146, Total: 1949, Cost: $0.004774
+2026-03-25 08:22:57 - app.services.chatbot - INFO - LLM response (iteration 2): None
+2026-03-25 08:22:57 - app.services.chatbot - INFO - LLM requested 4 function calls
+2026-03-25 08:22:57 - app.services.chatbot - INFO - Function call arguments: {'query': 'valutazione rimanenze', 'data_category': 'both', 'retrieve_priority_tables': False}
+2026-03-25 08:22:57 - app.services.chatbot - INFO - Executing function: combined_search with args: {'query': 'valutazione rimanenze', 'data_category': 'both', 'retrieve_priority_tables': False}
+2026-03-25 08:22:57 - app.services.retrieval - INFO - Starting semantic search for document 7d694138-ef55-4a64-9677-51abffd39968 with query: 'valutazione rimanenze...'
+2026-03-25 08:22:57 - app.services.retrieval - INFO - No chunk_types specified, searching all chunk types
+2026-03-25 08:22:58 - app.services.retrieval - WARNING - No vectors found for semantic search - document may not be processed yet
+2026-03-25 08:22:58 - app.services.retrieval - INFO - Starting table search for document 7d694138-ef55-4a64-9677-51abffd39968 with query: 'valutazione rimanenze...'
+2026-03-25 08:22:58 - app.services.retrieval - WARNING - No table vectors found for document 7d694138-ef55-4a64-9677-51abffd39968
+2026-03-25 08:22:58 - app.services.chatbot - INFO - Executed combined_search in iteration 2, call 1: Found 0 sections and 0 tables
+2026-03-25 08:22:58 - app.services.chatbot - INFO - Function call arguments: {'query': 'criteri di contabilizzazione delle rimanenze', 'data_category': 'both', 'retrieve_priority_tables': False}
+2026-03-25 08:22:58 - app.services.chatbot - INFO - Executing function: combined_search with args: {'query': 'criteri di contabilizzazione delle rimanenze', 'data_category': 'both', 'retrieve_priority_tables': False}
+2026-03-25 08:22:58 - app.services.retrieval - INFO - Starting semantic search for document 7d694138-ef55-4a64-9677-51abffd39968 with query: 'criteri di contabilizzazione delle rimanenze...'
+2026-03-25 08:22:58 - app.services.retrieval - INFO - No chunk_types specified, searching all chunk types
+2026-03-25 08:22:58 - app.services.retrieval - WARNING - No vectors found for semantic search - document may not be processed yet
+2026-03-25 08:22:58 - app.services.retrieval - INFO - Starting table search for document 7d694138-ef55-4a64-9677-51abffd39968 with query: 'criteri di contabilizzazione delle rimanenze...'
+2026-03-25 08:22:58 - app.services.retrieval - WARNING - No table vectors found for document 7d694138-ef55-4a64-9677-51abffd39968
+2026-03-25 08:22:58 - app.services.chatbot - INFO - Executed combined_search in iteration 2, call 2: Found 0 sections and 0 tables
+2026-03-25 08:22:58 - app.services.chatbot - INFO - Function call arguments: {'query': 'principi contabili rimanenze', 'data_category': 'both', 'retrieve_priority_tables': False}
+2026-03-25 08:22:58 - app.services.chatbot - INFO - Executing function: combined_search with args: {'query': 'principi contabili rimanenze', 'data_category': 'both', 'retrieve_priority_tables': False}
+2026-03-25 08:22:58 - app.services.retrieval - INFO - Starting semantic search for document 7d694138-ef55-4a64-9677-51abffd39968 with query: 'principi contabili rimanenze...'
+2026-03-25 08:22:58 - app.services.retrieval - INFO - No chunk_types specified, searching all chunk types
+2026-03-25 08:22:58 - app.services.retrieval - WARNING - No vectors found for semantic search - document may not be processed yet
+2026-03-25 08:22:58 - app.services.retrieval - INFO - Starting table search for document 7d694138-ef55-4a64-9677-51abffd39968 with query: 'principi contabili rimanenze...'
+2026-03-25 08:22:58 - app.services.retrieval - WARNING - No table vectors found for document 7d694138-ef55-4a64-9677-51abffd39968
+2026-03-25 08:22:58 - app.services.chatbot - INFO - Executed combined_search in iteration 2, call 3: Found 0 sections and 0 tables
+2026-03-25 08:22:58 - app.services.chatbot - INFO - Function call arguments: {'query': 'note esplicative rimanenze', 'data_category': 'both', 'retrieve_priority_tables': False}
+2026-03-25 08:22:58 - app.services.chatbot - INFO - Executing function: combined_search with args: {'query': 'note esplicative rimanenze', 'data_category': 'both', 'retrieve_priority_tables': False}
+2026-03-25 08:22:58 - app.services.retrieval - INFO - Starting semantic search for document 7d694138-ef55-4a64-9677-51abffd39968 with query: 'note esplicative rimanenze...'
+2026-03-25 08:22:58 - app.services.retrieval - INFO - No chunk_types specified, searching all chunk types
+2026-03-25 08:22:59 - app.services.retrieval - WARNING - No vectors found for semantic search - document may not be processed yet
+2026-03-25 08:22:59 - app.services.retrieval - INFO - Starting table search for document 7d694138-ef55-4a64-9677-51abffd39968 with query: 'note esplicative rimanenze...'
+2026-03-25 08:22:59 - app.services.retrieval - WARNING - No table vectors found for document 7d694138-ef55-4a64-9677-51abffd39968
+2026-03-25 08:22:59 - app.services.chatbot - INFO - Executed combined_search in iteration 2, call 4: Found 0 sections and 0 tables
+2026-03-25 08:23:02 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 3188, Output: 96, Total: 3284, Cost: $0.007144
+2026-03-25 08:23:02 - app.services.chatbot - INFO - Evaluate and respond response: {"continue":"yes","remove_old_context_fully":"no","feedback":"No examples or descriptions of inventory valuation accounting policies were found. Try searching for broader accounting policy sections or keywords like 'principi contabili', 'policy contabile', 'criteri di valutazione', or check introductory sections that might cover general accounting policies. Also, attempt searches on inventory (rimanenze) without specifiying 'bilancio' to avoid narrower scope.","final_answer":null}
+2026-03-25 08:23:02 - app.services.chatbot - INFO - Evaluate and respond result: continue=yes, remove_old_context_fully=no
+2026-03-25 08:23:02 - app.services.chatbot - INFO - Continuing to iteration 3 with feedback: No examples or descriptions of inventory valuation accounting policies were found. Try searching for broader accounting policy sections or keywords like 'principi contabili', 'policy contabile', 'criteri di valutazione', or check introductory sections that might cover general accounting policies. Also, attempt searches on inventory (rimanenze) without specifiying 'bilancio' to avoid narrower scope.
+2026-03-25 08:23:02 - app.services.chatbot - INFO - LLM iteration 3
+2026-03-25 08:23:05 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 2745, Output: 115, Total: 2860, Cost: $0.006410
+2026-03-25 08:23:05 - app.services.chatbot - INFO - LLM response (iteration 3): Non sono presenti esempi o descrizioni di policy contabili per la valutazione delle rimanenze in bilancio (criteri di contabilizzazione, principi contabili, o note esplicative) nel documento ID: 7d694138-ef55-4a64-9677-51abffd39968. 
+
+Non sono state trovate informazioni relative a queste policy né nei dati consolidati né in quelli della società singola, e non risultano sezioni specifiche che espongano i criteri di valutazione delle rimanenze.
+2026-03-25 08:23:05 - app.services.chatbot - INFO - No tool calls, so final answer is the message content
+2026-03-25 08:23:05 - app.services.chatbot - WARNING - Reached max iterations (3) without final answer - generating response with accumulated context
+2026-03-25 08:23:06 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 2409, Output: 67, Total: 2476, Cost: $0.005354
+2026-03-25 08:23:06 - app.services.chatbot - INFO - Generated final answer using accumulated context after 3 iterations
+2026-03-25 08:23:06 - app.services.token_tracker - INFO - Token usage saved to processed_docs/7d694138-ef55-4a64-9677-51abffd39968/token_usage.json
+2026-03-25 08:23:06 - app.services.chatbot - INFO - Extracted metadata for 0 unique sources
+2026-03-25 08:23:06 - app.services.content_generation - INFO - Executing query 3: Normativa italiana sulle rimanenze: criteri di valutazione e rilevazione
+2026-03-25 08:23:06 - app.services.chatbot - INFO - Processing query for document 7d694138-ef55-4a64-9677-51abffd39968: Normativa italiana sulle rimanenze: criteri di valutazione e rilevazione
+2026-03-25 08:23:06 - app.services.token_tracker - INFO - Token tracking initialized for document: 7d694138-ef55-4a64-9677-51abffd39968
+2026-03-25 08:23:06 - app.services.chatbot - INFO - Starting new conversation - adding system prompt
+2026-03-25 08:23:06 - app.services.chatbot - INFO - LLM iteration 1
+2026-03-25 08:23:10 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 1477, Output: 55, Total: 1532, Cost: $0.003394
+2026-03-25 08:23:10 - app.services.chatbot - INFO - LLM response (iteration 1): None
+2026-03-25 08:23:10 - app.services.chatbot - INFO - LLM requested 1 function calls
+2026-03-25 08:23:10 - app.services.chatbot - INFO - Function call arguments: {'query': 'Normativa italiana sulle rimanenze: criteri di valutazione e rilevazione', 'chunk_types': ['semantic_chunk', 'table_chunk'], 'data_category': 'consolidated', 'retrieve_priority_tables': False}
+2026-03-25 08:23:10 - app.services.chatbot - INFO - Executing function: combined_search with args: {'query': 'Normativa italiana sulle rimanenze: criteri di valutazione e rilevazione', 'chunk_types': ['semantic_chunk', 'table_chunk'], 'data_category': 'consolidated', 'retrieve_priority_tables': False}
+2026-03-25 08:23:10 - app.services.retrieval - INFO - Starting semantic search for document 7d694138-ef55-4a64-9677-51abffd39968 with query: 'Normativa italiana sulle rimanenze: criteri di valutazione e rilevazione...'
+2026-03-25 08:23:10 - app.services.retrieval - WARNING - No vectors found for semantic search - document may not be processed yet
+2026-03-25 08:23:10 - app.services.retrieval - INFO - Starting table search for document 7d694138-ef55-4a64-9677-51abffd39968 with query: 'Normativa italiana sulle rimanenze: criteri di valutazione e rilevazione...'
+2026-03-25 08:23:10 - app.services.retrieval - WARNING - No table vectors found for document 7d694138-ef55-4a64-9677-51abffd39968
+2026-03-25 08:23:10 - app.services.chatbot - INFO - Executed combined_search in iteration 1, call 1: Found 0 sections and 0 tables
+2026-03-25 08:23:12 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 2174, Output: 74, Total: 2248, Cost: $0.004940
+2026-03-25 08:23:12 - app.services.chatbot - INFO - Evaluate and respond response: {"continue":"yes","remove_old_context_fully":"yes","feedback":"Nessun contesto recuperato. È necessario ricercare esplicitamente nei documenti le sezioni che trattano la normativa italiana sulle rimanenze, possibilmente includendo note esplicative, principi contabili applicati o sommari normativi.","final_answer":null}
+2026-03-25 08:23:12 - app.services.chatbot - INFO - Evaluate and respond result: continue=yes, remove_old_context_fully=yes
+2026-03-25 08:23:12 - app.services.chatbot - INFO - Clearing function call context and continuing to iteration 2
+2026-03-25 08:23:12 - app.services.chatbot - INFO - Continuing to iteration 2 with feedback: Nessun contesto recuperato. È necessario ricercare esplicitamente nei documenti le sezioni che trattano la normativa italiana sulle rimanenze, possibilmente includendo note esplicative, principi contabili applicati o sommari normativi.
+2026-03-25 08:23:12 - app.services.chatbot - INFO - LLM iteration 2
+2026-03-25 08:23:13 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 1379, Output: 94, Total: 1473, Cost: $0.003510
+2026-03-25 08:23:13 - app.services.chatbot - INFO - LLM response (iteration 2): None
+2026-03-25 08:23:13 - app.services.chatbot - INFO - LLM requested 1 function calls
+2026-03-25 08:23:13 - app.services.chatbot - INFO - Function call arguments: {'query': 'normativa italiana sulle rimanenze criteri di valutazione rilevazione principi contabili applicati note esplicative sommario normativo', 'chunk_types': ['semantic_chunk', 'table_chunk'], 'section_filters': ['Nota integrativa', 'Principi contabili applicati', 'Criteri di valutazione', 'Sommario normativo'], 'data_category': 'consolidated', 'retrieve_priority_tables': False}
+2026-03-25 08:23:13 - app.services.chatbot - INFO - Executing function: combined_search with args: {'query': 'normativa italiana sulle rimanenze criteri di valutazione rilevazione principi contabili applicati note esplicative sommario normativo', 'chunk_types': ['semantic_chunk', 'table_chunk'], 'section_filters': ['Nota integrativa', 'Principi contabili applicati', 'Criteri di valutazione', 'Sommario normativo'], 'data_category': 'consolidated', 'retrieve_priority_tables': False}
+2026-03-25 08:23:13 - app.services.retrieval - INFO - Starting semantic search for document 7d694138-ef55-4a64-9677-51abffd39968 with query: 'normativa italiana sulle rimanenze criteri di valutazione rilevazione principi contabili applicati n...'
+2026-03-25 08:23:13 - app.services.retrieval - INFO - Applying section filters: ['Nota integrativa', 'Principi contabili applicati', 'Criteri di valutazione', 'Sommario normativo']
+2026-03-25 08:23:13 - app.services.retrieval - WARNING - No vectors found for semantic search - document may not be processed yet
+2026-03-25 08:23:13 - app.services.retrieval - INFO - Starting table search for document 7d694138-ef55-4a64-9677-51abffd39968 with query: 'normativa italiana sulle rimanenze criteri di valutazione rilevazione principi contabili applicati n...'
+2026-03-25 08:23:13 - app.services.retrieval - WARNING - No table vectors found for document 7d694138-ef55-4a64-9677-51abffd39968
+2026-03-25 08:23:13 - app.services.chatbot - INFO - Executed combined_search in iteration 2, call 1: Found 0 sections and 0 tables
+2026-03-25 08:23:15 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 2169, Output: 120, Total: 2289, Cost: $0.005298
+2026-03-25 08:23:15 - app.services.chatbot - INFO - Evaluate and respond response: {"continue":"yes","remove_old_context_fully":"yes","feedback":"Nessun contesto rilevato dal documento. È necessario effettuare una ricerca più ampia e generica senza filtri di sezioni per individuare riferimenti alla normativa italiana sulle rimanenze, inclusi eventuali richiami ai principi contabili OIC, IAS/IFRS o disposizioni civilistiche, e criteri di valutazione e rilevazione delle rimanenze. Considerare anche possibili menzioni nelle relazioni sulla gestione o altre sezioni testuali.","final_answer":null}
+2026-03-25 08:23:15 - app.services.chatbot - INFO - Evaluate and respond result: continue=yes, remove_old_context_fully=yes
+2026-03-25 08:23:15 - app.services.chatbot - INFO - Clearing function call context and continuing to iteration 3
+2026-03-25 08:23:15 - app.services.chatbot - INFO - Continuing to iteration 3 with feedback: Nessun contesto rilevato dal documento. È necessario effettuare una ricerca più ampia e generica senza filtri di sezioni per individuare riferimenti alla normativa italiana sulle rimanenze, inclusi eventuali richiami ai principi contabili OIC, IAS/IFRS o disposizioni civilistiche, e criteri di valutazione e rilevazione delle rimanenze. Considerare anche possibili menzioni nelle relazioni sulla gestione o altre sezioni testuali.
+2026-03-25 08:23:15 - app.services.chatbot - INFO - LLM iteration 3
+2026-03-25 08:23:15 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 1425, Output: 57, Total: 1482, Cost: $0.003306
+2026-03-25 08:23:15 - app.services.chatbot - INFO - LLM response (iteration 3): None
+2026-03-25 08:23:15 - app.services.chatbot - INFO - LLM requested 1 function calls
+2026-03-25 08:23:15 - app.services.chatbot - INFO - Function call arguments: {'query': 'normativa italiana sulle rimanenze criteri di valutazione e rilevazione principi contabili OIC IAS IFRS disposizioni civilistiche', 'chunk_types': ['semantic_chunk'], 'data_category': 'consolidated'}
+2026-03-25 08:23:15 - app.services.chatbot - INFO - Executing function: combined_search with args: {'query': 'normativa italiana sulle rimanenze criteri di valutazione e rilevazione principi contabili OIC IAS IFRS disposizioni civilistiche', 'chunk_types': ['semantic_chunk'], 'data_category': 'consolidated'}
+2026-03-25 08:23:15 - app.services.retrieval - INFO - Starting semantic search for document 7d694138-ef55-4a64-9677-51abffd39968 with query: 'normativa italiana sulle rimanenze criteri di valutazione e rilevazione principi contabili OIC IAS I...'
+2026-03-25 08:23:15 - app.services.retrieval - WARNING - No vectors found for semantic search - document may not be processed yet
+2026-03-25 08:23:15 - app.services.retrieval - INFO - Starting table search for document 7d694138-ef55-4a64-9677-51abffd39968 with query: 'normativa italiana sulle rimanenze criteri di valutazione e rilevazione principi contabili OIC IAS I...'
+2026-03-25 08:23:16 - app.services.retrieval - WARNING - No table vectors found for document 7d694138-ef55-4a64-9677-51abffd39968
+2026-03-25 08:23:16 - app.services.chatbot - INFO - Executed combined_search in iteration 3, call 1: Found 0 sections and 0 tables
+2026-03-25 08:23:17 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 2135, Output: 117, Total: 2252, Cost: $0.005206
+2026-03-25 08:23:17 - app.services.chatbot - INFO - Evaluate and respond response: {"continue":"yes","remove_old_context_fully":"yes","feedback":"Nessun contesto è stato recuperato sul tema della normativa italiana sulle rimanenze. Ripetere la ricerca senza filtri di chunk types (considerare sia chunk testuali che tabellari), includendo anche potenziali riferimenti a OIC 13, IAS 2, disposizioni del Codice Civile (art. 2426), e menzioni sulla valutazione e rilevazione delle rimanenze in tutte le sezioni del documento.","final_answer":null}
+2026-03-25 08:23:17 - app.services.chatbot - INFO - Evaluate and respond result: continue=yes, remove_old_context_fully=yes
+2026-03-25 08:23:17 - app.services.chatbot - INFO - Clearing function call context and continuing to iteration 4
+2026-03-25 08:23:17 - app.services.chatbot - INFO - Continuing to iteration 4 with feedback: Nessun contesto è stato recuperato sul tema della normativa italiana sulle rimanenze. Ripetere la ricerca senza filtri di chunk types (considerare sia chunk testuali che tabellari), includendo anche potenziali riferimenti a OIC 13, IAS 2, disposizioni del Codice Civile (art. 2426), e menzioni sulla valutazione e rilevazione delle rimanenze in tutte le sezioni del documento.
+2026-03-25 08:23:17 - app.services.chatbot - WARNING - Reached max iterations (3) without final answer - generating response with accumulated context
+2026-03-25 08:23:20 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 983, Output: 306, Total: 1289, Cost: $0.004414
+2026-03-25 08:23:20 - app.services.chatbot - INFO - Generated final answer using accumulated context after 3 iterations
+2026-03-25 08:23:20 - app.services.token_tracker - INFO - Token usage saved to processed_docs/7d694138-ef55-4a64-9677-51abffd39968/token_usage.json
+2026-03-25 08:23:20 - app.services.chatbot - INFO - Extracted metadata for 0 unique sources
+2026-03-25 08:23:20 - app.services.content_generation - INFO - Executing query 4: Linee guida OIC e IFRS per la contabilizzazione delle rimanenze
+2026-03-25 08:23:20 - app.services.chatbot - INFO - Processing query for document 7d694138-ef55-4a64-9677-51abffd39968: Linee guida OIC e IFRS per la contabilizzazione delle rimanenze
+2026-03-25 08:23:20 - app.services.token_tracker - INFO - Token tracking initialized for document: 7d694138-ef55-4a64-9677-51abffd39968
+2026-03-25 08:23:20 - app.services.chatbot - INFO - Starting new conversation - adding system prompt
+2026-03-25 08:23:20 - app.services.chatbot - INFO - LLM iteration 1
+2026-03-25 08:23:20 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 1476, Output: 41, Total: 1517, Cost: $0.003280
+2026-03-25 08:23:20 - app.services.chatbot - INFO - LLM response (iteration 1): None
+2026-03-25 08:23:20 - app.services.chatbot - INFO - LLM requested 1 function calls
+2026-03-25 08:23:20 - app.services.chatbot - INFO - Function call arguments: {'query': 'linee guida OIC e IFRS contabilizzazione rimanenze', 'data_category': 'consolidated', 'retrieve_priority_tables': False}
+2026-03-25 08:23:20 - app.services.chatbot - INFO - Executing function: combined_search with args: {'query': 'linee guida OIC e IFRS contabilizzazione rimanenze', 'data_category': 'consolidated', 'retrieve_priority_tables': False}
+2026-03-25 08:23:20 - app.services.retrieval - INFO - Starting semantic search for document 7d694138-ef55-4a64-9677-51abffd39968 with query: 'linee guida OIC e IFRS contabilizzazione rimanenze...'
+2026-03-25 08:23:20 - app.services.retrieval - INFO - No chunk_types specified, searching all chunk types
+2026-03-25 08:23:21 - app.services.retrieval - WARNING - No vectors found for semantic search - document may not be processed yet
+2026-03-25 08:23:21 - app.services.retrieval - INFO - Starting table search for document 7d694138-ef55-4a64-9677-51abffd39968 with query: 'linee guida OIC e IFRS contabilizzazione rimanenze...'
+2026-03-25 08:23:21 - app.services.retrieval - WARNING - No table vectors found for document 7d694138-ef55-4a64-9677-51abffd39968
+2026-03-25 08:23:21 - app.services.chatbot - INFO - Executed combined_search in iteration 1, call 1: Found 0 sections and 0 tables
+2026-03-25 08:23:22 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 2138, Output: 88, Total: 2226, Cost: $0.004980
+2026-03-25 08:23:22 - app.services.chatbot - INFO - Evaluate and respond response: {"continue":"yes","remove_old_context_fully":"yes","feedback":"No contexts were retrieved. Search did not return any information about OIC or IFRS inventory accounting guidelines. Try to locate a section or textual discussion about inventory accounting standards, inventory valuation, or relevant accounting principles. Consider searching for 'rimanenze', 'OIC', 'IFRS', or 'principi contabili' broadly.","final_answer":null}
+2026-03-25 08:23:22 - app.services.chatbot - INFO - Evaluate and respond result: continue=yes, remove_old_context_fully=yes
+2026-03-25 08:23:22 - app.services.chatbot - INFO - Clearing function call context and continuing to iteration 2
+2026-03-25 08:23:22 - app.services.chatbot - INFO - Continuing to iteration 2 with feedback: No contexts were retrieved. Search did not return any information about OIC or IFRS inventory accounting guidelines. Try to locate a section or textual discussion about inventory accounting standards, inventory valuation, or relevant accounting principles. Consider searching for 'rimanenze', 'OIC', 'IFRS', or 'principi contabili' broadly.
+2026-03-25 08:23:22 - app.services.chatbot - INFO - LLM iteration 2
+2026-03-25 08:23:25 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 1392, Output: 55, Total: 1447, Cost: $0.003224
+2026-03-25 08:23:25 - app.services.chatbot - INFO - LLM response (iteration 2): None
+2026-03-25 08:23:25 - app.services.chatbot - INFO - LLM requested 1 function calls
+2026-03-25 08:23:25 - app.services.chatbot - INFO - Function call arguments: {'query': 'rimanenze OIC IFRS principi contabili linee guida contabilizzazione valutazione magazzino', 'chunk_types': ['semantic_chunk'], 'data_category': 'not_applicable', 'retrieve_priority_tables': False}
+2026-03-25 08:23:25 - app.services.chatbot - INFO - Executing function: combined_search with args: {'query': 'rimanenze OIC IFRS principi contabili linee guida contabilizzazione valutazione magazzino', 'chunk_types': ['semantic_chunk'], 'data_category': 'not_applicable', 'retrieve_priority_tables': False}
+2026-03-25 08:23:25 - app.services.retrieval - INFO - Starting semantic search for document 7d694138-ef55-4a64-9677-51abffd39968 with query: 'rimanenze OIC IFRS principi contabili linee guida contabilizzazione valutazione magazzino...'
+2026-03-25 08:23:25 - app.services.retrieval - WARNING - No vectors found for semantic search - document may not be processed yet
+2026-03-25 08:23:25 - app.services.retrieval - INFO - Starting table search for document 7d694138-ef55-4a64-9677-51abffd39968 with query: 'rimanenze OIC IFRS principi contabili linee guida contabilizzazione valutazione magazzino...'
+2026-03-25 08:23:25 - app.services.retrieval - WARNING - No table vectors found for document 7d694138-ef55-4a64-9677-51abffd39968
+2026-03-25 08:23:25 - app.services.chatbot - INFO - Executed combined_search in iteration 2, call 1: Found 0 sections and 0 tables
+2026-03-25 08:23:28 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 2090, Output: 113, Total: 2203, Cost: $0.005084
+2026-03-25 08:23:28 - app.services.chatbot - INFO - Evaluate and respond response: {"continue":"yes","remove_old_context_fully":"no","feedback":"No contexts were retrieved that discuss OIC or IFRS inventory accounting guidelines. Try searching for broader keywords such as 'principi contabili', 'IFRS', 'OIC', and 'rimanenze'. Also, consider searching for general accounting policies, inventory valuation, or notes to the financial statements sections if available. You may want to check the summary, notes, or accounting policy sections for a description of inventory accounting standards and approaches used in the document.","final_answer":null}
+2026-03-25 08:23:28 - app.services.chatbot - INFO - Evaluate and respond result: continue=yes, remove_old_context_fully=no
+2026-03-25 08:23:28 - app.services.chatbot - INFO - Continuing to iteration 3 with feedback: No contexts were retrieved that discuss OIC or IFRS inventory accounting guidelines. Try searching for broader keywords such as 'principi contabili', 'IFRS', 'OIC', and 'rimanenze'. Also, consider searching for general accounting policies, inventory valuation, or notes to the financial statements sections if available. You may want to check the summary, notes, or accounting policy sections for a description of inventory accounting standards and approaches used in the document.
+2026-03-25 08:23:28 - app.services.chatbot - INFO - LLM iteration 3
+2026-03-25 08:23:29 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 1740, Output: 129, Total: 1869, Cost: $0.004512
+2026-03-25 08:23:29 - app.services.chatbot - INFO - LLM response (iteration 3): Non sono presenti informazioni nel documento che trattino le linee guida OIC o IFRS per la contabilizzazione delle rimanenze, né riferimenti ai principi contabili specifici, alle politiche di valutazione delle rimanenze o alle note di bilancio in cui queste norme siano discusse. Il documento non contiene sezioni o contesti utili per approfondire questi aspetti.
+
+Se desideri un riassunto delle linee guida standard secondo OIC e IFRS sulle rimanenze, posso fornirlo sulla base delle normative generali, ma nel documento non sono riportati dettagli specifici su questo tema.
+2026-03-25 08:23:29 - app.services.chatbot - INFO - No tool calls, so final answer is the message content
+2026-03-25 08:23:29 - app.services.chatbot - WARNING - Reached max iterations (3) without final answer - generating response with accumulated context
+2026-03-25 08:23:30 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 1402, Output: 84, Total: 1486, Cost: $0.003476
+2026-03-25 08:23:30 - app.services.chatbot - INFO - Generated final answer using accumulated context after 3 iterations
+2026-03-25 08:23:30 - app.services.token_tracker - INFO - Token usage saved to processed_docs/7d694138-ef55-4a64-9677-51abffd39968/token_usage.json
+2026-03-25 08:23:30 - app.services.chatbot - INFO - Extracted metadata for 0 unique sources
+2026-03-25 08:23:33 - app.services.content_generation - INFO - Content generation completed successfully in 54.22s
+2026-03-25 08:23:33 - app.services.content_generation - INFO - Total tokens used: 49285 input, 2945 output
+2026-03-25 08:23:33 - app.services.content_generation - INFO - Total cost: $0.169996
+2026-03-25 08:23:33 - app.services.content_generation - INFO - Content saved to: /app/results/content-generation/8a9cb765-40d2-46b9-8b09-de0b3e4a9d1e_20260325_082333_content.md
+2026-03-25 08:23:33 - app.services.content_generation - INFO - Response saved to: /app/results/content-generation/8a9cb765-40d2-46b9-8b09-de0b3e4a9d1e_20260325_082333_response.json
+2026-03-25 08:23:33 - app.services.content_generation - INFO - ✅ Results saved successfully:
+2026-03-25 08:23:33 - app.services.content_generation - INFO -    📄 Content: /app/results/content-generation/8a9cb765-40d2-46b9-8b09-de0b3e4a9d1e_20260325_082333_content.md
+2026-03-25 08:23:33 - app.services.content_generation - INFO -    📊 Response: /app/results/content-generation/8a9cb765-40d2-46b9-8b09-de0b3e4a9d1e_20260325_082333_response.json
+2026-03-25 08:23:33 - app.routers.content_generation - INFO - Content generation completed for document 7d694138-ef55-4a64-9677-51abffd39968 in 54.22s
+2026-03-25 08:23:33 - app.routers.content_generation - INFO - Generated 4 queries and consulted 4 sources
+2026-03-25 08:23:33 - app.routers.content_generation - INFO - Input tokens: 49285, Output tokens: 2945, Total cost: $0.169996
+2026-03-25 08:23:34 - root - INFO - Response: 200 user_id=sharanya.balachandran@irisbusiness.com processing_time=55.0588s
+2026-03-25 09:10:57 - root - INFO - Request: POST http://iriscopilot.irisbusiness.com/api/v1/query/document user_id=sharanya.balachandran@irisbusiness.com
+2026-03-25 09:10:57 - app.routers.query - INFO - Received query request for document 7d694138-ef55-4a64-9677-51abffd39968, conversation_id: 8a9cb765-40d2-46b9-8b09-de0b3e4a9d1e, enable_reranking: None
+2026-03-25 09:10:57 - app.routers.query - INFO - Using provided conversation_id: 8a9cb765-40d2-46b9-8b09-de0b3e4a9d1e
+2026-03-25 09:10:58 - app.services.database - INFO - No conversation history found for document 7d694138-ef55-4a64-9677-51abffd39968, conversation 8a9cb765-40d2-46b9-8b09-de0b3e4a9d1e
+2026-03-25 09:10:58 - app.core.auth - INFO - ✅ Azure credentials: USING ENVIRONMENT VARIABLES (.env)
+2026-03-25 09:10:58 - app.services.chatbot - INFO - Processing query for document 7d694138-ef55-4a64-9677-51abffd39968: What is the revenue from italy
+2026-03-25 09:10:58 - app.services.token_tracker - INFO - Token tracking initialized for document: 7d694138-ef55-4a64-9677-51abffd39968
+2026-03-25 09:10:58 - app.services.chatbot - INFO - Starting new conversation - adding system prompt
+2026-03-25 09:10:58 - app.services.chatbot - INFO - LLM iteration 1
+2026-03-25 09:10:59 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 1466, Output: 32, Total: 1498, Cost: $0.003188
+2026-03-25 09:10:59 - app.services.chatbot - INFO - LLM response (iteration 1): None
+2026-03-25 09:10:59 - app.services.chatbot - INFO - LLM requested 1 function calls
+2026-03-25 09:10:59 - app.services.chatbot - INFO - Function call arguments: {'query': 'revenue from Italy', 'data_category': 'consolidated', 'retrieve_priority_tables': True}
+2026-03-25 09:10:59 - app.services.chatbot - INFO - Executing function: combined_search with args: {'query': 'revenue from Italy', 'data_category': 'consolidated', 'retrieve_priority_tables': True}
+2026-03-25 09:10:59 - app.services.retrieval - INFO - Starting semantic search for document 7d694138-ef55-4a64-9677-51abffd39968 with query: 'revenue from Italy...'
+2026-03-25 09:10:59 - app.services.retrieval - INFO - No chunk_types specified, searching all chunk types
+2026-03-25 09:10:59 - app.services.vector_service - INFO - 🔍 VECTOR SEARCH: Retrieving 50 candidates for reranking (rerank_top_k=50, limit=20)
+2026-03-25 09:11:00 - app.services.vector_service - INFO - Created payload indexes for collection: iris_doc_sharanya.balachandran@irisbusiness.com (including section_title, data_category, store, and is_priority indexes)
+2026-03-25 09:11:01 - app.services.vector_service - INFO - Qdrant vector search took 0.234 seconds
+2026-03-25 09:11:01 - app.services.vector_service - INFO - Vector search found 50 results for query: 'revenue from Italy...' (total: 0.421s)
+2026-03-25 09:11:01 - app.services.vector_service - INFO - 📊 INITIAL RESULTS: Found 50 candidates from vector search
+2026-03-25 09:11:01 - app.services.vector_service - INFO - 🔄 RERANKING: Starting reranking of 50 candidates
+2026-03-25 09:11:01 - app.services.vector_service - INFO - Applying reranking to 50 candidates
+2026-03-25 09:11:01 - app.services.reranking - INFO - Starting reranking for 50 candidates with query: 'revenue from Italy...'
+2026-03-25 09:11:01 - app.services.reranking - INFO - Computing reranking scores for 50 pairs...
+2026-03-25 09:11:04 - app.services.reranking - INFO - Reranking computation took 3.088 seconds
+2026-03-25 09:11:04 - app.services.reranking - INFO - Reranking completed in 3.088 seconds. Returned 20 results from 50 candidates
+2026-03-25 09:11:04 - app.services.reranking - INFO - Rank improvements: #14→#1, #12→#2, #49→#3
+2026-03-25 09:11:04 - app.services.vector_service - INFO - ✅ RERANKING COMPLETE: Returned 20 final results (took 3.088s)
+2026-03-25 09:11:04 - app.services.vector_service - INFO - 📤 FINAL OUTPUT: Returning 20 reranked results to LLM
+2026-03-25 09:11:04 - app.services.retrieval - INFO - Semantic search completed in 5.23 seconds
+2026-03-25 09:11:04 - app.services.retrieval - INFO - Starting table search for document 7d694138-ef55-4a64-9677-51abffd39968 with query: 'revenue from Italy...'
+2026-03-25 09:11:04 - app.services.vector_service - INFO - 🔍 VECTOR SEARCH: Retrieving 50 candidates for reranking (rerank_top_k=50, limit=20)
+2026-03-25 09:11:05 - app.services.vector_service - INFO - Created payload indexes for collection: iris_tables_sharanya.balachandran@irisbusiness.com (including section_title, data_category, store, and is_priority indexes)
+2026-03-25 09:11:06 - app.services.vector_service - INFO - Qdrant vector search took 0.079 seconds
+2026-03-25 09:11:06 - app.services.vector_service - INFO - Vector search found 0 results for query: 'revenue from Italy...' (total: 0.103s)
+2026-03-25 09:11:06 - app.services.vector_service - INFO - 📊 INITIAL RESULTS: Found 0 candidates from vector search
+2026-03-25 09:11:06 - app.services.vector_service - INFO - ⚠️ SKIPPING RERANKING: Insufficient candidates (0 < 3)
+2026-03-25 09:11:06 - app.services.vector_service - INFO - Skipping reranking: insufficient candidates (0)
+2026-03-25 09:11:06 - app.services.vector_service - INFO - 📤 FINAL OUTPUT: Returning 0 results to LLM
+2026-03-25 09:11:06 - app.services.retrieval - INFO - No table search results found for query: 'revenue from Italy'
+2026-03-25 09:11:06 - app.services.chatbot - INFO - Executed combined_search in iteration 1, call 1: Found 20 sections and 0 tables
+2026-03-25 09:11:08 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 30891, Output: 86, Total: 30977, Cost: $0.062470
+2026-03-25 09:11:08 - app.services.chatbot - INFO - Evaluate and respond response: {"continue":"no","remove_old_context_fully":"no","feedback":"","final_answer":"The revenue from Italy is 3,860,572,000 euro for the year 2024 (and 3,900,835,000 euro for 2023). This includes all sales realized in Italy, as well as sales in the Vatican City and the Republic of San Marino, and is on a consolidated basis."}
+2026-03-25 09:11:08 - app.services.chatbot - INFO - Evaluate and respond result: continue=no, remove_old_context_fully=no
+2026-03-25 09:11:08 - app.services.chatbot - INFO - Iteration loop terminated after 1 iterations (evaluation: no)
+2026-03-25 09:11:08 - app.services.token_tracker - INFO - Token usage saved to processed_docs/7d694138-ef55-4a64-9677-51abffd39968/token_usage.json
+2026-03-25 09:11:08 - app.services.chatbot - INFO - Extracted metadata for 18 unique sources
+2026-03-25 09:11:08 - app.services.context_manager - INFO - Context management: No cleanup needed (881/128000 tokens, 0.7%)
+2026-03-25 09:11:08 - app.services.database - INFO - Saved conversation history for document 7d694138-ef55-4a64-9677-51abffd39968, conversation 8a9cb765-40d2-46b9-8b09-de0b3e4a9d1e
+2026-03-25 09:11:08 - app.services.conversation_persistence - INFO - Saved new conversation with system prompt and 3 messages
+2026-03-25 09:11:08 - app.routers.query - INFO - Query processed successfully for document 7d694138-ef55-4a64-9677-51abffd39968 in 10.85s - Input tokens: 32357, Output tokens: 118, Total cost: $0.065658
+2026-03-25 09:11:08 - root - INFO - Response: 200 user_id=sharanya.balachandran@irisbusiness.com processing_time=11.0365s
+2026-03-25 09:42:44 - root - INFO - Request: POST http://iriscopilot.irisbusiness.com/api/v1/content-generation/generate user_id=sharanya.balachandran@irisbusiness.com
+2026-03-25 09:42:44 - app.routers.content_generation - INFO - Received content generation request for document 7d694138-ef55-4a64-9677-51abffd39968, conversation_id: 8a9cb765-40d2-46b9-8b09-de0b3e4a9d1e
+2026-03-25 09:42:44 - app.routers.content_generation - INFO - Content request: Please draft accounting policy for inventories in italian
+2026-03-25 09:42:44 - app.routers.content_generation - INFO - Using provided conversation_id: 8a9cb765-40d2-46b9-8b09-de0b3e4a9d1e
+2026-03-25 09:42:44 - app.services.content_generation - INFO - Starting content generation for document 7d694138-ef55-4a64-9677-51abffd39968
+2026-03-25 09:42:45 - app.services.content_generation - INFO - Generated 4 search queries via function calling
+2026-03-25 09:42:45 - app.services.content_generation - INFO - Executing 4 queries in parallel (max 4 concurrent)
+2026-03-25 09:42:45 - app.services.content_generation - INFO - Executing query 1: principi contabili italiani per la valutazione delle rimanenze di magazzino
+2026-03-25 09:42:45 - app.services.chatbot - INFO - Processing query for document 7d694138-ef55-4a64-9677-51abffd39968: principi contabili italiani per la valutazione delle rimanenze di magazzino
+2026-03-25 09:42:45 - app.services.token_tracker - INFO - Token tracking initialized for document: 7d694138-ef55-4a64-9677-51abffd39968
+2026-03-25 09:42:45 - app.services.chatbot - INFO - Starting new conversation - adding system prompt
+2026-03-25 09:42:45 - app.services.chatbot - INFO - LLM iteration 1
+2026-03-25 09:42:46 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 1476, Output: 39, Total: 1515, Cost: $0.003264
+2026-03-25 09:42:46 - app.services.chatbot - INFO - LLM response (iteration 1): None
+2026-03-25 09:42:46 - app.services.chatbot - INFO - LLM requested 1 function calls
+2026-03-25 09:42:46 - app.services.chatbot - INFO - Function call arguments: {'query': 'principi contabili italiani per la valutazione delle rimanenze di magazzino', 'data_category': 'consolidated'}
+2026-03-25 09:42:46 - app.services.chatbot - INFO - Executing function: combined_search with args: {'query': 'principi contabili italiani per la valutazione delle rimanenze di magazzino', 'data_category': 'consolidated'}
+2026-03-25 09:42:46 - app.services.retrieval - INFO - Starting semantic search for document 7d694138-ef55-4a64-9677-51abffd39968 with query: 'principi contabili italiani per la valutazione delle rimanenze di magazzino...'
+2026-03-25 09:42:46 - app.services.retrieval - INFO - No chunk_types specified, searching all chunk types
+2026-03-25 09:42:46 - app.services.retrieval - WARNING - No vectors found for semantic search - document may not be processed yet
+2026-03-25 09:42:46 - app.services.retrieval - INFO - Starting table search for document 7d694138-ef55-4a64-9677-51abffd39968 with query: 'principi contabili italiani per la valutazione delle rimanenze di magazzino...'
+2026-03-25 09:42:47 - app.services.retrieval - WARNING - No table vectors found for document 7d694138-ef55-4a64-9677-51abffd39968
+2026-03-25 09:42:47 - app.services.chatbot - INFO - Executed combined_search in iteration 1, call 1: Found 0 sections and 0 tables
+2026-03-25 09:42:48 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 2137, Output: 79, Total: 2216, Cost: $0.004906
+2026-03-25 09:42:48 - app.services.chatbot - INFO - Evaluate and respond response: {"continue":"yes","remove_old_context_fully":"yes","feedback":"No information was found in the first search. Try searching with variations, such as 'criteri di valutazione delle rimanenze di magazzino', 'rimanenze magazzino bilancio', or search for relevant accounting standards or policy notes related to inventory valuation in the document.","final_answer":null}
+2026-03-25 09:42:48 - app.services.chatbot - INFO - Evaluate and respond result: continue=yes, remove_old_context_fully=yes
+2026-03-25 09:42:48 - app.services.chatbot - INFO - Clearing function call context and continuing to iteration 2
+2026-03-25 09:42:48 - app.services.chatbot - INFO - Continuing to iteration 2 with feedback: No information was found in the first search. Try searching with variations, such as 'criteri di valutazione delle rimanenze di magazzino', 'rimanenze magazzino bilancio', or search for relevant accounting standards or policy notes related to inventory valuation in the document.
+2026-03-25 09:42:48 - app.services.chatbot - INFO - LLM iteration 2
+2026-03-25 09:42:48 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 1383, Output: 68, Total: 1451, Cost: $0.003310
+2026-03-25 09:42:48 - app.services.chatbot - INFO - LLM response (iteration 2): None
+2026-03-25 09:42:48 - app.services.chatbot - INFO - LLM requested 1 function calls
+2026-03-25 09:42:48 - app.services.chatbot - INFO - Function call arguments: {'query': 'criteri di valutazione delle rimanenze di magazzino principi contabili italiani', 'chunk_types': ['semantic_chunk', 'table_chunk'], 'section_filters': ['Principi contabili', 'Nota integrativa'], 'data_category': 'consolidated', 'retrieve_priority_tables': False}
+2026-03-25 09:42:48 - app.services.chatbot - INFO - Executing function: combined_search with args: {'query': 'criteri di valutazione delle rimanenze di magazzino principi contabili italiani', 'chunk_types': ['semantic_chunk', 'table_chunk'], 'section_filters': ['Principi contabili', 'Nota integrativa'], 'data_category': 'consolidated', 'retrieve_priority_tables': False}
+2026-03-25 09:42:48 - app.services.retrieval - INFO - Starting semantic search for document 7d694138-ef55-4a64-9677-51abffd39968 with query: 'criteri di valutazione delle rimanenze di magazzino principi contabili italiani...'
+2026-03-25 09:42:48 - app.services.retrieval - INFO - Applying section filters: ['Principi contabili', 'Nota integrativa']
+2026-03-25 09:42:49 - app.services.retrieval - WARNING - No vectors found for semantic search - document may not be processed yet
+2026-03-25 09:42:49 - app.services.retrieval - INFO - Starting table search for document 7d694138-ef55-4a64-9677-51abffd39968 with query: 'criteri di valutazione delle rimanenze di magazzino principi contabili italiani...'
+2026-03-25 09:42:49 - app.services.retrieval - WARNING - No table vectors found for document 7d694138-ef55-4a64-9677-51abffd39968
+2026-03-25 09:42:49 - app.services.chatbot - INFO - Executed combined_search in iteration 2, call 1: Found 0 sections and 0 tables
+2026-03-25 09:42:50 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 2107, Output: 111, Total: 2218, Cost: $0.005102
+2026-03-25 09:42:50 - app.services.chatbot - INFO - Evaluate and respond response: {"continue":"yes","remove_old_context_fully":"no","feedback":"No relevant information was found in this iteration. The search should be broadened: remove section filters, try different keyword variations (e.g., 'rimanenze', 'inventario', 'valutazione', 'metodi di valutazione'), and look for any references to accounting standards (OIC, IAS/IFRS) or inventory policies. Consider searching across all document sections and both data categories (standalone and consolidated) to maximize coverage.","final_answer":null}
+2026-03-25 09:42:50 - app.services.chatbot - INFO - Evaluate and respond result: continue=yes, remove_old_context_fully=no
+2026-03-25 09:42:50 - app.services.chatbot - INFO - Continuing to iteration 3 with feedback: No relevant information was found in this iteration. The search should be broadened: remove section filters, try different keyword variations (e.g., 'rimanenze', 'inventario', 'valutazione', 'metodi di valutazione'), and look for any references to accounting standards (OIC, IAS/IFRS) or inventory policies. Consider searching across all document sections and both data categories (standalone and consolidated) to maximize coverage.
+2026-03-25 09:42:50 - app.services.chatbot - INFO - LLM iteration 3
+2026-03-25 09:42:54 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 1739, Output: 162, Total: 1901, Cost: $0.004774
+2026-03-25 09:42:54 - app.services.chatbot - INFO - LLM response (iteration 3): Non sono riuscito a trovare informazioni specifiche nel documento riguardo ai "principi contabili italiani per la valutazione delle rimanenze di magazzino" né nei principi contabili né nella nota integrativa.
+
+Per migliorare ulteriormente la ricerca, suggerisco di esplorare con le seguenti variazioni chiave, senza filtri di sezioni:
+- "rimanenze"
+- "metodi di valutazione"
+- "inventario"
+- "OIC"
+- "criteri di valutazione"
+
+Se vuoi, posso provare una ricerca più ampia su tutto il documento usando queste varianti per identificare ogni riferimento rilevante a principi contabili italiani applicati alle rimanenze di magazzino. Fammi sapere se vuoi procedere in questo modo!
+2026-03-25 09:42:54 - app.services.chatbot - INFO - No tool calls, so final answer is the message content
+2026-03-25 09:42:54 - app.services.chatbot - WARNING - Reached max iterations (3) without final answer - generating response with accumulated context
+2026-03-25 09:42:55 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 1402, Output: 152, Total: 1554, Cost: $0.004020
+2026-03-25 09:42:55 - app.services.chatbot - INFO - Generated final answer using accumulated context after 3 iterations
+2026-03-25 09:42:55 - app.services.token_tracker - INFO - Token usage saved to processed_docs/7d694138-ef55-4a64-9677-51abffd39968/token_usage.json
+2026-03-25 09:42:55 - app.services.chatbot - INFO - Extracted metadata for 0 unique sources
+2026-03-25 09:42:55 - app.services.content_generation - INFO - Executing query 2: normativa italiana sulle politiche contabili delle scorte
+2026-03-25 09:42:55 - app.services.chatbot - INFO - Processing query for document 7d694138-ef55-4a64-9677-51abffd39968: normativa italiana sulle politiche contabili delle scorte
+2026-03-25 09:42:55 - app.services.token_tracker - INFO - Token tracking initialized for document: 7d694138-ef55-4a64-9677-51abffd39968
+2026-03-25 09:42:55 - app.services.chatbot - INFO - Starting new conversation - adding system prompt
+2026-03-25 09:42:55 - app.services.chatbot - INFO - LLM iteration 1
+2026-03-25 09:42:56 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 1470, Output: 33, Total: 1503, Cost: $0.003204
+2026-03-25 09:42:56 - app.services.chatbot - INFO - LLM response (iteration 1): None
+2026-03-25 09:42:56 - app.services.chatbot - INFO - LLM requested 1 function calls
+2026-03-25 09:42:56 - app.services.chatbot - INFO - Function call arguments: {'query': 'normativa italiana sulle politiche contabili delle scorte', 'data_category': 'consolidated'}
+2026-03-25 09:42:56 - app.services.chatbot - INFO - Executing function: combined_search with args: {'query': 'normativa italiana sulle politiche contabili delle scorte', 'data_category': 'consolidated'}
+2026-03-25 09:42:56 - app.services.retrieval - INFO - Starting semantic search for document 7d694138-ef55-4a64-9677-51abffd39968 with query: 'normativa italiana sulle politiche contabili delle scorte...'
+2026-03-25 09:42:56 - app.services.retrieval - INFO - No chunk_types specified, searching all chunk types
+2026-03-25 09:42:56 - app.services.retrieval - WARNING - No vectors found for semantic search - document may not be processed yet
+2026-03-25 09:42:56 - app.services.retrieval - INFO - Starting table search for document 7d694138-ef55-4a64-9677-51abffd39968 with query: 'normativa italiana sulle politiche contabili delle scorte...'
+2026-03-25 09:42:56 - app.services.retrieval - WARNING - No table vectors found for document 7d694138-ef55-4a64-9677-51abffd39968
+2026-03-25 09:42:56 - app.services.chatbot - INFO - Executed combined_search in iteration 1, call 1: Found 0 sections and 0 tables
+2026-03-25 09:42:58 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 2107, Output: 95, Total: 2202, Cost: $0.004974
+2026-03-25 09:42:58 - app.services.chatbot - INFO - Evaluate and respond response: {"continue":"yes","remove_old_context_fully":"yes","feedback":"Nessuna informazione sulla normativa italiana relativa alle politiche contabili delle scorte è stata trovata. Ripetere la ricerca o espandere con altri termini chiave collegati come 'principi contabili italiani', 'OIC', 'scorte', 'inventory accounting policies', oppure ricercare nelle note esplicative/relazione sulla gestione.","final_answer":null}
+2026-03-25 09:42:58 - app.services.chatbot - INFO - Evaluate and respond result: continue=yes, remove_old_context_fully=yes
+2026-03-25 09:42:58 - app.services.chatbot - INFO - Clearing function call context and continuing to iteration 2
+2026-03-25 09:42:58 - app.services.chatbot - INFO - Continuing to iteration 2 with feedback: Nessuna informazione sulla normativa italiana relativa alle politiche contabili delle scorte è stata trovata. Ripetere la ricerca o espandere con altri termini chiave collegati come 'principi contabili italiani', 'OIC', 'scorte', 'inventory accounting policies', oppure ricercare nelle note esplicative/relazione sulla gestione.
+2026-03-25 09:42:58 - app.services.chatbot - INFO - LLM iteration 2
+2026-03-25 09:42:58 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 1393, Output: 69, Total: 1462, Cost: $0.003338
+2026-03-25 09:42:58 - app.services.chatbot - INFO - LLM response (iteration 2): None
+2026-03-25 09:42:58 - app.services.chatbot - INFO - LLM requested 1 function calls
+2026-03-25 09:42:58 - app.services.chatbot - INFO - Function call arguments: {'query': 'normativa italiana politiche contabili scorte OIC principi contabili inventory accounting policies', 'chunk_types': ['semantic_chunk', 'table_chunk'], 'section_filters': ['Note esplicative', 'Relazione sulla gestione'], 'data_category': 'not_applicable', 'retrieve_priority_tables': False}
+2026-03-25 09:42:58 - app.services.chatbot - INFO - Executing function: combined_search with args: {'query': 'normativa italiana politiche contabili scorte OIC principi contabili inventory accounting policies', 'chunk_types': ['semantic_chunk', 'table_chunk'], 'section_filters': ['Note esplicative', 'Relazione sulla gestione'], 'data_category': 'not_applicable', 'retrieve_priority_tables': False}
+2026-03-25 09:42:58 - app.services.retrieval - INFO - Starting semantic search for document 7d694138-ef55-4a64-9677-51abffd39968 with query: 'normativa italiana politiche contabili scorte OIC principi contabili inventory accounting policies...'
+2026-03-25 09:42:58 - app.services.retrieval - INFO - Applying section filters: ['Note esplicative', 'Relazione sulla gestione']
+2026-03-25 09:42:59 - app.services.retrieval - WARNING - No vectors found for semantic search - document may not be processed yet
+2026-03-25 09:42:59 - app.services.retrieval - INFO - Starting table search for document 7d694138-ef55-4a64-9677-51abffd39968 with query: 'normativa italiana politiche contabili scorte OIC principi contabili inventory accounting policies...'
+2026-03-25 09:42:59 - app.services.retrieval - WARNING - No table vectors found for document 7d694138-ef55-4a64-9677-51abffd39968
+2026-03-25 09:42:59 - app.services.chatbot - INFO - Executed combined_search in iteration 2, call 1: Found 0 sections and 0 tables
+2026-03-25 09:43:00 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 2113, Output: 100, Total: 2213, Cost: $0.005026
+2026-03-25 09:43:00 - app.services.chatbot - INFO - Evaluate and respond response: {"continue":"yes","remove_old_context_fully":"no","feedback":"Non sono stati trovati risultati nei documenti, né nelle note esplicative né nella relazione sulla gestione. Espandere la ricerca includendo altri termini chiave correlati come 'scorte', 'valutazione delle scorte', 'criteri contabili', 'inventario', 'metodi di valutazione', oppure effettuare una ricerca generica senza filtri di sezione.","final_answer":null}
+2026-03-25 09:43:00 - app.services.chatbot - INFO - Evaluate and respond result: continue=yes, remove_old_context_fully=no
+2026-03-25 09:43:00 - app.services.chatbot - INFO - Continuing to iteration 3 with feedback: Non sono stati trovati risultati nei documenti, né nelle note esplicative né nella relazione sulla gestione. Espandere la ricerca includendo altri termini chiave correlati come 'scorte', 'valutazione delle scorte', 'criteri contabili', 'inventario', 'metodi di valutazione', oppure effettuare una ricerca generica senza filtri di sezione.
+2026-03-25 09:43:00 - app.services.chatbot - INFO - LLM iteration 3
+2026-03-25 09:43:03 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 1739, Output: 134, Total: 1873, Cost: $0.004550
+2026-03-25 09:43:03 - app.services.chatbot - INFO - LLM response (iteration 3): Nel documento richiesto non sono presenti informazioni relative alla normativa italiana sulle politiche contabili delle scorte, né riferimenti agli OIC, ai principi contabili italiani, né dettagli su inventario o metodi di valutazione delle scorte nelle sezioni Note esplicative o Relazione sulla gestione.
+
+Se hai bisogno di approfondimenti sulla normativa (come l'OIC 13 che disciplina la contabilizzazione delle scorte secondo i principi italiani), oppure vuoi ricercare tali riferimenti all'interno di altri documenti o altre sezioni, posso estendere la ricerca o suggerire fonti normative esterne. Fammi sapere come preferisci procedere!
+2026-03-25 09:43:03 - app.services.chatbot - INFO - No tool calls, so final answer is the message content
+2026-03-25 09:43:03 - app.services.chatbot - WARNING - Reached max iterations (3) without final answer - generating response with accumulated context
+2026-03-25 09:43:05 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 1396, Output: 154, Total: 1550, Cost: $0.004024
+2026-03-25 09:43:05 - app.services.chatbot - INFO - Generated final answer using accumulated context after 3 iterations
+2026-03-25 09:43:05 - app.services.token_tracker - INFO - Token usage saved to processed_docs/7d694138-ef55-4a64-9677-51abffd39968/token_usage.json
+2026-03-25 09:43:05 - app.services.chatbot - INFO - Extracted metadata for 0 unique sources
+2026-03-25 09:43:05 - app.services.content_generation - INFO - Executing query 3: best practice per la contabilizzazione delle rimanenze secondo OIC e IFRS
+2026-03-25 09:43:05 - app.services.chatbot - INFO - Processing query for document 7d694138-ef55-4a64-9677-51abffd39968: best practice per la contabilizzazione delle rimanenze secondo OIC e IFRS
+2026-03-25 09:43:05 - app.services.token_tracker - INFO - Token tracking initialized for document: 7d694138-ef55-4a64-9677-51abffd39968
+2026-03-25 09:43:05 - app.services.chatbot - INFO - Starting new conversation - adding system prompt
+2026-03-25 09:43:05 - app.services.chatbot - INFO - LLM iteration 1
+2026-03-25 09:43:06 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 1476, Output: 105, Total: 1581, Cost: $0.003792
+2026-03-25 09:43:06 - app.services.chatbot - INFO - LLM response (iteration 1): None
+2026-03-25 09:43:06 - app.services.chatbot - INFO - LLM requested 2 function calls
+2026-03-25 09:43:06 - app.services.chatbot - INFO - Function call arguments: {'query': 'best practice per la contabilizzazione delle rimanenze secondo OIC', 'chunk_types': ['semantic_chunk', 'table_chunk'], 'data_category': 'consolidated'}
+2026-03-25 09:43:06 - app.services.chatbot - INFO - Executing function: combined_search with args: {'query': 'best practice per la contabilizzazione delle rimanenze secondo OIC', 'chunk_types': ['semantic_chunk', 'table_chunk'], 'data_category': 'consolidated'}
+2026-03-25 09:43:06 - app.services.retrieval - INFO - Starting semantic search for document 7d694138-ef55-4a64-9677-51abffd39968 with query: 'best practice per la contabilizzazione delle rimanenze secondo OIC...'
+2026-03-25 09:43:06 - app.services.retrieval - WARNING - No vectors found for semantic search - document may not be processed yet
+2026-03-25 09:43:06 - app.services.retrieval - INFO - Starting table search for document 7d694138-ef55-4a64-9677-51abffd39968 with query: 'best practice per la contabilizzazione delle rimanenze secondo OIC...'
+2026-03-25 09:43:06 - app.services.retrieval - WARNING - No table vectors found for document 7d694138-ef55-4a64-9677-51abffd39968
+2026-03-25 09:43:06 - app.services.chatbot - INFO - Executed combined_search in iteration 1, call 1: Found 0 sections and 0 tables
+2026-03-25 09:43:06 - app.services.chatbot - INFO - Function call arguments: {'query': 'best practice per la contabilizzazione delle rimanenze secondo IFRS', 'chunk_types': ['semantic_chunk', 'table_chunk'], 'data_category': 'consolidated'}
+2026-03-25 09:43:06 - app.services.chatbot - INFO - Executing function: combined_search with args: {'query': 'best practice per la contabilizzazione delle rimanenze secondo IFRS', 'chunk_types': ['semantic_chunk', 'table_chunk'], 'data_category': 'consolidated'}
+2026-03-25 09:43:06 - app.services.retrieval - INFO - Starting semantic search for document 7d694138-ef55-4a64-9677-51abffd39968 with query: 'best practice per la contabilizzazione delle rimanenze secondo IFRS...'
+2026-03-25 09:43:06 - app.services.retrieval - WARNING - No vectors found for semantic search - document may not be processed yet
+2026-03-25 09:43:06 - app.services.retrieval - INFO - Starting table search for document 7d694138-ef55-4a64-9677-51abffd39968 with query: 'best practice per la contabilizzazione delle rimanenze secondo IFRS...'
+2026-03-25 09:43:06 - app.services.retrieval - WARNING - No table vectors found for document 7d694138-ef55-4a64-9677-51abffd39968
+2026-03-25 09:43:06 - app.services.chatbot - INFO - Executed combined_search in iteration 1, call 2: Found 0 sections and 0 tables
+2026-03-25 09:43:08 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 2438, Output: 71, Total: 2509, Cost: $0.005444
+2026-03-25 09:43:08 - app.services.chatbot - INFO - Evaluate and respond response: {"continue":"yes","remove_old_context_fully":"no","feedback":"No relevant information found regarding best practices for inventory accounting under OIC and IFRS. Try searching for sections related to inventory accounting policies, rimanenze, OIC, and IFRS in the document, or broader sections on accounting standards and principles.","final_answer":null}
+2026-03-25 09:43:08 - app.services.chatbot - INFO - Evaluate and respond result: continue=yes, remove_old_context_fully=no
+2026-03-25 09:43:08 - app.services.chatbot - INFO - Continuing to iteration 2 with feedback: No relevant information found regarding best practices for inventory accounting under OIC and IFRS. Try searching for sections related to inventory accounting policies, rimanenze, OIC, and IFRS in the document, or broader sections on accounting standards and principles.
+2026-03-25 09:43:08 - app.services.chatbot - INFO - LLM iteration 2
+2026-03-25 09:43:10 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 2012, Output: 143, Total: 2155, Cost: $0.005168
+2026-03-25 09:43:10 - app.services.chatbot - INFO - LLM response (iteration 2): Non sono presenti informazioni specifiche nel documento relative alle best practice per la contabilizzazione delle rimanenze secondo OIC e IFRS. Non risultano sezioni o tabelle elaborate che riportino politiche contabili delle rimanenze, principi contabili OIC o IFRS, né linee guida dettagliate su tali temi.
+
+Se hai bisogno di una sintesi generale sui best practice adottate secondo OIC e IFRS per le rimanenze, posso fornirla sulla base delle normative ufficiali, ma dal documento fornito non emergono contenuti utili a rispondere direttamente alla tua richiesta. Vuoi una sintesi normativa oppure vuoi che cerchi con parole chiave diverse?
+2026-03-25 09:43:10 - app.services.chatbot - INFO - No tool calls, so final answer is the message content
+2026-03-25 09:43:10 - app.services.token_tracker - INFO - Token usage saved to processed_docs/7d694138-ef55-4a64-9677-51abffd39968/token_usage.json
+2026-03-25 09:43:10 - app.services.chatbot - INFO - Extracted metadata for 0 unique sources
+2026-03-25 09:43:10 - app.services.content_generation - INFO - Executing query 4: esempi di policy contabile per inventari in aziende italiane
+2026-03-25 09:43:10 - app.services.chatbot - INFO - Processing query for document 7d694138-ef55-4a64-9677-51abffd39968: esempi di policy contabile per inventari in aziende italiane
+2026-03-25 09:43:10 - app.services.token_tracker - INFO - Token tracking initialized for document: 7d694138-ef55-4a64-9677-51abffd39968
+2026-03-25 09:43:10 - app.services.chatbot - INFO - Starting new conversation - adding system prompt
+2026-03-25 09:43:10 - app.services.chatbot - INFO - LLM iteration 1
+2026-03-25 09:43:12 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 1473, Output: 41, Total: 1514, Cost: $0.003274
+2026-03-25 09:43:12 - app.services.chatbot - INFO - LLM response (iteration 1): None
+2026-03-25 09:43:12 - app.services.chatbot - INFO - LLM requested 1 function calls
+2026-03-25 09:43:12 - app.services.chatbot - INFO - Function call arguments: {'query': 'esempi di policy contabile per inventari in aziende italiane', 'data_category': 'consolidated', 'retrieve_priority_tables': False}
+2026-03-25 09:43:12 - app.services.chatbot - INFO - Executing function: combined_search with args: {'query': 'esempi di policy contabile per inventari in aziende italiane', 'data_category': 'consolidated', 'retrieve_priority_tables': False}
+2026-03-25 09:43:12 - app.services.retrieval - INFO - Starting semantic search for document 7d694138-ef55-4a64-9677-51abffd39968 with query: 'esempi di policy contabile per inventari in aziende italiane...'
+2026-03-25 09:43:12 - app.services.retrieval - INFO - No chunk_types specified, searching all chunk types
+2026-03-25 09:43:12 - app.services.retrieval - WARNING - No vectors found for semantic search - document may not be processed yet
+2026-03-25 09:43:12 - app.services.retrieval - INFO - Starting table search for document 7d694138-ef55-4a64-9677-51abffd39968 with query: 'esempi di policy contabile per inventari in aziende italiane...'
+2026-03-25 09:43:12 - app.services.retrieval - WARNING - No table vectors found for document 7d694138-ef55-4a64-9677-51abffd39968
+2026-03-25 09:43:12 - app.services.chatbot - INFO - Executed combined_search in iteration 1, call 1: Found 0 sections and 0 tables
+2026-03-25 09:43:13 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 2132, Output: 75, Total: 2207, Cost: $0.004864
+2026-03-25 09:43:13 - app.services.chatbot - INFO - Evaluate and respond response: {"continue":"yes","remove_old_context_fully":"yes","feedback":"Non sono disponibili risultati né esempi di policy contabile sugli inventari. Prova una ricerca più ampia sulle regole di contabilizzazione delle rimanenze, o cerca nel testo generale delle note esplicative o nella sezione principi contabili applicati.","final_answer":null}
+2026-03-25 09:43:13 - app.services.chatbot - INFO - Evaluate and respond result: continue=yes, remove_old_context_fully=yes
+2026-03-25 09:43:13 - app.services.chatbot - INFO - Clearing function call context and continuing to iteration 2
+2026-03-25 09:43:13 - app.services.chatbot - INFO - Continuing to iteration 2 with feedback: Non sono disponibili risultati né esempi di policy contabile sugli inventari. Prova una ricerca più ampia sulle regole di contabilizzazione delle rimanenze, o cerca nel testo generale delle note esplicative o nella sezione principi contabili applicati.
+2026-03-25 09:43:13 - app.services.chatbot - INFO - LLM iteration 2
+2026-03-25 09:43:14 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 1376, Output: 83, Total: 1459, Cost: $0.003416
+2026-03-25 09:43:14 - app.services.chatbot - INFO - LLM response (iteration 2): None
+2026-03-25 09:43:14 - app.services.chatbot - INFO - LLM requested 1 function calls
+2026-03-25 09:43:14 - app.services.chatbot - INFO - Function call arguments: {'query': 'policy contabile per inventari, regole di contabilizzazione delle rimanenze, principi contabili applicati alle rimanenze, inventari', 'chunk_types': ['semantic_chunk', 'table_chunk'], 'section_filters': ['Principi contabili applicati', 'Note esplicative'], 'data_category': 'consolidated', 'retrieve_priority_tables': False}
+2026-03-25 09:43:14 - app.services.chatbot - INFO - Executing function: combined_search with args: {'query': 'policy contabile per inventari, regole di contabilizzazione delle rimanenze, principi contabili applicati alle rimanenze, inventari', 'chunk_types': ['semantic_chunk', 'table_chunk'], 'section_filters': ['Principi contabili applicati', 'Note esplicative'], 'data_category': 'consolidated', 'retrieve_priority_tables': False}
+2026-03-25 09:43:14 - app.services.retrieval - INFO - Starting semantic search for document 7d694138-ef55-4a64-9677-51abffd39968 with query: 'policy contabile per inventari, regole di contabilizzazione delle rimanenze, principi contabili appl...'
+2026-03-25 09:43:14 - app.services.retrieval - INFO - Applying section filters: ['Principi contabili applicati', 'Note esplicative']
+2026-03-25 09:43:14 - app.services.retrieval - WARNING - No vectors found for semantic search - document may not be processed yet
+2026-03-25 09:43:14 - app.services.retrieval - INFO - Starting table search for document 7d694138-ef55-4a64-9677-51abffd39968 with query: 'policy contabile per inventari, regole di contabilizzazione delle rimanenze, principi contabili appl...'
+2026-03-25 09:43:15 - app.services.retrieval - WARNING - No table vectors found for document 7d694138-ef55-4a64-9677-51abffd39968
+2026-03-25 09:43:15 - app.services.chatbot - INFO - Executed combined_search in iteration 2, call 1: Found 0 sections and 0 tables
+2026-03-25 09:43:16 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 2139, Output: 121, Total: 2260, Cost: $0.005246
+2026-03-25 09:43:16 - app.services.chatbot - INFO - Evaluate and respond response: {"continue":"yes","remove_old_context_fully":"yes","feedback":"Non è stata individuata alcuna informazione né esempi sulle policy contabili per inventari. Allarga la ricerca a tutto il documento senza filtri di sezione, cerca termini come 'inventari', 'rimanenze', 'valutazione inventari', 'policy contabile inventari', 'principi contabili inventari', 'FIFO', 'LIFO', 'costo medio', 'valutazione rimanenze', includendo sia contenuto testuale che tabelle.","final_answer":null}
+2026-03-25 09:43:16 - app.services.chatbot - INFO - Evaluate and respond result: continue=yes, remove_old_context_fully=yes
+2026-03-25 09:43:16 - app.services.chatbot - INFO - Clearing function call context and continuing to iteration 3
+2026-03-25 09:43:16 - app.services.chatbot - INFO - Continuing to iteration 3 with feedback: Non è stata individuata alcuna informazione né esempi sulle policy contabili per inventari. Allarga la ricerca a tutto il documento senza filtri di sezione, cerca termini come 'inventari', 'rimanenze', 'valutazione inventari', 'policy contabile inventari', 'principi contabili inventari', 'FIFO', 'LIFO', 'costo medio', 'valutazione rimanenze', includendo sia contenuto testuale che tabelle.
+2026-03-25 09:43:16 - app.services.chatbot - INFO - LLM iteration 3
+2026-03-25 09:43:18 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 1422, Output: 75, Total: 1497, Cost: $0.003444
+2026-03-25 09:43:18 - app.services.chatbot - INFO - LLM response (iteration 3): None
+2026-03-25 09:43:18 - app.services.chatbot - INFO - LLM requested 1 function calls
+2026-03-25 09:43:18 - app.services.chatbot - INFO - Function call arguments: {'query': 'inventari, rimanenze, valutazione inventari, policy contabile inventari, principi contabili inventari, FIFO, LIFO, costo medio, valutazione rimanenze', 'chunk_types': ['semantic_chunk', 'table_chunk'], 'data_category': 'consolidated', 'retrieve_priority_tables': False}
+2026-03-25 09:43:18 - app.services.chatbot - INFO - Executing function: combined_search with args: {'query': 'inventari, rimanenze, valutazione inventari, policy contabile inventari, principi contabili inventari, FIFO, LIFO, costo medio, valutazione rimanenze', 'chunk_types': ['semantic_chunk', 'table_chunk'], 'data_category': 'consolidated', 'retrieve_priority_tables': False}
+2026-03-25 09:43:18 - app.services.retrieval - INFO - Starting semantic search for document 7d694138-ef55-4a64-9677-51abffd39968 with query: 'inventari, rimanenze, valutazione inventari, policy contabile inventari, principi contabili inventar...'
+2026-03-25 09:43:18 - app.services.retrieval - WARNING - No vectors found for semantic search - document may not be processed yet
+2026-03-25 09:43:18 - app.services.retrieval - INFO - Starting table search for document 7d694138-ef55-4a64-9677-51abffd39968 with query: 'inventari, rimanenze, valutazione inventari, policy contabile inventari, principi contabili inventar...'
+2026-03-25 09:43:19 - app.services.retrieval - WARNING - No table vectors found for document 7d694138-ef55-4a64-9677-51abffd39968
+2026-03-25 09:43:19 - app.services.chatbot - INFO - Executed combined_search in iteration 3, call 1: Found 0 sections and 0 tables
+2026-03-25 09:43:20 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 2175, Output: 92, Total: 2267, Cost: $0.005086
+2026-03-25 09:43:20 - app.services.chatbot - INFO - Evaluate and respond response: {"continue":"yes","remove_old_context_fully":"yes","feedback":"Il documento non contiene alcuna informazione né esempi sulle policy contabili per inventari (rimanenze). Non sono stati trovati risultati nei contenuti testuali né nelle tabelle. Se disponibile, prova a cercare in eventuali appendici, note integrative, o nella sezione relativa ai principi contabili adottati dall'azienda.","final_answer":null}
+2026-03-25 09:43:20 - app.services.chatbot - INFO - Evaluate and respond result: continue=yes, remove_old_context_fully=yes
+2026-03-25 09:43:20 - app.services.chatbot - INFO - Clearing function call context and continuing to iteration 4
+2026-03-25 09:43:20 - app.services.chatbot - INFO - Continuing to iteration 4 with feedback: Il documento non contiene alcuna informazione né esempi sulle policy contabili per inventari (rimanenze). Non sono stati trovati risultati nei contenuti testuali né nelle tabelle. Se disponibile, prova a cercare in eventuali appendici, note integrative, o nella sezione relativa ai principi contabili adottati dall'azienda.
+2026-03-25 09:43:20 - app.services.chatbot - WARNING - Reached max iterations (3) without final answer - generating response with accumulated context
+2026-03-25 09:43:23 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 975, Output: 249, Total: 1224, Cost: $0.003942
+2026-03-25 09:43:23 - app.services.chatbot - INFO - Generated final answer using accumulated context after 3 iterations
+2026-03-25 09:43:23 - app.services.token_tracker - INFO - Token usage saved to processed_docs/7d694138-ef55-4a64-9677-51abffd39968/token_usage.json
+2026-03-25 09:43:23 - app.services.chatbot - INFO - Extracted metadata for 0 unique sources
+2026-03-25 09:43:28 - app.services.content_generation - INFO - Content generation completed successfully in 43.88s
+2026-03-25 09:43:28 - app.services.content_generation - INFO - Total tokens used: 40055 input, 2644 output
+2026-03-25 09:43:28 - app.services.content_generation - INFO - Total cost: $0.147373
+2026-03-25 09:43:28 - app.services.content_generation - INFO - Content saved to: /app/results/content-generation/8a9cb765-40d2-46b9-8b09-de0b3e4a9d1e_20260325_094328_content.md
+2026-03-25 09:43:28 - app.services.content_generation - INFO - Response saved to: /app/results/content-generation/8a9cb765-40d2-46b9-8b09-de0b3e4a9d1e_20260325_094328_response.json
+2026-03-25 09:43:28 - app.services.content_generation - INFO - ✅ Results saved successfully:
+2026-03-25 09:43:28 - app.services.content_generation - INFO -    📄 Content: /app/results/content-generation/8a9cb765-40d2-46b9-8b09-de0b3e4a9d1e_20260325_094328_content.md
+2026-03-25 09:43:28 - app.services.content_generation - INFO -    📊 Response: /app/results/content-generation/8a9cb765-40d2-46b9-8b09-de0b3e4a9d1e_20260325_094328_response.json
+2026-03-25 09:43:28 - app.routers.content_generation - INFO - Content generation completed for document 7d694138-ef55-4a64-9677-51abffd39968 in 43.88s
+2026-03-25 09:43:28 - app.routers.content_generation - INFO - Generated 4 queries and consulted 4 sources
+2026-03-25 09:43:28 - app.routers.content_generation - INFO - Input tokens: 40055, Output tokens: 2644, Total cost: $0.147373
+2026-03-25 09:43:28 - root - INFO - Response: 200 user_id=sharanya.balachandran@irisbusiness.com processing_time=44.3860s
+2026-03-25 18:56:21 - root - INFO - Request: GET http://4.242.57.122/openapi.json user_id=n/a
+2026-03-25 18:56:21 - root - INFO - Response: 200 user_id=n/a processing_time=0.0014s

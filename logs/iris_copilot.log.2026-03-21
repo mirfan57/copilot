@@ -1,0 +1,24 @@
+2026-03-21 13:40:53 - root - INFO - Request: GET http://4.242.57.122/docs user_id=n/a
+2026-03-21 13:40:53 - root - INFO - Response: 200 user_id=n/a processing_time=0.0013s
+2026-03-21 13:40:53 - root - INFO - Request: GET http://4.242.57.122/docs/ user_id=n/a
+2026-03-21 13:40:53 - root - INFO - Response: 307 user_id=n/a processing_time=0.0010s
+2026-03-21 13:42:12 - root - INFO - Request: GET http://4.242.57.122/openapi.json user_id=n/a
+2026-03-21 13:42:12 - root - INFO - Response: 200 user_id=n/a processing_time=0.0035s
+2026-03-21 13:42:21 - root - INFO - Request: GET http://4.242.57.122/redoc user_id=n/a
+2026-03-21 13:42:21 - root - INFO - Response: 200 user_id=n/a processing_time=0.0010s
+2026-03-21 13:42:36 - root - INFO - Request: GET http://4.242.57.122/docs/introduction.html user_id=n/a
+2026-03-21 13:42:36 - root - INFO - Response: 404 user_id=n/a processing_time=0.0010s
+2026-03-21 13:43:02 - root - INFO - Request: GET http://4.242.57.122/docs/postman.json user_id=n/a
+2026-03-21 13:43:02 - root - INFO - Response: 404 user_id=n/a processing_time=0.0010s
+2026-03-21 13:43:56 - root - INFO - Request: GET http://4.242.57.122/docs/asyncapi user_id=n/a
+2026-03-21 13:43:56 - root - INFO - Response: 404 user_id=n/a processing_time=0.0053s
+2026-03-21 14:10:34 - root - INFO - Request: GET http://4.242.57.122/actuator/prometheus;/../../ user_id=n/a
+2026-03-21 14:10:34 - app.core.auth - INFO - No X-User-Id provided for GET /actuator/prometheus;/../../; user_id will be None
+2026-03-21 14:10:34 - app.core.auth - WARNING - API key missing for GET /actuator/prometheus;/../../ user_id=None
+2026-03-21 14:10:34 - root - INFO - Response: 401 user_id=n/a processing_time=0.0010s
+2026-03-21 14:11:17 - root - INFO - Request: POST http://4.242.57.122/ws/v1/cluster/apps/new-application user_id=n/a
+2026-03-21 14:11:17 - app.core.auth - INFO - No X-User-Id provided for POST /ws/v1/cluster/apps/new-application; user_id will be None
+2026-03-21 14:11:17 - app.core.auth - WARNING - API key missing for POST /ws/v1/cluster/apps/new-application user_id=None
+2026-03-21 14:11:17 - root - INFO - Response: 401 user_id=n/a processing_time=0.0010s
+2026-03-21 17:41:24 - root - INFO - Request: GET http://4.242.57.122/openapi.json user_id=n/a
+2026-03-21 17:41:24 - root - INFO - Response: 200 user_id=n/a processing_time=0.0013s

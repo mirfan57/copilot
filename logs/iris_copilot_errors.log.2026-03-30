@@ -1,0 +1,30 @@
+2026-03-30 07:53:47 - app.services.document_processor - ERROR - ❌ Critical error processing batch 26: Error code: 429 - {'error': {'message': 'Too Many Requests', 'type': 'too_many_requests', 'param': None, 'code': 'too_many_requests'}}
+2026-03-30 07:53:47 - app.services.document_processor - ERROR - ❌ Critical error processing batch 25: Error code: 429 - {'error': {'message': 'Too Many Requests', 'type': 'too_many_requests', 'param': None, 'code': 'too_many_requests'}}
+2026-03-30 07:53:47 - app.services.document_processor - ERROR - ❌ Critical error processing batch 1: Error code: 429 - {'error': {'message': 'Too Many Requests', 'type': 'too_many_requests', 'param': None, 'code': 'too_many_requests'}}
+2026-03-30 07:53:47 - app.services.document_processor - ERROR - ❌ Critical error processing batch 6: Error code: 429 - {'error': {'message': 'Too Many Requests', 'type': 'too_many_requests', 'param': None, 'code': 'too_many_requests'}}
+2026-03-30 07:53:47 - app.services.document_processor - ERROR - ❌ Critical error processing batch 7: Error code: 429 - {'error': {'message': 'Too Many Requests', 'type': 'too_many_requests', 'param': None, 'code': 'too_many_requests'}}
+2026-03-30 08:31:09 - app.services.document_processor - ERROR - ❌ Critical error processing batch 16: Error code: 429 - {'error': {'message': 'Too Many Requests', 'type': 'too_many_requests', 'param': None, 'code': 'too_many_requests'}}
+2026-03-30 08:31:09 - app.services.document_processor - ERROR - ❌ Critical error processing batch 9: Error code: 429 - {'error': {'message': 'Too Many Requests', 'type': 'too_many_requests', 'param': None, 'code': 'too_many_requests'}}
+2026-03-30 08:31:09 - app.services.document_processor - ERROR - ❌ Critical error processing batch 18: Error code: 429 - {'error': {'message': 'Too Many Requests', 'type': 'too_many_requests', 'param': None, 'code': 'too_many_requests'}}
+2026-03-30 08:31:09 - app.services.document_processor - ERROR - ❌ Critical error processing batch 19: Error code: 429 - {'error': {'message': 'Too Many Requests', 'type': 'too_many_requests', 'param': None, 'code': 'too_many_requests'}}
+2026-03-30 08:31:12 - app.services.document_processor - ERROR - ❌ Critical error processing batch 28: Error code: 429 - {'error': {'message': 'Too Many Requests', 'type': 'too_many_requests', 'param': None, 'code': 'too_many_requests'}}
+2026-03-30 08:31:35 - app.services.document_processor - ERROR - ❌ Critical error processing batch 34: Request timed out.
+2026-03-30 08:32:22 - app.services.document_processor - ERROR - ❌ Critical error processing batch 36: Request timed out.
+2026-03-30 08:32:29 - app.services.document_processor - ERROR - ❌ Critical error processing batch 42: Request timed out.
+2026-03-30 08:32:29 - app.services.document_processor - ERROR - ❌ Critical error processing batch 46: Request timed out.
+2026-03-30 08:32:29 - app.services.document_processor - ERROR - ❌ Critical error processing batch 44: Request timed out.
+2026-03-30 08:32:34 - app.services.document_processor - ERROR - ❌ Critical error processing batch 23: Request timed out.
+2026-03-30 08:32:35 - app.services.document_processor - ERROR - ❌ Critical error processing batch 22: Request timed out.
+2026-03-30 08:32:43 - app.services.document_processor - ERROR - ❌ Critical error processing batch 16: Request timed out.
+2026-03-30 08:32:43 - app.services.document_processor - ERROR - ❌ Critical error processing batch 30: Request timed out.
+2026-03-30 08:32:45 - app.services.document_processor - ERROR - ❌ Critical error processing batch 27: Request timed out.
+2026-03-30 08:32:45 - app.services.document_processor - ERROR - ❌ Critical error processing batch 47: Request timed out.
+2026-03-30 08:32:48 - app.services.document_processor - ERROR - ❌ Critical error processing batch 3: Request timed out.
+2026-03-30 08:32:48 - app.services.document_processor - ERROR - ❌ Critical error processing batch 11: Request timed out.
+2026-03-30 08:32:53 - app.services.document_processor - ERROR - ❌ Critical error processing batch 13: Request timed out.
+2026-03-30 08:32:56 - app.services.document_processor - ERROR - ❌ Critical error processing batch 25: Request timed out.
+2026-03-30 08:32:58 - app.services.document_processor - ERROR - ❌ Critical error processing batch 20: Request timed out.
+2026-03-30 08:33:06 - app.services.document_processor - ERROR - ❌ Critical error processing batch 40: Error code: 429 - {'error': {'message': 'Too Many Requests', 'type': 'too_many_requests', 'param': None, 'code': 'too_many_requests'}}
+2026-03-30 08:33:06 - app.services.document_processor - ERROR - ❌ Critical error processing batch 39: Error code: 429 - {'error': {'message': 'Too Many Requests', 'type': 'too_many_requests', 'param': None, 'code': 'too_many_requests'}}
+2026-03-30 08:33:07 - app.services.document_processor - ERROR - ❌ Critical error processing batch 37: Error code: 429 - {'error': {'message': 'Too Many Requests', 'type': 'too_many_requests', 'param': None, 'code': 'too_many_requests'}}
+2026-03-30 08:33:07 - app.services.document_processor - ERROR - ❌ Critical error processing batch 42: Error code: 429 - {'error': {'message': 'Too Many Requests', 'type': 'too_many_requests', 'param': None, 'code': 'too_many_requests'}}

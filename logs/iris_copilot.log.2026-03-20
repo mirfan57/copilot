@@ -1,0 +1,180 @@
+2026-03-20 02:46:33 - root - INFO - Request: GET http://4.242.57.122/redoc user_id=n/a
+2026-03-20 02:46:33 - root - INFO - Response: 200 user_id=n/a processing_time=0.1854s
+2026-03-20 13:46:35 - root - INFO - Request: POST http://iriscopilot.irisbusiness.com/api/v1/process-document-intelligence user_id=sharanya.balachandran@irisbusiness.com
+2026-03-20 13:46:36 - app.routers.document_processing - INFO - Document processing started with generated document_id: 373da87f-464c-4557-b02f-1c4b70da0680, store_images: False, session_id: None
+2026-03-20 13:46:36 - app.routers.document_processing - INFO - Processing file: SAP SE 20-F 2024_03-20-2026.docx with document_id: 373da87f-464c-4557-b02f-1c4b70da0680
+2026-03-20 13:46:36 - app.core.auth - INFO - ✅ Azure credentials: USING ENVIRONMENT VARIABLES (.env)
+2026-03-20 13:46:36 - app.services.document_processor - INFO - Starting document processing pipeline for 373da87f-464c-4557-b02f-1c4b70da0680
+2026-03-20 13:46:36 - app.services.token_tracker - INFO - Token tracking initialized for document: 373da87f-464c-4557-b02f-1c4b70da0680
+2026-03-20 13:46:36 - app.services.document_processor - INFO - Processing mode: dual_input (DOCX: SAP SE 20-F 2024_03-20-2026.docx, PDF: SAP SE 20-F 2024_03-20-2026.pdf)
+2026-03-20 13:46:36 - app.services.document_processor - INFO - Created directory structure for 373da87f-464c-4557-b02f-1c4b70da0680
+2026-03-20 13:46:37 - app.services.document_processor - INFO - Version for document_title=SAP SE 20-F 2024 03-20-2026 (user_id=sharanya.balachandran@irisbusiness.com): max_ver=0 -> version=1
+2026-03-20 13:46:37 - app.services.document_processor - INFO - Wrote DOCX to temp for processing: /app/processed_docs/373da87f-464c-4557-b02f-1c4b70da0680/temp/SAP SE 20-F 2024_03-20-2026.docx
+2026-03-20 13:46:37 - app.services.document_processor - INFO - Wrote PDF to temp for processing: /app/processed_docs/373da87f-464c-4557-b02f-1c4b70da0680/temp/SAP SE 20-F 2024_03-20-2026.pdf
+2026-03-20 13:46:37 - app.services.document_processor - INFO - PDF detected, skipping conversion: SAP SE 20-F 2024_03-20-2026.pdf
+2026-03-20 13:46:37 - app.services.document_processor - INFO - Using provided PDF for processing: /app/processed_docs/373da87f-464c-4557-b02f-1c4b70da0680/temp/SAP SE 20-F 2024_03-20-2026.pdf
+2026-03-20 13:46:37 - app.services.document_processor - INFO - PDF validation successful: 447 pages, 2448615 bytes
+2026-03-20 13:46:37 - app.services.document_processor - INFO - Enhanced table extraction from DOCX to CSV: SAP SE 20-F 2024_03-20-2026.docx
+2026-03-20 13:46:37 - app.services.enhanced_table_processor - INFO - Enhanced table extraction from DOCX: SAP SE 20-F 2024_03-20-2026.docx
+2026-03-20 13:46:40 - app.services.enhanced_table_processor - INFO - Table extraction completed: 491 final tables (0 merges performed from 491 processed)
+2026-03-20 13:46:40 - app.services.document_processor - INFO - Table extraction completed
+2026-03-20 13:46:40 - app.services.document_processor - INFO - Extracting text and high-fidelity images from PDF: SAP SE 20-F 2024_03-20-2026.pdf
+2026-03-20 13:46:40 - app.services.document_processor - INFO - Processing 447 actual pages from PDF
+2026-03-20 13:46:41 - app.services.document_processor - INFO - PDF extraction completed: 447 pages processed, 0 real page images saved
+2026-03-20 13:46:41 - app.services.document_processor - INFO - Text/image extraction completed with stats: {'total_pages': 447, 'extracted_pages': 447, 'extracted_images': 0, 'source_format': 'pdf_high_fidelity'}
+2026-03-20 13:46:41 - app.services.document_processor - INFO - Extracting TOC from PDF: SAP SE 20-F 2024_03-20-2026.pdf
+2026-03-20 13:46:41 - app.services.document_processor - INFO - No TOC found in PDF outline
+2026-03-20 13:46:41 - app.services.document_processor - INFO - Detected TABLE OF CONTENTS on PDF page 1
+2026-03-20 13:46:45 - app.services.document_processor - INFO - TOC saved to /app/processed_docs/373da87f-464c-4557-b02f-1c4b70da0680/original/toc.json
+2026-03-20 13:46:45 - app.services.document_processor - INFO - Starting intelligent section-aware document chunking
+2026-03-20 13:46:45 - app.services.document_processor - INFO - Empty TOC file, proceeding without section awareness
+2026-03-20 13:46:45 - app.services.document_processor - INFO - Loaded TOC with 0 sections for section-aware chunking
+2026-03-20 13:46:45 - app.services.document_processor - INFO - Using in-memory page contents for chunking (447 pages)
+2026-03-20 13:46:47 - app.services.document_processor - INFO - Section-aware chunking completed: 633 chunks from 370 pages - Table: 452, Semantic: 80, List: 0, Single: 65, Sections: 0
+2026-03-20 13:46:47 - app.services.document_processor - INFO - 📋 Ignored 77 pages due to quality issues
+2026-03-20 13:46:47 - app.services.document_processor - INFO - Chunking completed with stats: {'chunks_created': 633, 'pages_processed': 447, 'total_words': 160259, 'average_chunk_size': 253, 'chunk_type_stats': {'semantic_chunk': 80, 'table_chunk': 452, 'list_chunk': 0, 'single_chunk': 65, 'word_split_chunk': 36}, 'section_aware': True, 'toc_sections_used': 0}
+2026-03-20 13:46:47 - app.services.document_processor - INFO - Starting vector embedding processing for document 373da87f-464c-4557-b02f-1c4b70da0680
+2026-03-20 13:46:47 - app.services.vector_service - INFO - Collection 'iris_doc_sharanya.balachandran@irisbusiness.com' already exists
+2026-03-20 13:46:48 - app.services.vector_service - INFO - Created payload indexes for collection: iris_doc_sharanya.balachandran@irisbusiness.com (including section_title, data_category, store, and is_priority indexes)
+2026-03-20 13:46:48 - app.services.vector_service - INFO - Deleted all points for document 373da87f-464c-4557-b02f-1c4b70da0680
+2026-03-20 13:46:48 - app.services.document_processor - INFO - Cleaned up existing vectors for document 373da87f-464c-4557-b02f-1c4b70da0680
+2026-03-20 13:46:48 - app.services.document_processor - INFO - Found 633 chunks to process
+2026-03-20 13:46:50 - app.services.vector_service - INFO - Created payload indexes for collection: iris_doc_sharanya.balachandran@irisbusiness.com (including section_title, data_category, store, and is_priority indexes)
+2026-03-20 13:47:23 - app.services.vector_service - INFO - Successfully upserted 633 points for document 373da87f-464c-4557-b02f-1c4b70da0680 in 7 batches
+2026-03-20 13:47:23 - app.services.document_processor - INFO - Successfully created 633 embeddings for document 373da87f-464c-4557-b02f-1c4b70da0680 in collection iris_doc_sharanya.balachandran@irisbusiness.com
+2026-03-20 13:47:23 - app.services.document_processor - INFO - Vector embedding processing completed with stats: {'embeddings_created': 633, 'chunks_processed': 633, 'document_title': 'SAP SE 20-F 2024 03-20-2026', 'collection_name': 'iris_doc_sharanya.balachandran@irisbusiness.com', 'collection_stats': {'collection_name': 'iris_doc_sharanya.balachandran@irisbusiness.com', 'collection_exists': True, 'vectors_count': 6447, 'indexed_vectors_count': 0, 'points_count': 6447, 'segments_count': 6, 'config': {'vector_size': 384, 'distance': 'Cosine'}}, 'embedding_model': 'Snowflake/snowflake-arctic-embed-s', 'embedding_dimension': 384}
+2026-03-20 13:47:23 - app.services.document_processor - INFO - Starting table metadata extraction for document 373da87f-464c-4557-b02f-1c4b70da0680
+2026-03-20 13:47:23 - app.services.document_processor - INFO - DOCX: /app/processed_docs/373da87f-464c-4557-b02f-1c4b70da0680/temp/SAP SE 20-F 2024_03-20-2026.docx, PDF: /app/processed_docs/373da87f-464c-4557-b02f-1c4b70da0680/temp/SAP SE 20-F 2024_03-20-2026.pdf
+2026-03-20 13:47:23 - app.services.table_matcher - INFO - Optimized Table Matcher initialized
+2026-03-20 13:47:23 - app.services.table_metadata_extractor - INFO - Table Metadata Extractor initialized
+2026-03-20 13:47:24 - app.services.document_processor - INFO - Extracted 214 tables from DOCX
+2026-03-20 13:47:24 - app.services.document_processor - INFO - Step 2: Extracting PDF page content...
+2026-03-20 13:47:24 - app.services.document_processor - INFO - Extracted content from 447 PDF pages
+2026-03-20 13:47:24 - app.services.document_processor - INFO - Step 3: Matching DOCX tables to PDF pages...
+2026-03-20 13:47:24 - app.services.table_matcher - INFO - Matching 214 DOCX tables to 447 PDF pages
+2026-03-20 13:47:24 - app.services.table_matcher - INFO - Pre-processing 447 pages...
+2026-03-20 13:47:25 - app.services.table_matcher - INFO - Building BM25 index...
+2026-03-20 13:47:25 - app.services.table_matcher - INFO - Fitting TF-IDF vectorizer...
+2026-03-20 13:47:25 - app.services.table_matcher - INFO - Pre-processing complete!
+2026-03-20 13:47:27 - app.services.table_matcher - INFO - Successfully matched 214/214 tables
+2026-03-20 13:47:27 - app.services.document_processor - INFO - Successfully matched 214/214 DOCX tables to pages
+2026-03-20 13:47:27 - app.services.document_processor - INFO - Step 4: Extracting and storing metadata...
+2026-03-20 13:47:27 - app.services.document_processor - INFO - Successfully extracted metadata for 214/214 matched tables
+2026-03-20 13:47:27 - app.services.document_processor - INFO - Table metadata extraction completed with stats: {'metadata_extracted': 214, 'tables_matched': 214, 'docx_tables_extracted': 214}
+2026-03-20 13:47:27 - app.services.document_processor - INFO - Starting table summarization processing for document 373da87f-464c-4557-b02f-1c4b70da0680
+2026-03-20 13:47:27 - app.services.vector_service - INFO - Collection 'iris_tables_sharanya.balachandran@irisbusiness.com' already exists
+2026-03-20 13:47:28 - app.services.vector_service - INFO - Created payload indexes for collection: iris_tables_sharanya.balachandran@irisbusiness.com (including section_title, data_category, store, and is_priority indexes)
+2026-03-20 13:47:28 - app.services.document_processor - INFO - Found 491 table CSV files to process
+2026-03-20 13:47:29 - app.services.document_processor - INFO - 📋 Skipped 277 tables with insufficient data (1 row or 1 column)
+2026-03-20 13:47:29 - app.services.document_processor - INFO - Dynamic batch sizing: avg_chars_per_table=1088, avg_tokens_per_table=272, batch_size=10
+2026-03-20 13:47:29 - app.services.document_processor - INFO - Processing 22 batches of tables (batch_size=10, model=gpt-4.1)
+2026-03-20 13:47:29 - app.services.table_metadata_extractor - INFO - Table Metadata Extractor initialized
+2026-03-20 13:47:29 - app.services.document_processor - INFO - Processing 22 batches with max 30 concurrent requests
+2026-03-20 13:47:29 - app.services.document_processor - INFO - Processing batch 1/22 with 10 tables
+2026-03-20 13:47:29 - app.services.document_processor - INFO - Processing batch 2/22 with 10 tables
+2026-03-20 13:47:29 - app.services.document_processor - INFO - Processing batch 3/22 with 10 tables
+2026-03-20 13:47:29 - app.services.document_processor - INFO - Processing batch 4/22 with 10 tables
+2026-03-20 13:47:29 - app.services.document_processor - INFO - Processing batch 5/22 with 10 tables
+2026-03-20 13:47:29 - app.services.document_processor - INFO - Processing batch 6/22 with 10 tables
+2026-03-20 13:47:29 - app.services.document_processor - INFO - Processing batch 7/22 with 10 tables
+2026-03-20 13:47:29 - app.services.document_processor - INFO - Processing batch 8/22 with 10 tables
+2026-03-20 13:47:29 - app.services.document_processor - INFO - Processing batch 9/22 with 10 tables
+2026-03-20 13:47:29 - app.services.document_processor - INFO - Processing batch 10/22 with 10 tables
+2026-03-20 13:47:29 - app.services.document_processor - INFO - Processing batch 11/22 with 10 tables
+2026-03-20 13:47:29 - app.services.document_processor - INFO - Processing batch 12/22 with 10 tables
+2026-03-20 13:47:29 - app.services.document_processor - INFO - Processing batch 13/22 with 10 tables
+2026-03-20 13:47:29 - app.services.document_processor - INFO - Processing batch 14/22 with 10 tables
+2026-03-20 13:47:29 - app.services.document_processor - INFO - Processing batch 15/22 with 10 tables
+2026-03-20 13:47:29 - app.services.document_processor - INFO - Processing batch 16/22 with 10 tables
+2026-03-20 13:47:29 - app.services.document_processor - INFO - Processing batch 17/22 with 10 tables
+2026-03-20 13:47:29 - app.services.document_processor - INFO - Processing batch 18/22 with 10 tables
+2026-03-20 13:47:29 - app.services.document_processor - INFO - Processing batch 19/22 with 10 tables
+2026-03-20 13:47:29 - app.services.document_processor - INFO - Processing batch 20/22 with 10 tables
+2026-03-20 13:47:29 - app.services.document_processor - INFO - Processing batch 21/22 with 10 tables
+2026-03-20 13:47:29 - app.services.document_processor - INFO - Processing batch 22/22 with 4 tables
+2026-03-20 13:47:31 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 2424, Output: 258, Total: 2682, Cost: $0.006912
+2026-03-20 13:47:33 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 5390, Output: 548, Total: 5938, Cost: $0.015164
+2026-03-20 13:47:33 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 5488, Output: 670, Total: 6158, Cost: $0.016336
+2026-03-20 13:47:33 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 6637, Output: 713, Total: 7350, Cost: $0.018978
+2026-03-20 13:47:33 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 3313, Output: 600, Total: 3913, Cost: $0.011426
+2026-03-20 13:47:36 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 6119, Output: 627, Total: 6746, Cost: $0.017254
+2026-03-20 13:47:36 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 5696, Output: 588, Total: 6284, Cost: $0.016096
+2026-03-20 13:47:36 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 6712, Output: 687, Total: 7399, Cost: $0.018920
+2026-03-20 13:47:36 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 5794, Output: 687, Total: 6481, Cost: $0.017084
+2026-03-20 13:47:36 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 10095, Output: 824, Total: 10919, Cost: $0.026782
+2026-03-20 13:47:36 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 5965, Output: 662, Total: 6627, Cost: $0.017226
+2026-03-20 13:47:36 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 6010, Output: 769, Total: 6779, Cost: $0.018172
+2026-03-20 13:47:36 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 5849, Output: 712, Total: 6561, Cost: $0.017394
+2026-03-20 13:47:36 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 5222, Output: 679, Total: 5901, Cost: $0.015876
+2026-03-20 13:47:36 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 5316, Output: 674, Total: 5990, Cost: $0.016024
+2026-03-20 13:47:36 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 5806, Output: 658, Total: 6464, Cost: $0.016876
+2026-03-20 13:47:36 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 8072, Output: 675, Total: 8747, Cost: $0.021544
+2026-03-20 13:47:36 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 5859, Output: 737, Total: 6596, Cost: $0.017614
+2026-03-20 13:47:36 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 6123, Output: 809, Total: 6932, Cost: $0.018718
+2026-03-20 13:47:36 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 5544, Output: 590, Total: 6134, Cost: $0.015808
+2026-03-20 13:47:48 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 6749, Output: 698, Total: 7447, Cost: $0.019082
+2026-03-20 13:47:49 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 7149, Output: 750, Total: 7899, Cost: $0.020298
+2026-03-20 13:48:08 - app.services.document_processor - INFO - Parallel processing completed: 22/22 batches processed, 214 summaries created, 0 errors
+2026-03-20 13:48:09 - app.services.document_processor - INFO - Table metadata saved to processed_docs/373da87f-464c-4557-b02f-1c4b70da0680/table_metadata.json (214 tables)
+2026-03-20 13:48:09 - app.services.document_processor - INFO - LLM batch responses saved to processed_docs/373da87f-464c-4557-b02f-1c4b70da0680/llm_batch_responses.json (22 responses)
+2026-03-20 13:48:09 - app.services.document_processor - INFO - ✅ Table summarization completed: 214/214 summaries created
+2026-03-20 13:48:09 - app.services.document_processor - INFO - Table summarization completed with stats: {'tables_processed': 214, 'summaries_created': 214, 'batches_processed': 22, 'tables_skipped': 277, 'table_collection_name': 'iris_tables_sharanya.balachandran@irisbusiness.com', 'collection_stats': {'collection_name': 'iris_tables_sharanya.balachandran@irisbusiness.com', 'collection_exists': True, 'vectors_count': 2905, 'indexed_vectors_count': 0, 'points_count': 2905, 'segments_count': 6, 'config': {'vector_size': 384, 'distance': 'Cosine'}}, 'llm_model': 'gpt-4.1', 'batch_size_used': 10}
+2026-03-20 13:48:09 - app.services.document_processor - INFO - Document processing completed - ready for semantic search queries
+2026-03-20 13:48:09 - app.services.token_tracker - INFO - Token usage saved to processed_docs/373da87f-464c-4557-b02f-1c4b70da0680/token_usage.json
+2026-03-20 13:48:09 - app.services.document_processor - INFO - Document processing completed successfully for 373da87f-464c-4557-b02f-1c4b70da0680
+2026-03-20 13:48:09 - app.services.document_processor - INFO - Document metadata saved to /app/processed_docs/373da87f-464c-4557-b02f-1c4b70da0680/metadata.json
+2026-03-20 13:48:09 - app.routers.document_processing - INFO - Document processing completed successfully for document_id: 373da87f-464c-4557-b02f-1c4b70da0680
+2026-03-20 13:48:09 - root - INFO - Response: 200 user_id=sharanya.balachandran@irisbusiness.com processing_time=93.2078s
+2026-03-20 13:48:17 - root - INFO - Request: POST http://iriscopilot.irisbusiness.com/api/v1/query/document user_id=sharanya.balachandran@irisbusiness.com
+2026-03-20 13:48:17 - app.routers.query - INFO - Received query request for document 373da87f-464c-4557-b02f-1c4b70da0680, conversation_id: None, enable_reranking: None
+2026-03-20 13:48:17 - app.routers.query - INFO - Generated new conversation_id: 64fee557-79c0-4c0f-b54e-81cf703f5dca
+2026-03-20 13:48:17 - app.services.database - INFO - No conversation history found for document 373da87f-464c-4557-b02f-1c4b70da0680, conversation 64fee557-79c0-4c0f-b54e-81cf703f5dca
+2026-03-20 13:48:17 - app.core.auth - INFO - ✅ Azure credentials: USING ENVIRONMENT VARIABLES (.env)
+2026-03-20 13:48:17 - app.services.chatbot - INFO - Processing query for document 373da87f-464c-4557-b02f-1c4b70da0680: What is the major revenue driver for sap
+2026-03-20 13:48:17 - app.services.token_tracker - INFO - Token tracking initialized for document: 373da87f-464c-4557-b02f-1c4b70da0680
+2026-03-20 13:48:17 - app.services.chatbot - INFO - Starting new conversation - adding system prompt
+2026-03-20 13:48:17 - app.services.chatbot - INFO - LLM iteration 1
+2026-03-20 13:48:18 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 1470, Output: 25, Total: 1495, Cost: $0.003140
+2026-03-20 13:48:18 - app.services.chatbot - INFO - LLM response (iteration 1): None
+2026-03-20 13:48:18 - app.services.chatbot - INFO - LLM requested 1 function calls
+2026-03-20 13:48:18 - app.services.chatbot - INFO - Function call arguments: {'query': 'major revenue driver', 'data_category': 'consolidated'}
+2026-03-20 13:48:18 - app.services.chatbot - INFO - Executing function: combined_search with args: {'query': 'major revenue driver', 'data_category': 'consolidated'}
+2026-03-20 13:48:18 - app.services.retrieval - INFO - Starting semantic search for document 373da87f-464c-4557-b02f-1c4b70da0680 with query: 'major revenue driver...'
+2026-03-20 13:48:18 - app.services.retrieval - INFO - No chunk_types specified, searching all chunk types
+2026-03-20 13:48:18 - app.services.vector_service - INFO - 🔍 VECTOR SEARCH: Retrieving 50 candidates for reranking (rerank_top_k=50, limit=20)
+2026-03-20 13:48:20 - app.services.vector_service - INFO - Created payload indexes for collection: iris_doc_sharanya.balachandran@irisbusiness.com (including section_title, data_category, store, and is_priority indexes)
+2026-03-20 13:48:20 - app.services.vector_service - INFO - Qdrant vector search took 0.152 seconds
+2026-03-20 13:48:20 - app.services.vector_service - INFO - Vector search found 50 results for query: 'major revenue driver...' (total: 0.178s)
+2026-03-20 13:48:20 - app.services.vector_service - INFO - 📊 INITIAL RESULTS: Found 50 candidates from vector search
+2026-03-20 13:48:20 - app.services.vector_service - INFO - 🔄 RERANKING: Starting reranking of 50 candidates
+2026-03-20 13:48:20 - app.services.vector_service - INFO - Applying reranking to 50 candidates
+2026-03-20 13:48:20 - app.services.reranking - INFO - Starting reranking for 50 candidates with query: 'major revenue driver...'
+2026-03-20 13:48:20 - app.services.reranking - INFO - Computing reranking scores for 50 pairs...
+2026-03-20 13:48:23 - app.services.reranking - INFO - Reranking computation took 3.091 seconds
+2026-03-20 13:48:23 - app.services.reranking - INFO - Reranking completed in 3.091 seconds. Returned 20 results from 50 candidates
+2026-03-20 13:48:23 - app.services.reranking - INFO - Rank improvements: #46→#1, #42→#2, #30→#3
+2026-03-20 13:48:23 - app.services.vector_service - INFO - ✅ RERANKING COMPLETE: Returned 20 final results (took 3.091s)
+2026-03-20 13:48:23 - app.services.vector_service - INFO - 📤 FINAL OUTPUT: Returning 20 reranked results to LLM
+2026-03-20 13:48:23 - app.services.retrieval - INFO - Semantic search completed in 4.96 seconds
+2026-03-20 13:48:23 - app.services.retrieval - INFO - Starting table search for document 373da87f-464c-4557-b02f-1c4b70da0680 with query: 'major revenue driver...'
+2026-03-20 13:48:23 - app.services.vector_service - INFO - 🔍 VECTOR SEARCH: Retrieving 50 candidates for reranking (rerank_top_k=50, limit=20)
+2026-03-20 13:48:25 - app.services.vector_service - INFO - Created payload indexes for collection: iris_tables_sharanya.balachandran@irisbusiness.com (including section_title, data_category, store, and is_priority indexes)
+2026-03-20 13:48:25 - app.services.vector_service - INFO - Qdrant vector search took 0.103 seconds
+2026-03-20 13:48:25 - app.services.vector_service - INFO - Vector search found 1 results for query: 'major revenue driver...' (total: 0.133s)
+2026-03-20 13:48:25 - app.services.vector_service - INFO - 📊 INITIAL RESULTS: Found 1 candidates from vector search
+2026-03-20 13:48:25 - app.services.vector_service - INFO - ⚠️ SKIPPING RERANKING: Insufficient candidates (1 < 3)
+2026-03-20 13:48:25 - app.services.vector_service - INFO - Skipping reranking: insufficient candidates (1)
+2026-03-20 13:48:25 - app.services.vector_service - INFO - 📤 FINAL OUTPUT: Returning 1 results to LLM
+2026-03-20 13:48:25 - app.services.retrieval - INFO - Table search completed in 1.71 seconds
+2026-03-20 13:48:25 - app.services.chatbot - INFO - Executed combined_search in iteration 1, call 1: Found 20 sections and 1 tables
+2026-03-20 13:48:28 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 29675, Output: 108, Total: 29783, Cost: $0.060214
+2026-03-20 13:48:28 - app.services.chatbot - INFO - Evaluate and respond response: {"continue":"no","remove_old_context_fully":"no","feedback":"","final_answer":"The major revenue driver for SAP is its cloud business, including cloud offerings such as Software as a Service (SaaS), Platform as a Service (PaaS), Infrastructure as a Service (IaaS), and premium cloud support. Cloud revenue has surpassed software support revenue and is now the primary growth driver. Cloud and software revenue together account for about 87% of SAP's total revenue, with cloud revenue being the leading component."}
+2026-03-20 13:48:28 - app.services.chatbot - INFO - Evaluate and respond result: continue=no, remove_old_context_fully=no
+2026-03-20 13:48:28 - app.services.chatbot - INFO - Iteration loop terminated after 1 iterations (evaluation: no)
+2026-03-20 13:48:28 - app.services.token_tracker - INFO - Token usage saved to processed_docs/373da87f-464c-4557-b02f-1c4b70da0680/token_usage.json
+2026-03-20 13:48:28 - app.services.chatbot - INFO - Extracted metadata for 20 unique sources
+2026-03-20 13:48:28 - app.services.context_manager - INFO - Context management: No cleanup needed (903/128000 tokens, 0.7%)
+2026-03-20 13:48:28 - app.services.database - INFO - Saved conversation history for document 373da87f-464c-4557-b02f-1c4b70da0680, conversation 64fee557-79c0-4c0f-b54e-81cf703f5dca
+2026-03-20 13:48:28 - app.services.conversation_persistence - INFO - Saved new conversation with system prompt and 3 messages
+2026-03-20 13:48:28 - app.routers.query - INFO - Query processed successfully for document 373da87f-464c-4557-b02f-1c4b70da0680 in 10.80s - Input tokens: 31145, Output tokens: 133, Total cost: $0.063354
+2026-03-20 13:48:28 - root - INFO - Response: 200 user_id=sharanya.balachandran@irisbusiness.com processing_time=10.8053s

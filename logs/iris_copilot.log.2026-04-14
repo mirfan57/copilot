@@ -1,0 +1,258 @@
+2026-04-14 06:57:50 - root - INFO - Request: GET http://4.242.57.122/docs user_id=n/a
+2026-04-14 06:57:50 - root - INFO - Response: 200 user_id=n/a processing_time=0.0013s
+2026-04-14 06:57:51 - root - INFO - Request: GET http://4.242.57.122/docs user_id=n/a
+2026-04-14 06:57:51 - root - INFO - Response: 200 user_id=n/a processing_time=0.0009s
+2026-04-14 06:57:51 - root - INFO - Request: GET http://4.242.57.122/docs user_id=n/a
+2026-04-14 06:57:51 - root - INFO - Response: 200 user_id=n/a processing_time=0.0045s
+2026-04-14 06:57:52 - root - INFO - Request: GET http://4.242.57.122/docs user_id=n/a
+2026-04-14 06:57:52 - root - INFO - Response: 200 user_id=n/a processing_time=0.0008s
+2026-04-14 06:57:53 - root - INFO - Request: GET http://4.242.57.122/docs user_id=n/a
+2026-04-14 06:57:53 - root - INFO - Response: 200 user_id=n/a processing_time=0.0009s
+2026-04-14 06:57:54 - root - INFO - Request: GET http://4.242.57.122/docs user_id=n/a
+2026-04-14 06:57:54 - root - INFO - Response: 200 user_id=n/a processing_time=0.0010s
+2026-04-14 06:57:54 - root - INFO - Request: GET http://4.242.57.122/docs user_id=n/a
+2026-04-14 06:57:54 - root - INFO - Response: 200 user_id=n/a processing_time=0.0008s
+2026-04-14 06:57:55 - root - INFO - Request: GET http://4.242.57.122/docs user_id=n/a
+2026-04-14 06:57:55 - root - INFO - Response: 200 user_id=n/a processing_time=0.0010s
+2026-04-14 06:57:55 - root - INFO - Request: GET http://4.242.57.122/docs user_id=n/a
+2026-04-14 06:57:55 - root - INFO - Response: 200 user_id=n/a processing_time=0.0011s
+2026-04-14 06:57:56 - root - INFO - Request: GET http://4.242.57.122/docs user_id=n/a
+2026-04-14 06:57:56 - root - INFO - Response: 200 user_id=n/a processing_time=0.0009s
+2026-04-14 06:57:56 - root - INFO - Request: GET http://4.242.57.122/docs user_id=n/a
+2026-04-14 06:57:56 - root - INFO - Response: 200 user_id=n/a processing_time=0.0009s
+2026-04-14 06:57:57 - root - INFO - Request: GET http://4.242.57.122/docs user_id=n/a
+2026-04-14 06:57:57 - root - INFO - Response: 200 user_id=n/a processing_time=0.0009s
+2026-04-14 06:57:57 - root - INFO - Request: GET http://4.242.57.122/docs user_id=n/a
+2026-04-14 06:57:57 - root - INFO - Response: 200 user_id=n/a processing_time=0.0009s
+2026-04-14 06:57:58 - root - INFO - Request: GET http://4.242.57.122/docs user_id=n/a
+2026-04-14 06:57:58 - root - INFO - Response: 200 user_id=n/a processing_time=0.0008s
+2026-04-14 06:57:59 - root - INFO - Request: GET http://4.242.57.122/docs user_id=n/a
+2026-04-14 06:57:59 - root - INFO - Response: 200 user_id=n/a processing_time=0.0012s
+2026-04-14 06:58:00 - root - INFO - Request: GET http://4.242.57.122/docs user_id=n/a
+2026-04-14 06:58:00 - root - INFO - Response: 200 user_id=n/a processing_time=0.0009s
+2026-04-14 06:58:01 - root - INFO - Request: GET http://4.242.57.122/docs?cx=$%7B$%7B:-j%7D$%7B:-n%7D$%7B:-d%7D$%7B:-i%7D:$%7B:-l%7D$%7B:-d%7D$%7B:-a%7D$%7B:-p%7D://35.193.186.77:80/dn=gAAAAABp3eV4vzgu7wkHVewOYMABrVevSogHdtuVTTQU4i3QUXDkMmMVWzMbvlMDrAwObmJ0lSZ2tUvhw9Ra-zZIYy1SFSrqpG0ltrENDGw96LxBOesSkgNwL-gcnbew4CkRdedyKg_OBUuNCUwGeBZk5lbqBvCWXUfoteU7-xc8Fx780szUfszrPtOqjYAX7a9LZf102vLeAaIMSjwr8wBj7ISzNOukcA0rCBqyrN6uWExBDaukd4sV_javJJ5JG2GQoV6Qfgp-Q7Ws8epUrQHf8EuU5pyXQo7X5L5wIyv8l_nrPXSALMinjetGLS77dznAtj3GpIf2WduIUesJOYFdmlBSwyUcMaxix7qlTQNOj30ThxZeGvxF45VUeDxZtRn49h6XwSDBRkOBms5S73PKZima2m80s7Kc2XomvIBZ6eoQHXNA1c30QqzAaUX1n1nmE29LrW0D9HTUEeLT8sAEUisZW3NezLzrWbGIB3ha15fJMvLshRO5dw0ulstpVHgW19nkLFdixLyuuOUjDeun1BX_7ZDl7tisFIJt803dus1V40T3JDkOv2NVsC2i11VuoXIKm7axsZVj3UNm7rjEqixvRQunoaxA8JTOsLfOy9AfApczvKO1fQQ6oEOnXzRH7tMWHr5-uOvOlD9fZwwENiBKZRKxOVBW4jaSAPURVXp7qhBkAlKdNkfXLqV_G8mKeiTIPVPY53_XF26_FPFgxBokqVHEz_VHmlpy5qyAF5bFQOccyq4nXLkAUo_lnHUv6A4EATQRyCC-GzpLvRuoHUWEomcwnoqz60W51TT83V3U4SO4gSGqVMaBnQH0gl0Cki-SrltyYSe6K33CUh3sZN5FY7fP1zsKdR-8xYldUApybe2hb34CQfP2lqIK4dQZmJ2lmOQ05Fyd-74SoMPBxI-t_J6rMemKiSsh8D10aLf1U9DyO368QyvFFwjsR1WxkGnx52atCO_3hJALY3OEVYRULVvG-xtRtx0oGfCX97J_w3VhOXE8M4VcOieyXsyn2kNoclkoclDqxcLUyfF6zbapeWFjcLh8DlE3BIpLDlf9jYeEq82l2H_85yA4fHlcOdfNjQ2wRNdyP6xi68M6WVM-0p2hEgCuQ7-AD21C5Xk3LKcj1-2IR1FVkAwkca0zsdL44dir8As6qQr5TyaaS_aY0DZv64SYRCFRNzMJfPZQ1GUo1ZTjywR1J-zrcHNpMD7_t_hjVJ4lS8Csaq5ZCpsbttkN10WB4dgUAiJb63z19gj0unefjyqMeJhNlhrwYpStdchOCiiUIi0FOaBQk6aJZeRp-bjWDRlh5kBUO3qGkIw-RWA3I-agfLtXt0uKRZ29HVpda1uzb4dW5oYpsl5pmHToXn7GQtbcyualDvtUyS8yPLqov4FMW8f9vo_Lg4zTWYbHWgXbKPJQNhIjqobAa_C6psU7vjDqNpj_IM0SB0dYR3wmNveEbzmlunLx5y8k3b2JyLpwmRrAAn3giH7eYnoDF_6GN-Nib8aeR3SyOuloa5XLE87NCA9MO95soj8nMXOVld0WvhXBN-RzO9M-FlXFATEjRjGfRl0baqdId-SGrLmvD_oNERwnvvRNTFkPiFKVR9DQg0sBuNjqmqC5bm1RDCgITCNHq7wJ2aoNUbHmvtZYs2m-m_X90zG0o3RO0LhCsdLgX0EvjTUdZINqUCdh9NQL-zpx-1ASs6utLIrMKastCBBCkFTr4m_pCzAuLOI4_RiwqYVCSE4-40ADh_YKQPe0IF04xqBPUzhGmNId8OY_WPBNY235JjLnl1q_4pY_LULeYZBlMl3E5-8mF0sD-FsLA7-iwxgXaEPhDfD0PS5m8ZVxtytYt1BFCPbW8E2iidbnI8a4IvP9YmqgkAfHxczmtYLwn6ldVL9CKH2ZYxzQmd-kC4qeGnt7uXIxA9P1fsGzMMf0g-Q9RHguChJEUUNluQvdqL2wSLpbz1MjUu3zq5LLPRgqD8xn9cKP6QsjBUhFhtUnP8esBZu-QWjIqzkQW-n_TagtA9yF6v3OCvmHkyL7_Yy1RG9Fdp4DHluhCuMjDGFhjNyXCuj5m-wqY7WbQ7hvCi62N2Shdow0eOmgHTkz64dYMsR4DyM5wt7QLlu4Mdih1jRMy9XKeZFnZwlG4jc3sGiJBlvak8Tzc9iQRlfFGngeu0ql_YCWqXk-tqdKxIcu8YTaHVxb8iL5iGHgFLGRSZIHfLqCtfeT6A8peARVdgB_qkk64sNZfSGdkyY8aWNojBAhDGp8dj4LPA5638OO3UetccMofl9_QNPPn4JYJ7Hd2WgMIIoeUAgCd6lHo5268DYpMvP7SGjG0oeGH64cR53na8hqZB0BKbRrj-mZga9PtnG2Qi54jDc2n44fjwtF0iZDGVJoXgts1My7dH09s4BHZFY8VPBrtow=%7D user_id=n/a
+2026-04-14 06:58:01 - root - INFO - Response: 200 user_id=n/a processing_time=0.0009s
+2026-04-14 06:58:02 - root - INFO - Request: GET http://4.242.57.122/docs user_id=n/a
+2026-04-14 06:58:02 - root - INFO - Response: 200 user_id=n/a processing_time=0.0008s
+2026-04-14 06:58:02 - root - INFO - Request: GET http://4.242.57.122/docs user_id=n/a
+2026-04-14 06:58:02 - root - INFO - Response: 200 user_id=n/a processing_time=0.0009s
+2026-04-14 06:58:03 - root - INFO - Request: GET http://4.242.57.122/docs user_id=n/a
+2026-04-14 06:58:03 - root - INFO - Response: 200 user_id=n/a processing_time=0.0011s
+2026-04-14 06:58:03 - root - INFO - Request: GET http://4.242.57.122/docs user_id=n/a
+2026-04-14 06:58:03 - root - INFO - Response: 200 user_id=n/a processing_time=0.0009s
+2026-04-14 06:58:04 - root - INFO - Request: GET http://4.242.57.122/docs user_id=n/a
+2026-04-14 06:58:04 - root - INFO - Response: 200 user_id=n/a processing_time=0.0009s
+2026-04-14 06:58:05 - root - INFO - Request: GET http://4.242.57.122/docs user_id=n/a
+2026-04-14 06:58:05 - root - INFO - Response: 200 user_id=n/a processing_time=0.0009s
+2026-04-14 06:58:05 - root - INFO - Request: GET http://4.242.57.122/docs user_id=n/a
+2026-04-14 06:58:05 - root - INFO - Response: 200 user_id=n/a processing_time=0.1742s
+2026-04-14 06:58:06 - root - INFO - Request: GET http://4.242.57.122/docs user_id=n/a
+2026-04-14 06:58:06 - root - INFO - Response: 200 user_id=n/a processing_time=0.0008s
+2026-04-14 06:58:06 - root - INFO - Request: GET http://4.242.57.122/docs user_id=n/a
+2026-04-14 06:58:06 - root - INFO - Response: 200 user_id=n/a processing_time=0.0009s
+2026-04-14 06:58:07 - root - INFO - Request: GET http://4.242.57.122/docs user_id=n/a
+2026-04-14 06:58:07 - root - INFO - Response: 200 user_id=n/a processing_time=0.0044s
+2026-04-14 06:58:07 - root - INFO - Request: GET http://4.242.57.122/docs user_id=n/a
+2026-04-14 06:58:07 - root - INFO - Response: 200 user_id=n/a processing_time=0.0009s
+2026-04-14 06:58:08 - root - INFO - Request: GET http://4.242.57.122/docs user_id=n/a
+2026-04-14 06:58:08 - root - INFO - Response: 200 user_id=n/a processing_time=0.0008s
+2026-04-14 06:58:09 - root - INFO - Request: GET http://4.242.57.122/docs user_id=n/a
+2026-04-14 06:58:09 - root - INFO - Response: 200 user_id=n/a processing_time=0.0009s
+2026-04-14 06:58:09 - root - INFO - Request: GET http://4.242.57.122/docs user_id=n/a
+2026-04-14 06:58:09 - root - INFO - Response: 200 user_id=n/a processing_time=0.0009s
+2026-04-14 06:58:10 - root - INFO - Request: GET http://4.242.57.122/docs user_id=n/a
+2026-04-14 06:58:10 - root - INFO - Response: 200 user_id=n/a processing_time=0.0008s
+2026-04-14 06:58:10 - root - INFO - Request: GET http://4.242.57.122/docs user_id=n/a
+2026-04-14 06:58:10 - root - INFO - Response: 200 user_id=n/a processing_time=0.0011s
+2026-04-14 06:58:12 - root - INFO - Request: GET http://4.242.57.122/docs?cx=$%7B$%7B:-j%7D$%7B:-n%7D$%7B:-d%7D$%7B:-i%7D:$%7B:-l%7D$%7B:-d%7D$%7B:-a%7D$%7B:-p%7D://35.193.186.77:80/dn=gAAAAABp3eWCkeFRiyh0QSRBnOOdCq7ci3gsRQXhFos9KkdsQKrzmi89Yzb54eQdOepjyaaHR3moXfsRk61gE9WgVi-2P6pJhC2PeO6MT_KKf1W_7Sv6B7jlvEGqTs0q02MKHN4RrK5H2sgHnyzQXdvDWn-j6Cnr7lXhNBDnFleYqmf8B6aP-pvU_Zz8sibsNtlm0TDFoSP6cTsFwpmvji_NKJbG3JRXStxuLJEC6G1i2Gde0pQokEAKbmLe1howVL9vJ5ZOBQDurEEU4dTuSIBWoba7M-NDeyi-CqlrSJ3LHOYZtGqRyudIwdm1SAqi92xAsqD8GsMcCuOsv5MBdUur7TpyWfDLEOI-wMa34ns33YvPLCbjxFw4x-tUjB1TzZD2Zq0eo6mz8ih7TXp1tlAJd0_1x6IAJS2hfWSqnwUXyaI1M-epJS-ie_9c6tz_F7swv7UA1y61PYmi0S5IOnZmcokP0Q7ThUmrzaxvNjkBWKmW1jYV27_pe0Y13D2IwZMMPwmU3grhGzuF2PWyYkdCp73wF2OUOIGt5PkaokeWpmFznQWGRqDXsDSLB7nXnNOgTeB6cLvmNaqMrON1l6aGpcMWcUaX8tF2gSbB6VDhQYJrfoYpDLuI0b73vZg8CKw6mOC6YG6OkbV8d3ymS-PLYA4bgDKurzGNJUEvhUd8lxaVyMPIX51qjIXyvN-ZvMbnmt82kXAc2_DDdKZbXebbAebo0dPB1E6ODLfkvDoiVHUNa136CxK1KKtPdeXCS6qhl8wBf_aZVeK1SMWn3ppkQkLE0_Aowfd-oc7jXBQgdaaR5Z_xwaD2aoRU_7kuqt-j72t4c_bvncyfGGBUg2XXLWsUuCSZWA3l4b2CCPHKK0YoRneHXP2w7rQ3FKq7cpW01W7ZwM9AhycgigRjseMnqwOSPtxsV9UDMjfVMEE7v2hhNbsd18HwvCZbwAoKmO3Z79DwsrXArn4NuuqCo6ufNiMN9fGuAClPrDc49M7Gin6HKFbQMkbM8ZEdauE82nxdhFcniXSQZ1rqQeBVdlc3iKuz_ERhk8MT20Dc2A4kg8NeWqJC0VLmanKLvt21iSUTGvzTlMJQIPX_EyzvdyuUg1GVjxUPNKfN_lzIFPXa7aHLN6s4iHeDfPX0GCcYL-oK3hd5jKvoh6ttTga8mWbjxfamYNpjU5hFiiMgntTKolKAWcABswJq1-kORHri5f2r8mdNMatnPhUjfiqQS18-bBnYpzRvw5Efv08Aq93AgLQRRQNDb8Pl23tJhjDTKa3iBFrOKGFQWhMAYN02wtXXmvgpxabO07Nl1DJNiCoUbZnBP87DKQ38Wke3cqd527un2Fyrlo-H1EE_jozRxMudhXaIrSJiuspTDr83-4WwPJ7XL_pQdC6O9X7nvnWqDyKBB2cdb9STuUslXIy-xp2pxaQ16VVzTESimaFhivIR8HIgU_6qPh9sE4rjAIy2QNAV0U6hm-RCT_hS-FNkj-YG0oBCMxsVXVAAOUNNPzTrtJMwgldKCtQjXwKyIIc39SSXtr__pnsmWzK8FEwF0VOH-4vK_JVZJBiHdeVCs9nqQ_Kh4gEg4ctX6V0lXY7RoahHexOqI0OSzu_FdhI2K2Zf6--SXh8-DYu34qcOMR9dNfxgGtFjf9N0YRlPXcNEAzy1T42x37dS5mqbetr0peXeusu6txn2Z9-EEwxpIoBZu-4YSj-c0vUd6wHLqd_-WiU5SbiZGjm9tRFNb9UPzWQ7SZUh1c7l1uGvbmUp9r4kJxaeYW-47Kh4yj333djPf9hbHxgZs6s3LMOq9x2FDl17k7wOlR_NGLfahir7DATK588L7S5598WQ757NNa6d1ZmUdxatLqROPDPdAyiz2KCkcXwfXcqZOBpC5mLZ4gUeE706o5B8w5wN25sHYn12MYTMSrZiMlMrUV-Fcoou2JKkB0vN_B1ztb97wonybU_LQ12TrhTTvRftCCfvIymSz2o1ZLdMte5CH1N47a5b0UiNyeZ2p60riZnv5HCvWv8kNIUuURc5Hocz6j9fULhnLZZw4lWH0fB50oFVUX9Pcaz7Fi-bZug1jNd4d0_5ypvaAHoDRHWCvo4an8U13LRCUHOnpB4FNB9NiU4jwyV0Fm7fxjhchykjMs9ae3F7YwJ7GtgFkpumqzU1sl_6Gok3cjk5LcOWKcqm29RE0eID8K4M0ETD77MNn83QTyBdbPpnFjcVl82rUCreclCS-cZPJN7fSQI3vXkxJ753lIJnyo_lwXrlPzLbEW5QKQsoiqQv_m1x15QxOf_U8cfI5mUNLN76m3-4rB545QA5gV8bCnsv-TYc5hAkPttcLjDNOBoWHsL5vqU4tN8U4u7drUNnawsaZB6g6e9g18E-LmrF6RirORnsbS9DJhkF--u8QKOlEwDsdB36n7A=,cn='$%7BhostName%7D',ou='$%7Bjava:os%7D',ca1='$%7BENV:HOME:-Non%7D',ca2='$%7Blog4j:configParentLocation%7D',wca2='$%7BENV:HOMEPATH:-Non%7D'%7D user_id=n/a
+2026-04-14 06:58:12 - root - INFO - Response: 200 user_id=n/a processing_time=0.0009s
+2026-04-14 11:04:23 - root - INFO - Request: POST http://iriscopilot.irisbusiness.com/api/v1/content-generation/generate user_id=nandit.verma@irisregtech.com
+2026-04-14 11:04:23 - app.routers.content_generation - INFO - Received content generation request for document 0ff962b8-30a4-4fdf-920d-d050f894f17d, conversation_id: None
+2026-04-14 11:04:23 - app.routers.content_generation - INFO - Content request: Draft a Ceo message
+2026-04-14 11:04:23 - app.routers.content_generation - INFO - Generated new conversation_id: ef33f676-0498-4091-aa3e-f5e54f312e1f
+2026-04-14 11:04:23 - app.routers.content_generation - WARNING - No Qdrant points found for document 0ff962b8-30a4-4fdf-920d-d050f894f17d (user_id=nandit.verma@irisregtech.com, doc_collection=iris_doc_nandit.verma@irisregtech.com, table_collection=iris_tables_nandit.verma@irisregtech.com). doc_points=0 table_points=0
+2026-04-14 11:04:23 - root - INFO - Response: 404 user_id=nandit.verma@irisregtech.com processing_time=0.5762s
+2026-04-14 11:04:31 - root - INFO - Request: POST http://iriscopilot.irisbusiness.com/api/v1/content-generation/generate user_id=nandit.verma@irisregtech.com
+2026-04-14 11:04:31 - app.routers.content_generation - INFO - Received content generation request for document 0ff962b8-30a4-4fdf-920d-d050f894f17d, conversation_id: undefined
+2026-04-14 11:04:31 - app.routers.content_generation - INFO - Content request: Draft a Ceo message
+2026-04-14 11:04:31 - app.routers.content_generation - INFO - Generated new conversation_id: 8f95712e-643f-4547-9ed5-0b76b09d58bc
+2026-04-14 11:04:31 - app.routers.content_generation - WARNING - No Qdrant points found for document 0ff962b8-30a4-4fdf-920d-d050f894f17d (user_id=nandit.verma@irisregtech.com, doc_collection=iris_doc_nandit.verma@irisregtech.com, table_collection=iris_tables_nandit.verma@irisregtech.com). doc_points=0 table_points=0
+2026-04-14 11:04:31 - root - INFO - Response: 404 user_id=nandit.verma@irisregtech.com processing_time=0.6150s
+2026-04-14 11:04:43 - root - INFO - Request: POST http://iriscopilot.irisbusiness.com/api/v1/content-generation/generate user_id=nandit.verma@irisregtech.com
+2026-04-14 11:04:43 - app.routers.content_generation - INFO - Received content generation request for document 0ff962b8-30a4-4fdf-920d-d050f894f17d, conversation_id: undefined
+2026-04-14 11:04:43 - app.routers.content_generation - INFO - Content request: Draft a Ceo message
+2026-04-14 11:04:43 - app.routers.content_generation - INFO - Generated new conversation_id: 549d7850-bb22-400e-b7b7-debeb5c4b582
+2026-04-14 11:04:43 - app.routers.content_generation - WARNING - No Qdrant points found for document 0ff962b8-30a4-4fdf-920d-d050f894f17d (user_id=nandit.verma@irisregtech.com, doc_collection=iris_doc_nandit.verma@irisregtech.com, table_collection=iris_tables_nandit.verma@irisregtech.com). doc_points=0 table_points=0
+2026-04-14 11:04:43 - root - INFO - Response: 404 user_id=nandit.verma@irisregtech.com processing_time=0.6214s
+2026-04-14 11:11:29 - root - INFO - Request: POST http://iriscopilot.irisbusiness.com/api/v1/process-document-intelligence user_id=nandit.verma@irisregtech.com
+2026-04-14 11:11:34 - app.routers.document_processing - INFO - Document processing started with generated document_id: 11ada017-f94a-4685-b726-c7a16ffc121e, store_images: False, session_id: None
+2026-04-14 11:11:34 - app.routers.document_processing - INFO - Processing file: Annual Report_TCE _04-14-2026.docx with document_id: 11ada017-f94a-4685-b726-c7a16ffc121e
+2026-04-14 11:11:34 - app.core.auth - INFO - ✅ Azure credentials: USING ENVIRONMENT VARIABLES (.env)
+2026-04-14 11:11:34 - app.services.document_processor - INFO - Starting document processing pipeline for 11ada017-f94a-4685-b726-c7a16ffc121e
+2026-04-14 11:11:34 - app.services.token_tracker - INFO - Token tracking initialized for document: 11ada017-f94a-4685-b726-c7a16ffc121e
+2026-04-14 11:11:34 - app.services.document_processor - INFO - Processing mode: dual_input (DOCX: Annual Report_TCE _04-14-2026.docx, PDF: Annual Report_TCE _04-14-2026.pdf)
+2026-04-14 11:11:34 - app.services.document_processor - INFO - Created directory structure for 11ada017-f94a-4685-b726-c7a16ffc121e
+2026-04-14 11:11:34 - app.services.document_processor - INFO - Version for document_title=Annual Report TCE  04-14-2026 (user_id=nandit.verma@irisregtech.com): max_ver=0 -> version=1
+2026-04-14 11:11:34 - app.services.document_processor - INFO - Wrote DOCX to temp for processing: /app/processed_docs/11ada017-f94a-4685-b726-c7a16ffc121e/temp/Annual Report_TCE _04-14-2026.docx
+2026-04-14 11:11:34 - app.services.document_processor - INFO - Wrote PDF to temp for processing: /app/processed_docs/11ada017-f94a-4685-b726-c7a16ffc121e/temp/Annual Report_TCE _04-14-2026.pdf
+2026-04-14 11:11:34 - app.services.document_processor - INFO - PDF detected, skipping conversion: Annual Report_TCE _04-14-2026.pdf
+2026-04-14 11:11:34 - app.services.document_processor - INFO - Using provided PDF for processing: /app/processed_docs/11ada017-f94a-4685-b726-c7a16ffc121e/temp/Annual Report_TCE _04-14-2026.pdf
+2026-04-14 11:11:34 - app.services.document_processor - INFO - PDF validation successful: 162 pages, 43926936 bytes
+2026-04-14 11:11:34 - app.services.document_processor - INFO - Enhanced table extraction from DOCX to CSV: Annual Report_TCE _04-14-2026.docx
+2026-04-14 11:11:34 - app.services.enhanced_table_processor - INFO - Enhanced table extraction from DOCX: Annual Report_TCE _04-14-2026.docx
+2026-04-14 11:11:35 - app.services.enhanced_table_processor - INFO - Table extraction completed: 28 final tables (0 merges performed from 28 processed)
+2026-04-14 11:11:35 - app.services.document_processor - INFO - Table extraction completed
+2026-04-14 11:11:35 - app.services.document_processor - INFO - Extracting text and high-fidelity images from PDF: Annual Report_TCE _04-14-2026.pdf
+2026-04-14 11:11:35 - app.services.document_processor - INFO - Processing 162 actual pages from PDF
+2026-04-14 11:11:36 - app.services.document_processor - INFO - PDF extraction completed: 162 pages processed, 0 real page images saved
+2026-04-14 11:11:36 - app.services.document_processor - INFO - Text/image extraction completed with stats: {'total_pages': 162, 'extracted_pages': 162, 'extracted_images': 0, 'source_format': 'pdf_high_fidelity'}
+2026-04-14 11:11:36 - app.services.document_processor - INFO - Extracting TOC from PDF: Annual Report_TCE _04-14-2026.pdf
+2026-04-14 11:11:36 - app.services.document_processor - INFO - No TOC found in PDF outline
+2026-04-14 11:11:39 - app.services.document_processor - INFO - TOC saved to /app/processed_docs/11ada017-f94a-4685-b726-c7a16ffc121e/original/toc.json
+2026-04-14 11:11:39 - app.services.document_processor - INFO - Starting intelligent section-aware document chunking
+2026-04-14 11:11:39 - app.services.document_processor - INFO - Empty TOC file, proceeding without section awareness
+2026-04-14 11:11:39 - app.services.document_processor - INFO - Loaded TOC with 0 sections for section-aware chunking
+2026-04-14 11:11:39 - app.services.document_processor - INFO - Using in-memory page contents for chunking (162 pages)
+2026-04-14 11:11:40 - app.services.document_processor - INFO - Section-aware chunking completed: 268 chunks from 160 pages - Table: 153, Semantic: 50, List: 2, Single: 49, Sections: 0
+2026-04-14 11:11:40 - app.services.document_processor - INFO - 📋 Ignored 2 pages due to quality issues
+2026-04-14 11:11:40 - app.services.document_processor - INFO - Chunking completed with stats: {'chunks_created': 268, 'pages_processed': 162, 'total_words': 59090, 'average_chunk_size': 220, 'chunk_type_stats': {'semantic_chunk': 50, 'table_chunk': 153, 'list_chunk': 2, 'single_chunk': 49, 'word_split_chunk': 14}, 'section_aware': True, 'toc_sections_used': 0}
+2026-04-14 11:11:40 - app.services.document_processor - INFO - Starting vector embedding processing for document 11ada017-f94a-4685-b726-c7a16ffc121e
+2026-04-14 11:11:40 - app.services.vector_service - INFO - Collection 'iris_doc_nandit.verma@irisregtech.com' already exists
+2026-04-14 11:11:42 - app.services.vector_service - INFO - Created payload indexes for collection: iris_doc_nandit.verma@irisregtech.com (including section_title, data_category, store, and is_priority indexes)
+2026-04-14 11:11:42 - app.services.vector_service - INFO - Deleted all points for document 11ada017-f94a-4685-b726-c7a16ffc121e
+2026-04-14 11:11:42 - app.services.document_processor - INFO - Cleaned up existing vectors for document 11ada017-f94a-4685-b726-c7a16ffc121e
+2026-04-14 11:11:42 - app.services.document_processor - INFO - Found 268 chunks to process
+2026-04-14 11:11:43 - app.services.vector_service - INFO - Created payload indexes for collection: iris_doc_nandit.verma@irisregtech.com (including section_title, data_category, store, and is_priority indexes)
+2026-04-14 11:11:56 - app.services.vector_service - INFO - Successfully upserted 268 points for document 11ada017-f94a-4685-b726-c7a16ffc121e in 3 batches
+2026-04-14 11:11:57 - app.services.document_processor - INFO - Successfully created 268 embeddings for document 11ada017-f94a-4685-b726-c7a16ffc121e in collection iris_doc_nandit.verma@irisregtech.com
+2026-04-14 11:11:57 - app.services.document_processor - INFO - Vector embedding processing completed with stats: {'embeddings_created': 268, 'chunks_processed': 268, 'document_title': 'Annual Report TCE  04-14-2026', 'collection_name': 'iris_doc_nandit.verma@irisregtech.com', 'collection_stats': {'collection_name': 'iris_doc_nandit.verma@irisregtech.com', 'collection_exists': True, 'vectors_count': 6334, 'indexed_vectors_count': 0, 'points_count': 6334, 'segments_count': 6, 'config': {'vector_size': 384, 'distance': 'Cosine'}}, 'embedding_model': 'Snowflake/snowflake-arctic-embed-s', 'embedding_dimension': 384}
+2026-04-14 11:11:57 - app.services.document_processor - INFO - Starting table metadata extraction for document 11ada017-f94a-4685-b726-c7a16ffc121e
+2026-04-14 11:11:57 - app.services.document_processor - INFO - DOCX: /app/processed_docs/11ada017-f94a-4685-b726-c7a16ffc121e/temp/Annual Report_TCE _04-14-2026.docx, PDF: /app/processed_docs/11ada017-f94a-4685-b726-c7a16ffc121e/temp/Annual Report_TCE _04-14-2026.pdf
+2026-04-14 11:11:57 - app.services.table_matcher - INFO - Optimized Table Matcher initialized
+2026-04-14 11:11:57 - app.services.table_metadata_extractor - INFO - Table Metadata Extractor initialized
+2026-04-14 11:11:57 - app.services.document_processor - INFO - Extracted 24 tables from DOCX
+2026-04-14 11:11:57 - app.services.document_processor - INFO - Step 2: Extracting PDF page content...
+2026-04-14 11:11:57 - app.services.document_processor - INFO - Extracted content from 162 PDF pages
+2026-04-14 11:11:57 - app.services.document_processor - INFO - Step 3: Matching DOCX tables to PDF pages...
+2026-04-14 11:11:57 - app.services.table_matcher - INFO - Matching 24 DOCX tables to 162 PDF pages
+2026-04-14 11:11:57 - app.services.table_matcher - INFO - Pre-processing 162 pages...
+2026-04-14 11:11:57 - app.services.table_matcher - INFO - Building BM25 index...
+2026-04-14 11:11:57 - app.services.table_matcher - INFO - Fitting TF-IDF vectorizer...
+2026-04-14 11:11:57 - app.services.table_matcher - INFO - Pre-processing complete!
+2026-04-14 11:11:57 - app.services.table_matcher - INFO - Successfully matched 24/24 tables
+2026-04-14 11:11:57 - app.services.document_processor - INFO - Successfully matched 24/24 DOCX tables to pages
+2026-04-14 11:11:57 - app.services.document_processor - INFO - Step 4: Extracting and storing metadata...
+2026-04-14 11:11:57 - app.services.document_processor - INFO - Successfully extracted metadata for 24/24 matched tables
+2026-04-14 11:11:57 - app.services.document_processor - INFO - Table metadata extraction completed with stats: {'metadata_extracted': 24, 'tables_matched': 24, 'docx_tables_extracted': 24}
+2026-04-14 11:11:57 - app.services.document_processor - INFO - Starting table summarization processing for document 11ada017-f94a-4685-b726-c7a16ffc121e
+2026-04-14 11:11:58 - app.services.vector_service - INFO - Collection 'iris_tables_nandit.verma@irisregtech.com' already exists
+2026-04-14 11:11:59 - app.services.vector_service - INFO - Created payload indexes for collection: iris_tables_nandit.verma@irisregtech.com (including section_title, data_category, store, and is_priority indexes)
+2026-04-14 11:11:59 - app.services.document_processor - INFO - Found 28 table CSV files to process
+2026-04-14 11:11:59 - app.services.document_processor - INFO - 📋 Skipped 4 tables with insufficient data (1 row or 1 column)
+2026-04-14 11:11:59 - app.services.document_processor - INFO - Dynamic batch sizing: avg_chars_per_table=1773, avg_tokens_per_table=443, batch_size=9
+2026-04-14 11:11:59 - app.services.document_processor - INFO - Processing 3 batches of tables (batch_size=9, model=gpt-4.1)
+2026-04-14 11:11:59 - app.services.table_metadata_extractor - INFO - Table Metadata Extractor initialized
+2026-04-14 11:11:59 - app.services.document_processor - INFO - Processing 3 batches with max 30 concurrent requests
+2026-04-14 11:11:59 - app.services.document_processor - INFO - Processing batch 1/3 with 9 tables
+2026-04-14 11:11:59 - app.services.document_processor - INFO - Processing batch 2/3 with 9 tables
+2026-04-14 11:11:59 - app.services.document_processor - INFO - Processing batch 3/3 with 6 tables
+2026-04-14 11:12:02 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 4418, Output: 408, Total: 4826, Cost: $0.012100
+2026-04-14 11:12:03 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 6195, Output: 616, Total: 6811, Cost: $0.017318
+2026-04-14 11:12:07 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 5061, Output: 567, Total: 5628, Cost: $0.014658
+2026-04-14 11:12:09 - app.services.document_processor - INFO - Parallel processing completed: 3/3 batches processed, 24 summaries created, 0 errors
+2026-04-14 11:12:09 - app.services.document_processor - INFO - Table metadata saved to processed_docs/11ada017-f94a-4685-b726-c7a16ffc121e/table_metadata.json (24 tables)
+2026-04-14 11:12:09 - app.services.document_processor - INFO - LLM batch responses saved to processed_docs/11ada017-f94a-4685-b726-c7a16ffc121e/llm_batch_responses.json (3 responses)
+2026-04-14 11:12:09 - app.services.document_processor - INFO - ✅ Table summarization completed: 24/24 summaries created
+2026-04-14 11:12:09 - app.services.document_processor - INFO - Table summarization completed with stats: {'tables_processed': 24, 'summaries_created': 24, 'batches_processed': 3, 'tables_skipped': 4, 'table_collection_name': 'iris_tables_nandit.verma@irisregtech.com', 'collection_stats': {'collection_name': 'iris_tables_nandit.verma@irisregtech.com', 'collection_exists': True, 'vectors_count': 2135, 'indexed_vectors_count': 0, 'points_count': 2135, 'segments_count': 6, 'config': {'vector_size': 384, 'distance': 'Cosine'}}, 'llm_model': 'gpt-4.1', 'batch_size_used': 9}
+2026-04-14 11:12:09 - app.services.document_processor - INFO - Document processing completed - ready for semantic search queries
+2026-04-14 11:12:09 - app.services.token_tracker - INFO - Token usage saved to processed_docs/11ada017-f94a-4685-b726-c7a16ffc121e/token_usage.json
+2026-04-14 11:12:09 - app.services.document_processor - INFO - Document processing completed successfully for 11ada017-f94a-4685-b726-c7a16ffc121e
+2026-04-14 11:12:09 - app.services.document_processor - INFO - Document metadata saved to /app/processed_docs/11ada017-f94a-4685-b726-c7a16ffc121e/metadata.json
+2026-04-14 11:12:09 - app.routers.document_processing - INFO - Document processing completed successfully for document_id: 11ada017-f94a-4685-b726-c7a16ffc121e
+2026-04-14 11:12:09 - root - INFO - Response: 200 user_id=nandit.verma@irisregtech.com processing_time=39.8883s
+2026-04-14 13:43:02 - root - INFO - Request: POST http://iriscopilot.irisbusiness.com/api/v1/process-document-intelligence user_id=nandit.verma@irisregtech.com
+2026-04-14 13:43:06 - app.routers.document_processing - INFO - Document processing started with generated document_id: 6b070017-e682-4dc2-8543-a4042a5f508a, store_images: False, session_id: None
+2026-04-14 13:43:06 - app.routers.document_processing - INFO - Processing file: Annual Report_TCE _04-14-2026.docx with document_id: 6b070017-e682-4dc2-8543-a4042a5f508a
+2026-04-14 13:43:06 - app.core.auth - INFO - ✅ Azure credentials: USING ENVIRONMENT VARIABLES (.env)
+2026-04-14 13:43:06 - app.services.document_processor - INFO - Starting document processing pipeline for 6b070017-e682-4dc2-8543-a4042a5f508a
+2026-04-14 13:43:06 - app.services.token_tracker - INFO - Token tracking initialized for document: 6b070017-e682-4dc2-8543-a4042a5f508a
+2026-04-14 13:43:06 - app.services.document_processor - INFO - Processing mode: dual_input (DOCX: Annual Report_TCE _04-14-2026.docx, PDF: Annual Report_TCE _04-14-2026.pdf)
+2026-04-14 13:43:06 - app.services.document_processor - INFO - Created directory structure for 6b070017-e682-4dc2-8543-a4042a5f508a
+2026-04-14 13:43:07 - app.services.document_processor - INFO - Version for document_title=Annual Report TCE  04-14-2026 (user_id=nandit.verma@irisregtech.com): max_ver=1 -> version=2
+2026-04-14 13:43:07 - app.services.document_processor - INFO - Wrote DOCX to temp for processing: /app/processed_docs/6b070017-e682-4dc2-8543-a4042a5f508a/temp/Annual Report_TCE _04-14-2026.docx
+2026-04-14 13:43:07 - app.services.document_processor - INFO - Wrote PDF to temp for processing: /app/processed_docs/6b070017-e682-4dc2-8543-a4042a5f508a/temp/Annual Report_TCE _04-14-2026.pdf
+2026-04-14 13:43:07 - app.services.document_processor - INFO - PDF detected, skipping conversion: Annual Report_TCE _04-14-2026.pdf
+2026-04-14 13:43:07 - app.services.document_processor - INFO - Using provided PDF for processing: /app/processed_docs/6b070017-e682-4dc2-8543-a4042a5f508a/temp/Annual Report_TCE _04-14-2026.pdf
+2026-04-14 13:43:07 - app.services.document_processor - INFO - PDF validation successful: 162 pages, 43926908 bytes
+2026-04-14 13:43:07 - app.services.document_processor - INFO - Enhanced table extraction from DOCX to CSV: Annual Report_TCE _04-14-2026.docx
+2026-04-14 13:43:07 - app.services.enhanced_table_processor - INFO - Enhanced table extraction from DOCX: Annual Report_TCE _04-14-2026.docx
+2026-04-14 13:43:09 - app.services.enhanced_table_processor - INFO - Table extraction completed: 28 final tables (0 merges performed from 28 processed)
+2026-04-14 13:43:09 - app.services.document_processor - INFO - Table extraction completed
+2026-04-14 13:43:09 - app.services.document_processor - INFO - Extracting text and high-fidelity images from PDF: Annual Report_TCE _04-14-2026.pdf
+2026-04-14 13:43:09 - app.services.document_processor - INFO - Processing 162 actual pages from PDF
+2026-04-14 13:43:09 - app.services.document_processor - INFO - PDF extraction completed: 162 pages processed, 0 real page images saved
+2026-04-14 13:43:09 - app.services.document_processor - INFO - Text/image extraction completed with stats: {'total_pages': 162, 'extracted_pages': 162, 'extracted_images': 0, 'source_format': 'pdf_high_fidelity'}
+2026-04-14 13:43:09 - app.services.document_processor - INFO - Extracting TOC from PDF: Annual Report_TCE _04-14-2026.pdf
+2026-04-14 13:43:09 - app.services.document_processor - INFO - No TOC found in PDF outline
+2026-04-14 13:43:12 - app.services.document_processor - INFO - TOC saved to /app/processed_docs/6b070017-e682-4dc2-8543-a4042a5f508a/original/toc.json
+2026-04-14 13:43:12 - app.services.document_processor - INFO - Starting intelligent section-aware document chunking
+2026-04-14 13:43:12 - app.services.document_processor - INFO - Empty TOC file, proceeding without section awareness
+2026-04-14 13:43:12 - app.services.document_processor - INFO - Loaded TOC with 0 sections for section-aware chunking
+2026-04-14 13:43:12 - app.services.document_processor - INFO - Using in-memory page contents for chunking (162 pages)
+2026-04-14 13:43:13 - app.services.document_processor - INFO - Section-aware chunking completed: 268 chunks from 160 pages - Table: 153, Semantic: 50, List: 2, Single: 49, Sections: 0
+2026-04-14 13:43:13 - app.services.document_processor - INFO - 📋 Ignored 2 pages due to quality issues
+2026-04-14 13:43:13 - app.services.document_processor - INFO - Chunking completed with stats: {'chunks_created': 268, 'pages_processed': 162, 'total_words': 59090, 'average_chunk_size': 220, 'chunk_type_stats': {'semantic_chunk': 50, 'table_chunk': 153, 'list_chunk': 2, 'single_chunk': 49, 'word_split_chunk': 14}, 'section_aware': True, 'toc_sections_used': 0}
+2026-04-14 13:43:13 - app.services.document_processor - INFO - Starting vector embedding processing for document 6b070017-e682-4dc2-8543-a4042a5f508a
+2026-04-14 13:43:13 - app.services.vector_service - INFO - Collection 'iris_doc_nandit.verma@irisregtech.com' already exists
+2026-04-14 13:43:14 - app.services.vector_service - INFO - Created payload indexes for collection: iris_doc_nandit.verma@irisregtech.com (including section_title, data_category, store, and is_priority indexes)
+2026-04-14 13:43:15 - app.services.vector_service - INFO - Deleted all points for document 6b070017-e682-4dc2-8543-a4042a5f508a
+2026-04-14 13:43:15 - app.services.document_processor - INFO - Cleaned up existing vectors for document 6b070017-e682-4dc2-8543-a4042a5f508a
+2026-04-14 13:43:15 - app.services.document_processor - INFO - Found 268 chunks to process
+2026-04-14 13:43:16 - app.services.vector_service - INFO - Created payload indexes for collection: iris_doc_nandit.verma@irisregtech.com (including section_title, data_category, store, and is_priority indexes)
+2026-04-14 13:43:30 - app.services.vector_service - INFO - Successfully upserted 268 points for document 6b070017-e682-4dc2-8543-a4042a5f508a in 3 batches
+2026-04-14 13:43:30 - app.services.document_processor - INFO - Successfully created 268 embeddings for document 6b070017-e682-4dc2-8543-a4042a5f508a in collection iris_doc_nandit.verma@irisregtech.com
+2026-04-14 13:43:30 - app.services.document_processor - INFO - Vector embedding processing completed with stats: {'embeddings_created': 268, 'chunks_processed': 268, 'document_title': 'Annual Report TCE  04-14-2026', 'collection_name': 'iris_doc_nandit.verma@irisregtech.com', 'collection_stats': {'collection_name': 'iris_doc_nandit.verma@irisregtech.com', 'collection_exists': True, 'vectors_count': 6602, 'indexed_vectors_count': 0, 'points_count': 6602, 'segments_count': 6, 'config': {'vector_size': 384, 'distance': 'Cosine'}}, 'embedding_model': 'Snowflake/snowflake-arctic-embed-s', 'embedding_dimension': 384}
+2026-04-14 13:43:30 - app.services.document_processor - INFO - Starting table metadata extraction for document 6b070017-e682-4dc2-8543-a4042a5f508a
+2026-04-14 13:43:30 - app.services.document_processor - INFO - DOCX: /app/processed_docs/6b070017-e682-4dc2-8543-a4042a5f508a/temp/Annual Report_TCE _04-14-2026.docx, PDF: /app/processed_docs/6b070017-e682-4dc2-8543-a4042a5f508a/temp/Annual Report_TCE _04-14-2026.pdf
+2026-04-14 13:43:30 - app.services.table_matcher - INFO - Optimized Table Matcher initialized
+2026-04-14 13:43:30 - app.services.table_metadata_extractor - INFO - Table Metadata Extractor initialized
+2026-04-14 13:43:30 - app.services.document_processor - INFO - Extracted 24 tables from DOCX
+2026-04-14 13:43:30 - app.services.document_processor - INFO - Step 2: Extracting PDF page content...
+2026-04-14 13:43:30 - app.services.document_processor - INFO - Extracted content from 162 PDF pages
+2026-04-14 13:43:30 - app.services.document_processor - INFO - Step 3: Matching DOCX tables to PDF pages...
+2026-04-14 13:43:30 - app.services.table_matcher - INFO - Matching 24 DOCX tables to 162 PDF pages
+2026-04-14 13:43:30 - app.services.table_matcher - INFO - Pre-processing 162 pages...
+2026-04-14 13:43:31 - app.services.table_matcher - INFO - Building BM25 index...
+2026-04-14 13:43:31 - app.services.table_matcher - INFO - Fitting TF-IDF vectorizer...
+2026-04-14 13:43:31 - app.services.table_matcher - INFO - Pre-processing complete!
+2026-04-14 13:43:31 - app.services.table_matcher - INFO - Successfully matched 24/24 tables
+2026-04-14 13:43:31 - app.services.document_processor - INFO - Successfully matched 24/24 DOCX tables to pages
+2026-04-14 13:43:31 - app.services.document_processor - INFO - Step 4: Extracting and storing metadata...
+2026-04-14 13:43:31 - app.services.document_processor - INFO - Successfully extracted metadata for 24/24 matched tables
+2026-04-14 13:43:31 - app.services.document_processor - INFO - Table metadata extraction completed with stats: {'metadata_extracted': 24, 'tables_matched': 24, 'docx_tables_extracted': 24}
+2026-04-14 13:43:31 - app.services.document_processor - INFO - Starting table summarization processing for document 6b070017-e682-4dc2-8543-a4042a5f508a
+2026-04-14 13:43:31 - app.services.vector_service - INFO - Collection 'iris_tables_nandit.verma@irisregtech.com' already exists
+2026-04-14 13:43:32 - app.services.vector_service - INFO - Created payload indexes for collection: iris_tables_nandit.verma@irisregtech.com (including section_title, data_category, store, and is_priority indexes)
+2026-04-14 13:43:32 - app.services.document_processor - INFO - Found 28 table CSV files to process
+2026-04-14 13:43:32 - app.services.document_processor - INFO - 📋 Skipped 4 tables with insufficient data (1 row or 1 column)
+2026-04-14 13:43:32 - app.services.document_processor - INFO - Dynamic batch sizing: avg_chars_per_table=1773, avg_tokens_per_table=443, batch_size=9
+2026-04-14 13:43:32 - app.services.document_processor - INFO - Processing 3 batches of tables (batch_size=9, model=gpt-4.1)
+2026-04-14 13:43:32 - app.services.table_metadata_extractor - INFO - Table Metadata Extractor initialized
+2026-04-14 13:43:32 - app.services.document_processor - INFO - Processing 3 batches with max 30 concurrent requests
+2026-04-14 13:43:32 - app.services.document_processor - INFO - Processing batch 1/3 with 9 tables
+2026-04-14 13:43:32 - app.services.document_processor - INFO - Processing batch 2/3 with 9 tables
+2026-04-14 13:43:32 - app.services.document_processor - INFO - Processing batch 3/3 with 6 tables
+2026-04-14 13:43:39 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 4418, Output: 414, Total: 4832, Cost: $0.012148
+2026-04-14 13:43:41 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 5061, Output: 550, Total: 5611, Cost: $0.014522
+2026-04-14 13:43:42 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 6195, Output: 629, Total: 6824, Cost: $0.017422
+2026-04-14 13:43:44 - app.services.document_processor - INFO - Parallel processing completed: 3/3 batches processed, 24 summaries created, 0 errors
+2026-04-14 13:43:44 - app.services.document_processor - INFO - Table metadata saved to processed_docs/6b070017-e682-4dc2-8543-a4042a5f508a/table_metadata.json (24 tables)
+2026-04-14 13:43:44 - app.services.document_processor - INFO - LLM batch responses saved to processed_docs/6b070017-e682-4dc2-8543-a4042a5f508a/llm_batch_responses.json (3 responses)
+2026-04-14 13:43:44 - app.services.document_processor - INFO - ✅ Table summarization completed: 24/24 summaries created
+2026-04-14 13:43:44 - app.services.document_processor - INFO - Table summarization completed with stats: {'tables_processed': 24, 'summaries_created': 24, 'batches_processed': 3, 'tables_skipped': 4, 'table_collection_name': 'iris_tables_nandit.verma@irisregtech.com', 'collection_stats': {'collection_name': 'iris_tables_nandit.verma@irisregtech.com', 'collection_exists': True, 'vectors_count': 2159, 'indexed_vectors_count': 0, 'points_count': 2159, 'segments_count': 6, 'config': {'vector_size': 384, 'distance': 'Cosine'}}, 'llm_model': 'gpt-4.1', 'batch_size_used': 9}
+2026-04-14 13:43:44 - app.services.document_processor - INFO - Document processing completed - ready for semantic search queries
+2026-04-14 13:43:44 - app.services.token_tracker - INFO - Token usage saved to processed_docs/6b070017-e682-4dc2-8543-a4042a5f508a/token_usage.json
+2026-04-14 13:43:44 - app.services.document_processor - INFO - Document processing completed successfully for 6b070017-e682-4dc2-8543-a4042a5f508a
+2026-04-14 13:43:44 - app.services.document_processor - INFO - Document metadata saved to /app/processed_docs/6b070017-e682-4dc2-8543-a4042a5f508a/metadata.json
+2026-04-14 13:43:44 - app.routers.document_processing - INFO - Document processing completed successfully for document_id: 6b070017-e682-4dc2-8543-a4042a5f508a
+2026-04-14 13:43:44 - root - INFO - Response: 200 user_id=nandit.verma@irisregtech.com processing_time=42.6527s

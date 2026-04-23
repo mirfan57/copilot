@@ -1,0 +1,354 @@
+2026-04-21 02:32:21 - root - INFO - Request: GET http://4.242.57.122/docs/ user_id=n/a
+2026-04-21 02:32:21 - root - INFO - Response: 307 user_id=n/a processing_time=0.0013s
+2026-04-21 02:32:21 - root - INFO - Request: GET http://4.242.57.122/docs1/ user_id=n/a
+2026-04-21 02:32:21 - app.core.auth - INFO - No X-User-Id provided for GET /docs1/; user_id will be None
+2026-04-21 02:32:21 - app.core.auth - WARNING - API key missing for GET /docs1/ user_id=None
+2026-04-21 02:32:21 - root - INFO - Response: 401 user_id=n/a processing_time=0.0009s
+2026-04-21 02:33:30 - root - INFO - Request: GET http://4.242.57.122/ws/ user_id=n/a
+2026-04-21 02:33:30 - app.core.auth - INFO - No X-User-Id provided for GET /ws/; user_id will be None
+2026-04-21 02:33:30 - app.core.auth - WARNING - API key missing for GET /ws/ user_id=None
+2026-04-21 02:33:30 - root - INFO - Response: 401 user_id=n/a processing_time=0.0011s
+2026-04-21 02:33:40 - root - INFO - Request: GET http://4.242.57.122/ws/auth/ user_id=n/a
+2026-04-21 02:33:40 - app.core.auth - INFO - No X-User-Id provided for GET /ws/auth/; user_id will be None
+2026-04-21 02:33:40 - app.core.auth - WARNING - API key missing for GET /ws/auth/ user_id=None
+2026-04-21 02:33:40 - root - INFO - Response: 401 user_id=n/a processing_time=0.0010s
+2026-04-21 02:33:40 - root - INFO - Request: GET http://4.242.57.122/ws/pairing/ user_id=n/a
+2026-04-21 02:33:40 - app.core.auth - INFO - No X-User-Id provided for GET /ws/pairing/; user_id will be None
+2026-04-21 02:33:40 - app.core.auth - WARNING - API key missing for GET /ws/pairing/ user_id=None
+2026-04-21 02:33:40 - root - INFO - Response: 401 user_id=n/a processing_time=0.0010s
+2026-04-21 02:33:40 - root - INFO - Request: GET http://4.242.57.122/ws/debug/ user_id=n/a
+2026-04-21 02:33:40 - app.core.auth - INFO - No X-User-Id provided for GET /ws/debug/; user_id will be None
+2026-04-21 02:33:40 - app.core.auth - WARNING - API key missing for GET /ws/debug/ user_id=None
+2026-04-21 02:33:40 - root - INFO - Response: 401 user_id=n/a processing_time=0.0048s
+2026-04-21 02:35:28 - root - INFO - Request: GET http://4.242.57.122/ws/km-wsdl/ user_id=n/a
+2026-04-21 02:35:28 - app.core.auth - INFO - No X-User-Id provided for GET /ws/km-wsdl/; user_id will be None
+2026-04-21 02:35:28 - app.core.auth - WARNING - API key missing for GET /ws/km-wsdl/ user_id=None
+2026-04-21 02:35:28 - root - INFO - Response: 401 user_id=n/a processing_time=0.0010s
+2026-04-21 02:35:28 - root - INFO - Request: GET http://4.242.57.122/ws/km-wsdl/setting/ user_id=n/a
+2026-04-21 02:35:28 - app.core.auth - INFO - No X-User-Id provided for GET /ws/km-wsdl/setting/; user_id will be None
+2026-04-21 02:35:28 - app.core.auth - WARNING - API key missing for GET /ws/km-wsdl/setting/ user_id=None
+2026-04-21 02:35:28 - root - INFO - Response: 401 user_id=n/a processing_time=0.0009s
+2026-04-21 02:36:35 - root - INFO - Request: GET http://4.242.57.122/ws/msw/ user_id=n/a
+2026-04-21 02:36:35 - app.core.auth - INFO - No X-User-Id provided for GET /ws/msw/; user_id will be None
+2026-04-21 02:36:35 - app.core.auth - WARNING - API key missing for GET /ws/msw/ user_id=None
+2026-04-21 02:36:35 - root - INFO - Response: 401 user_id=n/a processing_time=0.0010s
+2026-04-21 02:36:35 - root - INFO - Request: GET http://4.242.57.122/ws/msw/tenant/ user_id=n/a
+2026-04-21 02:36:35 - app.core.auth - INFO - No X-User-Id provided for GET /ws/msw/tenant/; user_id will be None
+2026-04-21 02:36:35 - app.core.auth - WARNING - API key missing for GET /ws/msw/tenant/ user_id=None
+2026-04-21 02:36:35 - root - INFO - Response: 401 user_id=n/a processing_time=0.0009s
+2026-04-21 02:36:36 - root - INFO - Request: GET http://4.242.57.122/docs user_id=n/a
+2026-04-21 02:36:36 - root - INFO - Response: 200 user_id=n/a processing_time=0.0009s
+2026-04-21 02:36:53 - root - INFO - Request: GET http://4.242.57.122/docs/changelog.html user_id=n/a
+2026-04-21 02:36:53 - root - INFO - Response: 404 user_id=n/a processing_time=0.0010s
+2026-04-21 02:36:53 - root - INFO - Request: GET http://4.242.57.122/docs/docs/index.html user_id=n/a
+2026-04-21 02:36:53 - root - INFO - Response: 404 user_id=n/a processing_time=0.0010s
+2026-04-21 02:36:53 - root - INFO - Request: GET http://4.242.57.122/docs/RELEASE-NOTES.txt user_id=n/a
+2026-04-21 02:36:53 - root - INFO - Response: 404 user_id=n/a processing_time=0.0014s
+2026-04-21 02:36:53 - root - INFO - Request: GET http://4.242.57.122/docs/docs/struts2-core-apidocs/help-doc.html user_id=n/a
+2026-04-21 02:36:53 - root - INFO - Response: 404 user_id=n/a processing_time=0.0009s
+2026-04-21 02:36:53 - root - INFO - Request: GET http://4.242.57.122/docs/docs/struts2-core-apidocs/overview-summary.html user_id=n/a
+2026-04-21 02:36:53 - root - INFO - Response: 404 user_id=n/a processing_time=0.0009s
+2026-04-21 02:36:53 - root - INFO - Request: GET http://4.242.57.122/docs/docs/struts2-core-apidocs/index-all.html user_id=n/a
+2026-04-21 02:36:53 - root - INFO - Response: 404 user_id=n/a processing_time=0.0010s
+2026-04-21 02:36:53 - root - INFO - Request: GET http://4.242.57.122/docs/docs/WW/cwiki.apache.org/WW/home.html user_id=n/a
+2026-04-21 02:36:53 - root - INFO - Response: 404 user_id=n/a processing_time=0.0009s
+2026-04-21 02:36:53 - root - INFO - Request: GET http://4.242.57.122/docs/docs/home.html user_id=n/a
+2026-04-21 02:36:53 - root - INFO - Response: 404 user_id=n/a processing_time=0.0009s
+2026-04-21 02:36:54 - root - INFO - Request: GET http://4.242.57.122/docs/docs/WW/cwiki.apache.org/WW/guides.html user_id=n/a
+2026-04-21 02:36:54 - root - INFO - Response: 404 user_id=n/a processing_time=0.0009s
+2026-04-21 02:36:54 - root - INFO - Request: GET http://4.242.57.122/docs/docs/guides.html user_id=n/a
+2026-04-21 02:36:54 - root - INFO - Response: 404 user_id=n/a processing_time=0.0015s
+2026-04-21 02:36:54 - root - INFO - Request: GET http://4.242.57.122/docs/index.html user_id=n/a
+2026-04-21 02:36:54 - root - INFO - Response: 404 user_id=n/a processing_time=0.0007s
+2026-04-21 02:36:54 - root - INFO - Request: GET http://4.242.57.122/docs/struts2-core-apidocs/help-doc.html user_id=n/a
+2026-04-21 02:36:54 - root - INFO - Response: 404 user_id=n/a processing_time=0.0010s
+2026-04-21 02:36:54 - root - INFO - Request: GET http://4.242.57.122/docs/struts2-core-apidocs/overview-summary.html user_id=n/a
+2026-04-21 02:36:54 - root - INFO - Response: 404 user_id=n/a processing_time=0.0010s
+2026-04-21 02:36:54 - root - INFO - Request: GET http://4.242.57.122/docs/struts2-core-apidocs/index-all.html user_id=n/a
+2026-04-21 02:36:54 - root - INFO - Response: 404 user_id=n/a processing_time=0.0010s
+2026-04-21 02:36:54 - root - INFO - Request: GET http://4.242.57.122/docs/WW/cwiki.apache.org/WW/home.html user_id=n/a
+2026-04-21 02:36:54 - root - INFO - Response: 404 user_id=n/a processing_time=0.0010s
+2026-04-21 02:36:54 - root - INFO - Request: GET http://4.242.57.122/docs/home.html user_id=n/a
+2026-04-21 02:36:54 - root - INFO - Response: 404 user_id=n/a processing_time=0.0009s
+2026-04-21 02:36:54 - root - INFO - Request: GET http://4.242.57.122/docs/WW/cwiki.apache.org/WW/guides.html user_id=n/a
+2026-04-21 02:36:54 - root - INFO - Response: 404 user_id=n/a processing_time=0.0011s
+2026-04-21 02:36:54 - root - INFO - Request: GET http://4.242.57.122/docs/guides.html user_id=n/a
+2026-04-21 02:36:54 - root - INFO - Response: 404 user_id=n/a processing_time=0.0009s
+2026-04-21 02:40:21 - root - INFO - Request: GET http://4.242.57.122/ws/services/Version?method=getVersion user_id=n/a
+2026-04-21 02:40:21 - app.core.auth - INFO - No X-User-Id provided for GET /ws/services/Version; user_id will be None
+2026-04-21 02:40:21 - app.core.auth - WARNING - API key missing for GET /ws/services/Version user_id=None
+2026-04-21 02:40:21 - root - INFO - Response: 401 user_id=n/a processing_time=0.0011s
+2026-04-21 02:40:21 - root - INFO - Request: GET http://4.242.57.122/ws/services/non-existent user_id=n/a
+2026-04-21 02:40:21 - app.core.auth - INFO - No X-User-Id provided for GET /ws/services/non-existent; user_id will be None
+2026-04-21 02:40:21 - app.core.auth - WARNING - API key missing for GET /ws/services/non-existent user_id=None
+2026-04-21 02:40:21 - root - INFO - Response: 401 user_id=n/a processing_time=0.0011s
+2026-04-21 02:40:21 - root - INFO - Request: GET http://4.242.57.122/ws/index.jsp user_id=n/a
+2026-04-21 02:40:21 - app.core.auth - INFO - No X-User-Id provided for GET /ws/index.jsp; user_id will be None
+2026-04-21 02:40:21 - app.core.auth - WARNING - API key missing for GET /ws/index.jsp user_id=None
+2026-04-21 02:40:21 - root - INFO - Response: 401 user_id=n/a processing_time=0.0010s
+2026-04-21 02:40:23 - root - INFO - Request: GET http://4.242.57.122/ws/services/Version/getVersion user_id=n/a
+2026-04-21 02:40:23 - app.core.auth - INFO - No X-User-Id provided for GET /ws/services/Version/getVersion; user_id will be None
+2026-04-21 02:40:23 - app.core.auth - WARNING - API key missing for GET /ws/services/Version/getVersion user_id=None
+2026-04-21 02:40:23 - root - INFO - Response: 401 user_id=n/a processing_time=0.0011s
+2026-04-21 02:40:23 - root - INFO - Request: GET http://4.242.57.122/ws/axis2-admin/ user_id=n/a
+2026-04-21 02:40:23 - app.core.auth - INFO - No X-User-Id provided for GET /ws/axis2-admin/; user_id will be None
+2026-04-21 02:40:23 - app.core.auth - WARNING - API key missing for GET /ws/axis2-admin/ user_id=None
+2026-04-21 02:40:23 - root - INFO - Response: 401 user_id=n/a processing_time=0.0010s
+2026-04-21 02:40:23 - root - INFO - Request: GET http://4.242.57.122/ws/axis2-web/index.jsp user_id=n/a
+2026-04-21 02:40:23 - app.core.auth - INFO - No X-User-Id provided for GET /ws/axis2-web/index.jsp; user_id will be None
+2026-04-21 02:40:23 - app.core.auth - WARNING - API key missing for GET /ws/axis2-web/index.jsp user_id=None
+2026-04-21 02:40:23 - root - INFO - Response: 401 user_id=n/a processing_time=0.0013s
+2026-04-21 02:40:24 - root - INFO - Request: GET http://4.242.57.122/ws/services/version/getVersion user_id=n/a
+2026-04-21 02:40:24 - app.core.auth - INFO - No X-User-Id provided for GET /ws/services/version/getVersion; user_id will be None
+2026-04-21 02:40:24 - app.core.auth - WARNING - API key missing for GET /ws/services/version/getVersion user_id=None
+2026-04-21 02:40:24 - root - INFO - Response: 401 user_id=n/a processing_time=0.0010s
+2026-04-21 02:40:24 - root - INFO - Request: GET http://4.242.57.122/ws/axis2-web/HappyAxis.jsp user_id=n/a
+2026-04-21 02:40:24 - app.core.auth - INFO - No X-User-Id provided for GET /ws/axis2-web/HappyAxis.jsp; user_id will be None
+2026-04-21 02:40:24 - app.core.auth - WARNING - API key missing for GET /ws/axis2-web/HappyAxis.jsp user_id=None
+2026-04-21 02:40:24 - root - INFO - Response: 401 user_id=n/a processing_time=0.0010s
+2026-04-21 02:40:24 - root - INFO - Request: GET http://4.242.57.122/ws/axis2-admin/welcome user_id=n/a
+2026-04-21 02:40:24 - app.core.auth - INFO - No X-User-Id provided for GET /ws/axis2-admin/welcome; user_id will be None
+2026-04-21 02:40:24 - app.core.auth - WARNING - API key missing for GET /ws/axis2-admin/welcome user_id=None
+2026-04-21 02:40:24 - root - INFO - Response: 401 user_id=n/a processing_time=0.0011s
+2026-04-21 02:40:24 - root - INFO - Request: GET http://4.242.57.122/ws/HappyAxis.jsp user_id=n/a
+2026-04-21 02:40:24 - app.core.auth - INFO - No X-User-Id provided for GET /ws/HappyAxis.jsp; user_id will be None
+2026-04-21 02:40:24 - app.core.auth - WARNING - API key missing for GET /ws/HappyAxis.jsp user_id=None
+2026-04-21 02:40:24 - root - INFO - Response: 401 user_id=n/a processing_time=0.0010s
+2026-04-21 02:40:24 - root - INFO - Request: GET http://4.242.57.122/ws/Login.jsp user_id=n/a
+2026-04-21 02:40:24 - app.core.auth - INFO - No X-User-Id provided for GET /ws/Login.jsp; user_id will be None
+2026-04-21 02:40:24 - app.core.auth - WARNING - API key missing for GET /ws/Login.jsp user_id=None
+2026-04-21 02:40:24 - root - INFO - Response: 401 user_id=n/a processing_time=0.0010s
+2026-04-21 02:42:17 - root - INFO - Request: GET http://4.242.57.122/docs/index.php user_id=n/a
+2026-04-21 02:42:17 - root - INFO - Response: 404 user_id=n/a processing_time=0.0010s
+2026-04-21 02:42:17 - root - INFO - Request: GET http://4.242.57.122/docs/readme.txt user_id=n/a
+2026-04-21 02:42:17 - root - INFO - Response: 404 user_id=n/a processing_time=0.0010s
+2026-04-21 02:44:28 - root - INFO - Request: GET http://4.242.57.122/docs/distribution/tour_page1.htm user_id=n/a
+2026-04-21 02:44:28 - root - INFO - Response: 404 user_id=n/a processing_time=0.0010s
+2026-04-21 14:36:37 - root - INFO - Request: GET http://4.242.57.122/redoc user_id=n/a
+2026-04-21 14:36:37 - root - INFO - Response: 200 user_id=n/a processing_time=0.0009s
+2026-04-21 14:36:37 - root - INFO - Request: GET http://4.242.57.122/redoc user_id=n/a
+2026-04-21 14:36:37 - root - INFO - Response: 200 user_id=n/a processing_time=0.0009s
+2026-04-21 14:36:37 - root - INFO - Request: GET http://4.242.57.122/redoc user_id=n/a
+2026-04-21 14:36:37 - root - INFO - Response: 200 user_id=n/a processing_time=0.0043s
+2026-04-21 14:36:37 - root - INFO - Request: GET http://4.242.57.122/redoc user_id=n/a
+2026-04-21 14:36:37 - root - INFO - Response: 200 user_id=n/a processing_time=0.0008s
+2026-04-21 14:36:37 - root - INFO - Request: GET http://4.242.57.122/redoc user_id=n/a
+2026-04-21 14:36:37 - root - INFO - Response: 200 user_id=n/a processing_time=0.0008s
+2026-04-21 14:36:38 - root - INFO - Request: GET http://4.242.57.122/redoc user_id=n/a
+2026-04-21 14:36:38 - root - INFO - Response: 200 user_id=n/a processing_time=0.0008s
+2026-04-21 14:36:38 - root - INFO - Request: GET http://4.242.57.122/redoc user_id=n/a
+2026-04-21 14:36:38 - root - INFO - Response: 200 user_id=n/a processing_time=0.0009s
+2026-04-21 14:36:38 - root - INFO - Request: GET http://4.242.57.122/redoc user_id=n/a
+2026-04-21 14:36:38 - root - INFO - Response: 200 user_id=n/a processing_time=0.0009s
+2026-04-21 14:36:38 - root - INFO - Request: GET http://4.242.57.122/redoc user_id=n/a
+2026-04-21 14:36:38 - root - INFO - Response: 200 user_id=n/a processing_time=0.0010s
+2026-04-21 14:36:38 - root - INFO - Request: GET http://4.242.57.122/redoc user_id=n/a
+2026-04-21 14:36:38 - root - INFO - Response: 200 user_id=n/a processing_time=0.0008s
+2026-04-21 14:36:38 - root - INFO - Request: GET http://4.242.57.122/redoc user_id=n/a
+2026-04-21 14:36:38 - root - INFO - Response: 200 user_id=n/a processing_time=0.0008s
+2026-04-21 14:36:39 - root - INFO - Request: GET http://4.242.57.122/redoc user_id=n/a
+2026-04-21 14:36:39 - root - INFO - Response: 200 user_id=n/a processing_time=0.0008s
+2026-04-21 14:36:39 - root - INFO - Request: GET http://4.242.57.122/redoc user_id=n/a
+2026-04-21 14:36:39 - root - INFO - Response: 200 user_id=n/a processing_time=0.0008s
+2026-04-21 14:36:39 - root - INFO - Request: GET http://4.242.57.122/redoc user_id=n/a
+2026-04-21 14:36:39 - root - INFO - Response: 200 user_id=n/a processing_time=0.0008s
+2026-04-21 14:36:39 - root - INFO - Request: GET http://4.242.57.122/redoc user_id=n/a
+2026-04-21 14:36:39 - root - INFO - Response: 200 user_id=n/a processing_time=0.0011s
+2026-04-21 14:36:39 - root - INFO - Request: GET http://4.242.57.122/redoc user_id=n/a
+2026-04-21 14:36:39 - root - INFO - Response: 200 user_id=n/a processing_time=0.0008s
+2026-04-21 14:36:40 - root - INFO - Request: GET http://4.242.57.122/redoc?cx=$%7B$%7B:-j%7D$%7B:-n%7D$%7B:-d%7D$%7B:-i%7D:$%7B:-l%7D$%7B:-d%7D$%7B:-a%7D$%7B:-p%7D://35.193.186.77:80/dn=gAAAAABp54t3oqCTPHT2qXXVgMH04yNkm4CujFXbt_P3XF-JsOE6nr2_05OB13W1wMxgKx6lIo2QsrjOHCAc9qtQe2JrAwRK5qOm__1G1L_NreJT3tbo6kE_5LMhs4QxQd5weS-NjLzSSKZmp_sN4-BGC7fg9YUD9VSWUkDcCi8YSCWjP3wlfBTFlexYez8asn2GPJLKjss_QKrSI-SqFeCyc5bIsz6qMHIygrq7Bd-MqMJT1bi9cDehLgup0IEF_6s66MFTd44VmHjWwevCn4nErFW1BE8vLrJaeL44zFojM--HLslGhAjN4TcgK2fWDazNTzxNZj3F4h0seuPkb-jyBGmeUEaJG4B4lsZwDzkY4LMLBX8LQ_HqkuDr9AqDHAfvg9wL7oPWVfLSBmYW8SxhO-XRNMkwGyy0V-jQchHwAeWu93gZjFeq1s4a_u0C_4T5qb42Oyn06Zy5emGLThyHPS713DjwaijetQqEFfrtk1ct83IxxVT3LAOcWtrW0G2VXq_1hRhaJb_9rJ-q6-CUHbmhH2gnBb8USzv-O3Z42j14PNDqPPT7E2cJZzwdLLgF15g0rmoz9cVFC5-bBqre4_R2-AHrZxbb5aaBLKbwMhSC33nh84dZ4y_dau9JwiQ6LMLDQjXGRnS5GimHgCX7N4xETYj0kGJ10RTN_ofJJTrh0eO85NR2lUAp6bc8z9cgElYm08uW5CW26S3_qbYWg9i1HVZX0_LV_GuDa-M0c8o4AzqkQA8SCFMuOHxo4gFclPltaC-LXkG6RsVRPr0Oz-4Qe_7dJ6TzEz9RC_YOdVPmmxYpxyv4M5D-8eGXP-UjLVtD2FCyOOlCRJW_Ek7TrbaS_zok2yaquHlmQ3DnNcET6vZApH97Y2fOoa7Zaej2J6Z93YtUlodEXOEXVQUcBlX5R2GjODvEmwaWJG5hjHUbjGd1lU0XDeN1LC_-6yqpFWxl4AxgbWGFB1Pju0mlqAAus5gqXA0HUA4-CQensRPfTGow54vne8hSw9UjHcLVyT0plGCeecJO7_5oMCP0h_36Kd2SA_UEqsXbH0t2GkBy-z7HwG6T0WpdmoCx3RHp_XGM452pQWYNk_X97v15033NrU_DvLK6KhghMLkU7EGpqORh4VGtApdIr66Q4RDM9Mq6wezhahvPe5ZqQKWFYUoKRBkYz_9u-fi6QrVupvIfR7P9IKJ9YVHIlnlVn-0Ob-LS4AeL5iI81E0Eb3I4g3pAthX7LTK6mD0BI2LzcLHSj9GRdnn3h_1Gn2w9nMtTI1klpv6HhAjjXVzJ_kAsaGAgsGYzDGb5dqLHGM3Vd-cHVzTUTEMYTocyvaimdn-E6k_Cvi3ZaO5pHe1MFyau1UfV0oJbBguPSIXwLp2ycA5YAkh-hb6j_DGhTJBgK9Ccdo3LVc05Vqhe-6ld_wl-PYbQh2NEbc7KbWW6dwE4WwtfHLISnHyIHPvepL8mBAGPsnGQ5sVGITL45G0tuzjxugNr3Xt8T786_dpTYDb3dSihdKPeChhFx0OIDJQpbMqetw9f9g0d80bBVA3nyQb2ByLq1f6khxVBrfnmE9qiMhrHYiTtRKXGa2Y7aiOQKq1uUIyfJ7TzyU0ZTJCI0LWzvD0bsj1FpzjNVofw_D-j27ZUvsTKxZF_0RNWxfawNywxStx0eugEjh34bRvQVFmUDHEej_LX81Lq0toAKwJdZ_Zn97ZvrPElYhJd5mbLBolCMvokFKx0rf10Yl07njYRZDlrimYWEdxLvZtl2A7aRFZcBv2cOQdYwTymPV6kUDvRC2SxL63ahOBIr3U3-iDXLEP-TjGyfBCpkHamYTRz348ae_-NITLByxbKz2EpqSF8WIIB4RvxY4qdhhew2DiJbdJrf4P08s-sVILz9hcjPUb6JVwQ_WjoCxXWKr5_eb7Cy4rSz57z6CqATJHwP_vlE15ZK0gSHc0rm3vfscBoexnW2MT7AAOEwggQSBdweGRNSdeq9x-4rr76IaMu2nGOaK3ssRO0S33dgi_HnnuuTufskbp9OXLo-nCjJDRRGZ6ZzciMJS_072q_NIXLO2EOWmLuOszObKHzOuc0SKNbOUvNkQW8aY8q4CZSNzxo9AaKKEGM-jNnis-LrdRZjeE_dozjWglPXwhFY2jMnbpV2RvBF1nZb_goZCd0Qml-4Pm3_TG4_aV2qZnuy6lJ783W0QrcHR-Gb_LQW9lBpTYhjaL7-tBBhnPhTyNTNTj89RHh7ABNCy0Dg7DwPJ1o86B8xb4qADo-91WdZ2eDAQ-tu6gzN1IPh4gM2TV4IpCGCtyG-MhhOPQdr0mVkR7U8oxE2g2fBeYBnHLqeyHnJcE_wB36tMG3DZ0DWuOqwu6_7LQRIgeQpv8qccf-0GWiRg8yukbkakhQBA_PmZaOnypcjj9xStG_7Xs=%7D user_id=n/a
+2026-04-21 14:36:40 - root - INFO - Response: 200 user_id=n/a processing_time=0.0010s
+2026-04-21 14:36:40 - root - INFO - Request: GET http://4.242.57.122/redoc user_id=n/a
+2026-04-21 14:36:40 - root - INFO - Response: 200 user_id=n/a processing_time=0.0009s
+2026-04-21 14:36:40 - root - INFO - Request: GET http://4.242.57.122/redoc user_id=n/a
+2026-04-21 14:36:40 - root - INFO - Response: 200 user_id=n/a processing_time=0.0009s
+2026-04-21 14:36:40 - root - INFO - Request: GET http://4.242.57.122/redoc user_id=n/a
+2026-04-21 14:36:40 - root - INFO - Response: 200 user_id=n/a processing_time=0.0009s
+2026-04-21 14:36:40 - root - INFO - Request: GET http://4.242.57.122/redoc user_id=n/a
+2026-04-21 14:36:40 - root - INFO - Response: 200 user_id=n/a processing_time=0.0010s
+2026-04-21 14:36:41 - root - INFO - Request: GET http://4.242.57.122/redoc user_id=n/a
+2026-04-21 14:36:41 - root - INFO - Response: 200 user_id=n/a processing_time=0.0008s
+2026-04-21 14:36:41 - root - INFO - Request: GET http://4.242.57.122/redoc user_id=n/a
+2026-04-21 14:36:41 - root - INFO - Response: 200 user_id=n/a processing_time=0.0009s
+2026-04-21 14:36:41 - root - INFO - Request: GET http://4.242.57.122/redoc user_id=n/a
+2026-04-21 14:36:41 - root - INFO - Response: 200 user_id=n/a processing_time=0.0008s
+2026-04-21 14:36:41 - root - INFO - Request: GET http://4.242.57.122/redoc user_id=n/a
+2026-04-21 14:36:41 - root - INFO - Response: 200 user_id=n/a processing_time=0.0009s
+2026-04-21 14:36:41 - root - INFO - Request: GET http://4.242.57.122/redoc user_id=n/a
+2026-04-21 14:36:41 - root - INFO - Response: 200 user_id=n/a processing_time=0.0009s
+2026-04-21 14:36:41 - root - INFO - Request: GET http://4.242.57.122/redoc user_id=n/a
+2026-04-21 14:36:41 - root - INFO - Response: 200 user_id=n/a processing_time=0.0011s
+2026-04-21 14:36:42 - root - INFO - Request: GET http://4.242.57.122/redoc user_id=n/a
+2026-04-21 14:36:42 - root - INFO - Response: 200 user_id=n/a processing_time=0.0011s
+2026-04-21 14:36:42 - root - INFO - Request: GET http://4.242.57.122/redoc user_id=n/a
+2026-04-21 14:36:42 - root - INFO - Response: 200 user_id=n/a processing_time=0.0008s
+2026-04-21 14:36:42 - root - INFO - Request: GET http://4.242.57.122/redoc user_id=n/a
+2026-04-21 14:36:42 - root - INFO - Response: 200 user_id=n/a processing_time=0.0009s
+2026-04-21 14:36:42 - root - INFO - Request: GET http://4.242.57.122/redoc user_id=n/a
+2026-04-21 14:36:42 - root - INFO - Response: 200 user_id=n/a processing_time=0.0009s
+2026-04-21 14:36:42 - root - INFO - Request: GET http://4.242.57.122/redoc user_id=n/a
+2026-04-21 14:36:42 - root - INFO - Response: 200 user_id=n/a processing_time=0.0010s
+2026-04-21 14:36:43 - root - INFO - Request: GET http://4.242.57.122/redoc user_id=n/a
+2026-04-21 14:36:43 - root - INFO - Response: 200 user_id=n/a processing_time=0.0010s
+2026-04-21 14:36:43 - root - INFO - Request: GET http://4.242.57.122/redoc?cx=$%7B$%7B:-j%7D$%7B:-n%7D$%7B:-d%7D$%7B:-i%7D:$%7B:-l%7D$%7B:-d%7D$%7B:-a%7D$%7B:-p%7D://35.193.186.77:80/dn=gAAAAABp54t7zEniVqwf2d21BTjnpFwMUBWujUe5bokDP1ZNqJFK5KTH_5jEMxktWPtIib-aqR9d_HeQBkMunowx7IRiFsApmeagTDLvA0YpXhb862vBg0m_S2FFmW6iFHXiCzgDKKGlrhfPikmi4cCf_-eI4_RyGmf4PFkjk8olDP_ya-wx6gejvi2ncfvSbitccaU4mzHGs_UZq0Tl1lPv7_lNBkJnka7K___UXUwgp0FDB82rBTwehzwEwMLzZhrnVNNUflHGGRPnGuR3OPUdAdWv2PiSrFnXYh__zBLbj9wdbv8MLvZ1TBn3b772VHsdwZMdrhZy_zEL1aCjsRRaK3xtLGYHv-xuWAxk5o59iZmzejkdIb3H2uYbJ-JhOJf6kGS8J4T9t-Ys38FkhaEvSuxGmDDGoBUyqwZ3SMWVXlNxm5tAlx4GGC2CD04uT_zj0e7F0uaOaODPkbyfxBn-WeUMmF4VKN7-1Vdu8sMWvmMsTsdKLLXIv7SVFtfwHzioYubxwAZq1E2APpCOzzD_kjh9rm3IJ8pua9pr2LGQ8KiQjWQCVPABT-yxeRQ8xVOvLxO7TYfU0O158ejPCeG1T8s7dLOYP5w7UfN2sch44iUbt8od-ewnDovuAMPt-dabtLP5QP36nIQpG0vhyi7Kowvign_RMgjUTszygjDi9PtjDL8G7zIdOFOx2cnY7eyYKMvqXt9ScMPwxNmvry6u8ppL7IrV6SljvOuWeNmOVAfaHoDPXLDiDHW9gXYaGjG4KUlqWzM_1MqLxGOlKG0QCR8SJfZfm6gn4yQx0egHsEd10Y3oHdSKTzVKKsT31_hSRv_CzG7Ol3IPFQZZ7eHHUQ5kODnaWba5KZTin8mIH0-8kQO-y3opWfpFrzAQ4hNHempMj8rrvSyMy9Kki1cMz2M3QDn_tewskxgDkSKye9QNZ3KH-HMvMtC4nZr_b1GN-ZeHlFtkTPEgMttGus6BDWQDwKL24ssV1n5mhyzZbHns2_0r_va4ktKRSupdUUh7pUmbWMcNPeZ7opQISSQfsnxISqQPQFMcrTktrY-tz2mf8XLH23rWm1H8DNNdiLAkkGWZzAGWiix2PVVZF1FLEQhw17OPM36Jtcegn-t1ixA5BPD466uOeuJ98SaqHBu9v45TMM6RdTBF6nTiOsUFKhod7rIIthmAa1S9dZ6IkfDnDZHGjlo3Dib__sbrwuCgYedXUDUywlyniEyjfBslW6BlafAP62UAZ9v6LRKHWAQ8D56jadEc9cYoCaruCy0nfvAGIR9Zq5Gg7krnBdfgX29hKFuDGVV3ASKJa1OEQhQSqMNHjjXeM3TGFVp2ROSauFNIe0Ucykdpu_zvEriHYLcdKve7QJ6GJL21WofDW-CfsrBUWkwLD8P0T4hPS4WPL1RWf45XUIEHOYXaLcsB-dTp00ohGWU8hW-hMrzS0Z-xy9tzNQ1CNfdvQYfqWaCB2QCodSX6HWHsr9bdrcQpojwQo3SzSfb_xA0AcD3SflNCl_PcxpUIkEsEhy35SkZh1tguEgyrPZX7BXF3FTRskkjOtJwl2LTK0c-PwgKZeXyCnqg_gvWJKRNog1UMYwmkGRsxy_5FCV8v98PMrK52H37glOtJc_3egqiREBghO7aaerypI5wh7cDnL_6iBH5rZ3RN5ojaLK47RksfXhrRnsQOFo6pwz4HI3xY9VfH_-1Cd9SvgHzBM8T0q3oBLBcIDT5Yzb5lyrWEo8u3Mgbc6MMnOFO43CBtWgs9ubebNw3GYTZZNuSXau0MO58WTBfU5zTAS_cbMNCUR0VxztG7_dj6w6KIXvc5sTUgRR6S5VZSBY1cCjurhyxFVHWFz3jUk3owTwvjnjz4aOPSgiVNAV3cEv-xUy_a0H_04hCjz09KGaeaKOr7bba8LPqnuGdhXd9Zj8FhWVHkjPvQXjmq_cqFLAhIQWrja2JurSye5lK0tmiA8urIXZpq3mJTO0ziyDfsKfTW697B8kUoVpgLKWNwUYv0BVhi-K-7WKQ0k1febOZ0VaF8_FsuFMnBJCHQPSrjC3QZWwcMBmUBjgWoEL09MGjI7sjBAkLo3cLjVMxhdRsMLDVpfGSyaWce-1Vygnl19VmCYa7Xsb0yLH0EsjRhqwZyB6KbPYGbSuO5C8wpr2ekLyLP2sP9pdwEmf6gtyQHDCVVgIoLBXvnWkiKjpdvYpBpivtjtXrwF1h-zarHj8-4TDPA0GXOnWj01mgUqmqLyTq_1mueRCvEeki7PyZuYcWsyLrH1tEiR_dnUVpDHVEC8wK71DhZA6LTUqMW683puIvHMy_j05yxPcMsSJKXmQgYz5ZLz-voy1EfKdGpyTQFFTE9Nz8pfDE7iERG8RYHTY0-IDEYOAaqJKSFPj6E5FtwFAk8z03z1COdvVYoFJzZ93k=,cn='$%7BhostName%7D',ou='$%7Bjava:os%7D',ca1='$%7BENV:HOME:-Non%7D',ca2='$%7Blog4j:configParentLocation%7D',wca2='$%7BENV:HOMEPATH:-Non%7D'%7D user_id=n/a
+2026-04-21 14:36:43 - root - INFO - Response: 200 user_id=n/a processing_time=0.0009s
+2026-04-21 17:08:05 - root - INFO - Request: POST http://iriscopilot.irisbusiness.com/api/v1/process-document-intelligence user_id=prathamesh.p@irisbusiness.com
+2026-04-21 17:08:07 - app.routers.document_processing - INFO - Document processing started with generated document_id: 9e28bf4d-5190-4cab-af32-d4c45e85a564, store_images: False, session_id: None
+2026-04-21 17:08:07 - app.routers.document_processing - INFO - Processing file: OMV AR 2025 English DM Demo_04-21-2026.docx with document_id: 9e28bf4d-5190-4cab-af32-d4c45e85a564
+2026-04-21 17:08:07 - app.core.auth - INFO - ✅ Azure credentials: USING ENVIRONMENT VARIABLES (.env)
+2026-04-21 17:08:07 - app.services.document_processor - INFO - Starting document processing pipeline for 9e28bf4d-5190-4cab-af32-d4c45e85a564
+2026-04-21 17:08:07 - app.services.token_tracker - INFO - Token tracking initialized for document: 9e28bf4d-5190-4cab-af32-d4c45e85a564
+2026-04-21 17:08:07 - app.services.document_processor - INFO - Processing mode: dual_input (DOCX: OMV AR 2025 English DM Demo_04-21-2026.docx, PDF: OMV AR 2025 English DM Demo_04-21-2026.pdf)
+2026-04-21 17:08:07 - app.services.document_processor - INFO - Created directory structure for 9e28bf4d-5190-4cab-af32-d4c45e85a564
+2026-04-21 17:08:08 - app.services.document_processor - INFO - Version for document_title=OMV AR 2025 English DM Demo 04-21-2026 (user_id=prathamesh.p@irisbusiness.com): max_ver=0 -> version=1
+2026-04-21 17:08:08 - app.services.document_processor - INFO - Wrote DOCX to temp for processing: /app/processed_docs/9e28bf4d-5190-4cab-af32-d4c45e85a564/temp/OMV AR 2025 English DM Demo_04-21-2026.docx
+2026-04-21 17:08:08 - app.services.document_processor - INFO - Wrote PDF to temp for processing: /app/processed_docs/9e28bf4d-5190-4cab-af32-d4c45e85a564/temp/OMV AR 2025 English DM Demo_04-21-2026.pdf
+2026-04-21 17:08:08 - app.services.document_processor - INFO - PDF detected, skipping conversion: OMV AR 2025 English DM Demo_04-21-2026.pdf
+2026-04-21 17:08:08 - app.services.document_processor - INFO - Using provided PDF for processing: /app/processed_docs/9e28bf4d-5190-4cab-af32-d4c45e85a564/temp/OMV AR 2025 English DM Demo_04-21-2026.pdf
+2026-04-21 17:08:08 - app.services.document_processor - INFO - PDF validation successful: 573 pages, 18648857 bytes
+2026-04-21 17:08:08 - app.services.document_processor - INFO - Enhanced table extraction from DOCX to CSV: OMV AR 2025 English DM Demo_04-21-2026.docx
+2026-04-21 17:08:08 - app.services.enhanced_table_processor - INFO - Enhanced table extraction from DOCX: OMV AR 2025 English DM Demo_04-21-2026.docx
+2026-04-21 17:08:12 - app.services.enhanced_table_processor - INFO - Table extraction completed: 290 final tables (0 merges performed from 290 processed)
+2026-04-21 17:08:12 - app.services.document_processor - INFO - Table extraction completed
+2026-04-21 17:08:12 - app.services.document_processor - INFO - Extracting text and high-fidelity images from PDF: OMV AR 2025 English DM Demo_04-21-2026.pdf
+2026-04-21 17:08:12 - app.services.document_processor - INFO - Processing 573 actual pages from PDF
+2026-04-21 17:08:15 - app.services.document_processor - INFO - PDF extraction completed: 573 pages processed, 0 real page images saved
+2026-04-21 17:08:15 - app.services.document_processor - INFO - Text/image extraction completed with stats: {'total_pages': 573, 'extracted_pages': 573, 'extracted_images': 0, 'source_format': 'pdf_high_fidelity'}
+2026-04-21 17:08:15 - app.services.document_processor - INFO - Extracting TOC from PDF: OMV AR 2025 English DM Demo_04-21-2026.pdf
+2026-04-21 17:08:15 - app.services.document_processor - INFO - No TOC found in PDF outline
+2026-04-21 17:20:10 - app.services.document_processor - INFO - TOC fallback from DOCX: 851 sections
+2026-04-21 17:20:10 - app.services.document_processor - INFO - Using TOC built from DOCX headings: 851 sections
+2026-04-21 17:20:10 - app.services.document_processor - INFO - TOC saved to /app/processed_docs/9e28bf4d-5190-4cab-af32-d4c45e85a564/original/toc.json
+2026-04-21 17:20:10 - app.services.document_processor - INFO - Starting intelligent section-aware document chunking
+2026-04-21 17:20:10 - app.services.document_processor - INFO - Loaded TOC with 851 sections for section-aware chunking
+2026-04-21 17:20:10 - app.services.document_processor - INFO - Using in-memory page contents for chunking (573 pages)
+2026-04-21 17:20:17 - app.services.document_processor - INFO - Section-aware chunking completed: 1099 chunks from 552 pages - Table: 868, Semantic: 106, List: 1, Single: 66, Sections: 851
+2026-04-21 17:20:17 - app.services.document_processor - INFO - 📋 Ignored 21 pages due to quality issues
+2026-04-21 17:20:17 - app.services.document_processor - INFO - Chunking completed with stats: {'chunks_created': 1099, 'pages_processed': 573, 'total_words': 320024, 'average_chunk_size': 291, 'chunk_type_stats': {'semantic_chunk': 106, 'table_chunk': 868, 'list_chunk': 1, 'single_chunk': 66, 'word_split_chunk': 58}, 'section_aware': True, 'toc_sections_used': 851}
+2026-04-21 17:20:17 - app.services.document_processor - INFO - Starting vector embedding processing for document 9e28bf4d-5190-4cab-af32-d4c45e85a564
+2026-04-21 17:20:17 - app.services.vector_service - INFO - Collection 'iris_doc_prathamesh.p@irisbusiness.com' already exists
+2026-04-21 17:20:19 - app.services.vector_service - INFO - Created payload indexes for collection: iris_doc_prathamesh.p@irisbusiness.com (including section_title, data_category, store, and is_priority indexes)
+2026-04-21 17:20:19 - app.services.vector_service - INFO - Deleted all points for document 9e28bf4d-5190-4cab-af32-d4c45e85a564
+2026-04-21 17:20:19 - app.services.document_processor - INFO - Cleaned up existing vectors for document 9e28bf4d-5190-4cab-af32-d4c45e85a564
+2026-04-21 17:20:19 - app.services.document_processor - INFO - Found 1099 chunks to process
+2026-04-21 17:20:20 - app.services.vector_service - INFO - Created payload indexes for collection: iris_doc_prathamesh.p@irisbusiness.com (including section_title, data_category, store, and is_priority indexes)
+2026-04-21 17:21:22 - app.services.vector_service - INFO - Successfully upserted 1099 points for document 9e28bf4d-5190-4cab-af32-d4c45e85a564 in 11 batches
+2026-04-21 17:21:22 - app.services.document_processor - INFO - Successfully created 1099 embeddings for document 9e28bf4d-5190-4cab-af32-d4c45e85a564 in collection iris_doc_prathamesh.p@irisbusiness.com
+2026-04-21 17:21:22 - app.services.document_processor - INFO - Vector embedding processing completed with stats: {'embeddings_created': 1099, 'chunks_processed': 1099, 'document_title': 'OMV AR 2025 English DM Demo 04-21-2026', 'collection_name': 'iris_doc_prathamesh.p@irisbusiness.com', 'collection_stats': {'collection_name': 'iris_doc_prathamesh.p@irisbusiness.com', 'collection_exists': True, 'vectors_count': 1540, 'indexed_vectors_count': 0, 'points_count': 1540, 'segments_count': 6, 'config': {'vector_size': 384, 'distance': 'Cosine'}}, 'embedding_model': 'Snowflake/snowflake-arctic-embed-s', 'embedding_dimension': 384}
+2026-04-21 17:21:22 - app.services.document_processor - INFO - Starting table metadata extraction for document 9e28bf4d-5190-4cab-af32-d4c45e85a564
+2026-04-21 17:21:22 - app.services.document_processor - INFO - DOCX: /app/processed_docs/9e28bf4d-5190-4cab-af32-d4c45e85a564/temp/OMV AR 2025 English DM Demo_04-21-2026.docx, PDF: /app/processed_docs/9e28bf4d-5190-4cab-af32-d4c45e85a564/temp/OMV AR 2025 English DM Demo_04-21-2026.pdf
+2026-04-21 17:21:22 - app.services.table_matcher - INFO - Optimized Table Matcher initialized
+2026-04-21 17:21:22 - app.services.table_metadata_extractor - INFO - Table Metadata Extractor initialized
+2026-04-21 17:21:23 - app.services.document_processor - INFO - Extracted 288 tables from DOCX
+2026-04-21 17:21:23 - app.services.document_processor - INFO - Step 2: Extracting PDF page content...
+2026-04-21 17:21:25 - app.services.document_processor - INFO - Extracted content from 573 PDF pages
+2026-04-21 17:21:25 - app.services.document_processor - INFO - Step 3: Matching DOCX tables to PDF pages...
+2026-04-21 17:21:25 - app.services.table_matcher - INFO - Matching 288 DOCX tables to 573 PDF pages
+2026-04-21 17:21:25 - app.services.table_matcher - INFO - Pre-processing 573 pages...
+2026-04-21 17:21:26 - app.services.table_matcher - INFO - Building BM25 index...
+2026-04-21 17:21:27 - app.services.table_matcher - INFO - Fitting TF-IDF vectorizer...
+2026-04-21 17:21:27 - app.services.table_matcher - INFO - Pre-processing complete!
+2026-04-21 17:21:29 - app.services.table_matcher - INFO - Successfully matched 288/288 tables
+2026-04-21 17:21:29 - app.services.document_processor - INFO - Successfully matched 288/288 DOCX tables to pages
+2026-04-21 17:21:29 - app.services.document_processor - INFO - Step 4: Extracting and storing metadata...
+2026-04-21 17:21:29 - app.services.document_processor - INFO - Successfully extracted metadata for 288/288 matched tables
+2026-04-21 17:21:29 - app.services.document_processor - INFO - Table metadata extraction completed with stats: {'metadata_extracted': 288, 'tables_matched': 288, 'docx_tables_extracted': 288}
+2026-04-21 17:21:29 - app.services.document_processor - INFO - Starting table summarization processing for document 9e28bf4d-5190-4cab-af32-d4c45e85a564
+2026-04-21 17:21:29 - app.services.vector_service - INFO - Collection 'iris_tables_prathamesh.p@irisbusiness.com' already exists
+2026-04-21 17:21:30 - app.services.vector_service - INFO - Created payload indexes for collection: iris_tables_prathamesh.p@irisbusiness.com (including section_title, data_category, store, and is_priority indexes)
+2026-04-21 17:21:30 - app.services.document_processor - INFO - Found 290 table CSV files to process
+2026-04-21 17:21:31 - app.services.document_processor - INFO - 📋 Skipped 2 tables with insufficient data (1 row or 1 column)
+2026-04-21 17:21:31 - app.services.document_processor - INFO - Dynamic batch sizing: avg_chars_per_table=947, avg_tokens_per_table=237, batch_size=10
+2026-04-21 17:21:31 - app.services.document_processor - INFO - Processing 29 batches of tables (batch_size=10, model=gpt-4.1)
+2026-04-21 17:21:31 - app.services.table_metadata_extractor - INFO - Table Metadata Extractor initialized
+2026-04-21 17:21:31 - app.services.document_processor - INFO - Processing 29 batches with max 30 concurrent requests
+2026-04-21 17:21:31 - app.services.document_processor - INFO - Processing batch 1/29 with 10 tables
+2026-04-21 17:21:31 - app.services.document_processor - INFO - Processing batch 2/29 with 10 tables
+2026-04-21 17:21:31 - app.services.document_processor - INFO - Processing batch 3/29 with 10 tables
+2026-04-21 17:21:31 - app.services.document_processor - INFO - Processing batch 4/29 with 10 tables
+2026-04-21 17:21:31 - app.services.document_processor - INFO - Processing batch 5/29 with 10 tables
+2026-04-21 17:21:31 - app.services.document_processor - INFO - Processing batch 6/29 with 10 tables
+2026-04-21 17:21:31 - app.services.document_processor - INFO - Processing batch 7/29 with 10 tables
+2026-04-21 17:21:31 - app.services.document_processor - INFO - Processing batch 8/29 with 10 tables
+2026-04-21 17:21:31 - app.services.document_processor - INFO - Processing batch 9/29 with 10 tables
+2026-04-21 17:21:31 - app.services.document_processor - INFO - Processing batch 10/29 with 10 tables
+2026-04-21 17:21:31 - app.services.document_processor - INFO - Processing batch 11/29 with 10 tables
+2026-04-21 17:21:31 - app.services.document_processor - INFO - Processing batch 12/29 with 10 tables
+2026-04-21 17:21:31 - app.services.document_processor - INFO - Processing batch 13/29 with 10 tables
+2026-04-21 17:21:31 - app.services.document_processor - INFO - Processing batch 14/29 with 10 tables
+2026-04-21 17:21:31 - app.services.document_processor - INFO - Processing batch 15/29 with 10 tables
+2026-04-21 17:21:31 - app.services.document_processor - INFO - Processing batch 16/29 with 10 tables
+2026-04-21 17:21:31 - app.services.document_processor - INFO - Processing batch 17/29 with 10 tables
+2026-04-21 17:21:31 - app.services.document_processor - INFO - Processing batch 18/29 with 10 tables
+2026-04-21 17:21:31 - app.services.document_processor - INFO - Processing batch 19/29 with 10 tables
+2026-04-21 17:21:31 - app.services.document_processor - INFO - Processing batch 20/29 with 10 tables
+2026-04-21 17:21:31 - app.services.document_processor - INFO - Processing batch 21/29 with 10 tables
+2026-04-21 17:21:31 - app.services.document_processor - INFO - Processing batch 22/29 with 10 tables
+2026-04-21 17:21:31 - app.services.document_processor - INFO - Processing batch 23/29 with 10 tables
+2026-04-21 17:21:31 - app.services.document_processor - INFO - Processing batch 24/29 with 10 tables
+2026-04-21 17:21:31 - app.services.document_processor - INFO - Processing batch 25/29 with 10 tables
+2026-04-21 17:21:31 - app.services.document_processor - INFO - Processing batch 26/29 with 10 tables
+2026-04-21 17:21:31 - app.services.document_processor - INFO - Processing batch 27/29 with 10 tables
+2026-04-21 17:21:31 - app.services.document_processor - INFO - Processing batch 28/29 with 10 tables
+2026-04-21 17:21:31 - app.services.document_processor - INFO - Processing batch 29/29 with 8 tables
+2026-04-21 17:21:31 - openai._base_client - INFO - Retrying request to /chat/completions in 1.951000 seconds
+2026-04-21 17:21:31 - openai._base_client - INFO - Retrying request to /chat/completions in 1.947000 seconds
+2026-04-21 17:21:31 - openai._base_client - INFO - Retrying request to /chat/completions in 1.944000 seconds
+2026-04-21 17:21:31 - openai._base_client - INFO - Retrying request to /chat/completions in 1.949000 seconds
+2026-04-21 17:21:31 - openai._base_client - INFO - Retrying request to /chat/completions in 1.929000 seconds
+2026-04-21 17:21:31 - openai._base_client - INFO - Retrying request to /chat/completions in 1.944000 seconds
+2026-04-21 17:21:31 - openai._base_client - INFO - Retrying request to /chat/completions in 1.946000 seconds
+2026-04-21 17:21:31 - openai._base_client - INFO - Retrying request to /chat/completions in 1.852000 seconds
+2026-04-21 17:21:32 - openai._base_client - INFO - Retrying request to /chat/completions in 1.885000 seconds
+2026-04-21 17:21:34 - openai._base_client - INFO - Retrying request to /chat/completions in 3.539000 seconds
+2026-04-21 17:21:34 - openai._base_client - INFO - Retrying request to /chat/completions in 3.527000 seconds
+2026-04-21 17:21:34 - openai._base_client - INFO - Retrying request to /chat/completions in 3.504000 seconds
+2026-04-21 17:21:34 - openai._base_client - INFO - Retrying request to /chat/completions in 3.488000 seconds
+2026-04-21 17:21:34 - openai._base_client - INFO - Retrying request to /chat/completions in 3.489000 seconds
+2026-04-21 17:21:34 - openai._base_client - INFO - Retrying request to /chat/completions in 3.441000 seconds
+2026-04-21 17:21:34 - openai._base_client - INFO - Retrying request to /chat/completions in 3.480000 seconds
+2026-04-21 17:21:34 - openai._base_client - INFO - Retrying request to /chat/completions in 3.393000 seconds
+2026-04-21 17:21:35 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 7166, Output: 651, Total: 7817, Cost: $0.019540
+2026-04-21 17:21:36 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 8555, Output: 697, Total: 9252, Cost: $0.022686
+2026-04-21 17:21:36 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 7331, Output: 671, Total: 8002, Cost: $0.020030
+2026-04-21 17:21:37 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 6537, Output: 689, Total: 7226, Cost: $0.018586
+2026-04-21 17:21:37 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 5262, Output: 719, Total: 5981, Cost: $0.016276
+2026-04-21 17:21:37 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 7257, Output: 742, Total: 7999, Cost: $0.020450
+2026-04-21 17:21:37 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 6276, Output: 629, Total: 6905, Cost: $0.017584
+2026-04-21 17:21:37 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 6604, Output: 630, Total: 7234, Cost: $0.018248
+2026-04-21 17:21:37 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 7286, Output: 746, Total: 8032, Cost: $0.020540
+2026-04-21 17:21:37 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 6758, Output: 686, Total: 7444, Cost: $0.019004
+2026-04-21 17:21:37 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 6826, Output: 727, Total: 7553, Cost: $0.019468
+2026-04-21 17:21:37 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 6844, Output: 693, Total: 7537, Cost: $0.019232
+2026-04-21 17:21:37 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 5705, Output: 739, Total: 6444, Cost: $0.017322
+2026-04-21 17:21:37 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 7725, Output: 728, Total: 8453, Cost: $0.021274
+2026-04-21 17:21:37 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 6342, Output: 786, Total: 7128, Cost: $0.018972
+2026-04-21 17:21:42 - app.services.document_processor - INFO - 💰 Keeping priority table T119 (6 cells) of type 'P&L' - will store in Qdrant
+2026-04-21 17:21:44 - app.services.document_processor - WARNING - ❌ Table T259 not found in LLM response summaries
+2026-04-21 17:21:45 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 5991, Output: 749, Total: 6740, Cost: $0.017974
+2026-04-21 17:21:45 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 6056, Output: 720, Total: 6776, Cost: $0.017872
+2026-04-21 17:21:45 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 6453, Output: 738, Total: 7191, Cost: $0.018810
+2026-04-21 17:21:45 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 6218, Output: 759, Total: 6977, Cost: $0.018508
+2026-04-21 17:21:45 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 7103, Output: 811, Total: 7914, Cost: $0.020694
+2026-04-21 17:21:46 - app.services.document_processor - INFO - 💰 Keeping priority table T131 (20 cells) of type 'Financial Statement' - will store in Qdrant
+2026-04-21 17:21:48 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 8139, Output: 716, Total: 8855, Cost: $0.022006
+2026-04-21 17:21:57 - app.services.document_processor - ERROR - ❌ Critical error processing batch 26: Error code: 429 - {'error': {'message': 'Too Many Requests', 'type': 'too_many_requests', 'param': None, 'code': 'too_many_requests'}}
+2026-04-21 17:22:04 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 6970, Output: 865, Total: 7835, Cost: $0.020860
+2026-04-21 17:22:05 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 5057, Output: 525, Total: 5582, Cost: $0.014314
+2026-04-21 17:22:05 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 5778, Output: 691, Total: 6469, Cost: $0.017084
+2026-04-21 17:22:07 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 5535, Output: 758, Total: 6293, Cost: $0.017134
+2026-04-21 17:22:08 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 6965, Output: 797, Total: 7762, Cost: $0.020306
+2026-04-21 17:22:10 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 7462, Output: 909, Total: 8371, Cost: $0.022196
+2026-04-21 17:22:11 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 6343, Output: 824, Total: 7167, Cost: $0.019278
+2026-04-21 17:22:11 - app.services.document_processor - INFO - 💰 Keeping priority table T196 (24 cells) of type 'Cash Flow' - will store in Qdrant
+2026-04-21 17:22:15 - app.services.document_processor - INFO - Parallel processing completed: 29/29 batches processed, 277 summaries created, 11 errors
+2026-04-21 17:22:15 - app.services.document_processor - INFO - Table metadata saved to processed_docs/9e28bf4d-5190-4cab-af32-d4c45e85a564/table_metadata.json (277 tables)
+2026-04-21 17:22:15 - app.services.document_processor - INFO - LLM batch responses saved to processed_docs/9e28bf4d-5190-4cab-af32-d4c45e85a564/llm_batch_responses.json (28 responses)
+2026-04-21 17:22:15 - app.services.document_processor - INFO - ✅ Table summarization completed: 277/288 summaries created
+2026-04-21 17:22:15 - app.services.document_processor - INFO - Table summarization completed with stats: {'tables_processed': 288, 'summaries_created': 277, 'batches_processed': 29, 'tables_skipped': 2, 'table_collection_name': 'iris_tables_prathamesh.p@irisbusiness.com', 'collection_stats': {'collection_name': 'iris_tables_prathamesh.p@irisbusiness.com', 'collection_exists': True, 'vectors_count': 314, 'indexed_vectors_count': 0, 'points_count': 314, 'segments_count': 6, 'config': {'vector_size': 384, 'distance': 'Cosine'}}, 'llm_model': 'gpt-4.1', 'batch_size_used': 10}
+2026-04-21 17:22:15 - app.services.document_processor - INFO - Document processing completed - ready for semantic search queries
+2026-04-21 17:22:15 - app.services.token_tracker - INFO - Token usage saved to processed_docs/9e28bf4d-5190-4cab-af32-d4c45e85a564/token_usage.json
+2026-04-21 17:22:15 - app.services.document_processor - INFO - Document processing completed successfully for 9e28bf4d-5190-4cab-af32-d4c45e85a564
+2026-04-21 17:22:15 - app.services.document_processor - INFO - Document metadata saved to /app/processed_docs/9e28bf4d-5190-4cab-af32-d4c45e85a564/metadata.json
+2026-04-21 17:22:15 - app.routers.document_processing - INFO - Document processing completed successfully for document_id: 9e28bf4d-5190-4cab-af32-d4c45e85a564
+2026-04-21 17:22:15 - root - INFO - Response: 200 user_id=prathamesh.p@irisbusiness.com processing_time=850.4734s

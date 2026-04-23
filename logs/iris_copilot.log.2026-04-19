@@ -1,0 +1,14 @@
+2026-04-19 09:09:06 - root - INFO - Request: GET http://4.242.57.122/docs user_id=n/a
+2026-04-19 09:09:06 - root - INFO - Response: 200 user_id=n/a processing_time=0.0014s
+2026-04-19 09:09:06 - root - INFO - Request: GET http://4.242.57.122/docs/ user_id=n/a
+2026-04-19 09:09:06 - root - INFO - Response: 307 user_id=n/a processing_time=0.0006s
+2026-04-19 09:10:38 - root - INFO - Request: GET http://4.242.57.122/docs/postman.json user_id=n/a
+2026-04-19 09:10:38 - root - INFO - Response: 404 user_id=n/a processing_time=0.0006s
+2026-04-19 09:10:56 - root - INFO - Request: GET http://4.242.57.122/openapi.json user_id=n/a
+2026-04-19 09:10:56 - root - INFO - Response: 200 user_id=n/a processing_time=0.0013s
+2026-04-19 09:11:15 - root - INFO - Request: GET http://4.242.57.122/redoc user_id=n/a
+2026-04-19 09:11:15 - root - INFO - Response: 200 user_id=n/a processing_time=0.0009s
+2026-04-19 09:11:54 - root - INFO - Request: GET http://4.242.57.122/docs/asyncapi user_id=n/a
+2026-04-19 09:11:54 - root - INFO - Response: 404 user_id=n/a processing_time=0.0008s
+2026-04-19 09:12:14 - root - INFO - Request: GET http://4.242.57.122/docs/introduction.html user_id=n/a
+2026-04-19 09:12:14 - root - INFO - Response: 404 user_id=n/a processing_time=0.0009s

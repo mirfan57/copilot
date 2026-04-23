@@ -1,0 +1,206 @@
+2026-04-02 12:28:25 - root - INFO - Request: POST http://iriscopilot.irisbusiness.com/api/v1/query/document user_id=aakanksha.s@irisbusiness.com
+2026-04-02 12:28:25 - app.routers.query - INFO - Received query request for document 0f8765e8-06de-4721-a5e2-b798da51fcb5, conversation_id: None, enable_reranking: None
+2026-04-02 12:28:25 - app.routers.query - INFO - Generated new conversation_id: 01814da3-dfef-4160-9960-792ca73db957
+2026-04-02 12:28:26 - app.routers.query - WARNING - No Qdrant points found for document 0f8765e8-06de-4721-a5e2-b798da51fcb5 (user_id=aakanksha.s@irisbusiness.com, doc_collection=iris_doc_aakanksha.s@irisbusiness.com, table_collection=iris_tables_aakanksha.s@irisbusiness.com). doc_points=0 table_points=0
+2026-04-02 12:28:26 - root - INFO - Response: 404 user_id=aakanksha.s@irisbusiness.com processing_time=0.4387s
+2026-04-02 12:28:36 - root - INFO - Request: POST http://iriscopilot.irisbusiness.com/api/v1/query/document user_id=aakanksha.s@irisbusiness.com
+2026-04-02 12:28:36 - app.routers.query - INFO - Received query request for document 0f8765e8-06de-4721-a5e2-b798da51fcb5, conversation_id: undefined, enable_reranking: None
+2026-04-02 12:28:36 - app.routers.query - INFO - Using provided conversation_id: undefined
+2026-04-02 12:28:36 - app.routers.query - WARNING - No Qdrant points found for document 0f8765e8-06de-4721-a5e2-b798da51fcb5 (user_id=aakanksha.s@irisbusiness.com, doc_collection=iris_doc_aakanksha.s@irisbusiness.com, table_collection=iris_tables_aakanksha.s@irisbusiness.com). doc_points=0 table_points=0
+2026-04-02 12:28:36 - root - INFO - Response: 404 user_id=aakanksha.s@irisbusiness.com processing_time=0.4361s
+2026-04-02 12:28:44 - root - INFO - Request: POST http://iriscopilot.irisbusiness.com/api/v1/query/document user_id=aakanksha.s@irisbusiness.com
+2026-04-02 12:28:44 - app.routers.query - INFO - Received query request for document 04c7bdc7-3c45-44b4-9b0a-38c4b1aff4bd, conversation_id: undefined, enable_reranking: None
+2026-04-02 12:28:44 - app.routers.query - INFO - Using provided conversation_id: undefined
+2026-04-02 12:28:44 - app.routers.query - WARNING - No Qdrant points found for document 04c7bdc7-3c45-44b4-9b0a-38c4b1aff4bd (user_id=aakanksha.s@irisbusiness.com, doc_collection=iris_doc_aakanksha.s@irisbusiness.com, table_collection=iris_tables_aakanksha.s@irisbusiness.com). doc_points=0 table_points=0
+2026-04-02 12:28:44 - root - INFO - Response: 404 user_id=aakanksha.s@irisbusiness.com processing_time=0.4256s
+2026-04-02 12:28:52 - root - INFO - Request: POST http://iriscopilot.irisbusiness.com/api/v1/query/document user_id=aakanksha.s@irisbusiness.com
+2026-04-02 12:28:52 - app.routers.query - INFO - Received query request for document 04c7bdc7-3c45-44b4-9b0a-38c4b1aff4bd, conversation_id: undefined, enable_reranking: None
+2026-04-02 12:28:52 - app.routers.query - INFO - Using provided conversation_id: undefined
+2026-04-02 12:28:52 - app.routers.query - WARNING - No Qdrant points found for document 04c7bdc7-3c45-44b4-9b0a-38c4b1aff4bd (user_id=aakanksha.s@irisbusiness.com, doc_collection=iris_doc_aakanksha.s@irisbusiness.com, table_collection=iris_tables_aakanksha.s@irisbusiness.com). doc_points=0 table_points=0
+2026-04-02 12:28:52 - root - INFO - Response: 404 user_id=aakanksha.s@irisbusiness.com processing_time=0.4653s
+2026-04-02 12:29:21 - root - INFO - Request: POST http://iriscopilot.irisbusiness.com/api/v1/content-generation/generate user_id=aakanksha.s@irisbusiness.com
+2026-04-02 12:29:21 - app.routers.content_generation - INFO - Received content generation request for document 04c7bdc7-3c45-44b4-9b0a-38c4b1aff4bd, conversation_id: undefined
+2026-04-02 12:29:21 - app.routers.content_generation - INFO - Content request: draft a ceo message
+2026-04-02 12:29:21 - app.routers.content_generation - INFO - Using provided conversation_id: undefined
+2026-04-02 12:29:21 - app.services.content_generation - INFO - Starting content generation for document 04c7bdc7-3c45-44b4-9b0a-38c4b1aff4bd
+2026-04-02 12:29:22 - app.services.content_generation - INFO - Generated 3 search queries via function calling
+2026-04-02 12:29:22 - app.services.content_generation - INFO - Executing 3 queries in parallel (max 3 concurrent)
+2026-04-02 12:29:22 - app.services.content_generation - INFO - Executing query 1: Recent company performance highlights for CEO message context
+2026-04-02 12:29:22 - app.services.chatbot - INFO - Processing query for document 04c7bdc7-3c45-44b4-9b0a-38c4b1aff4bd: Recent company performance highlights for CEO message context
+2026-04-02 12:29:22 - app.services.token_tracker - INFO - Token tracking initialized for document: 04c7bdc7-3c45-44b4-9b0a-38c4b1aff4bd
+2026-04-02 12:29:22 - app.services.chatbot - INFO - Starting new conversation - adding system prompt
+2026-04-02 12:29:22 - app.services.chatbot - INFO - LLM iteration 1
+2026-04-02 12:29:23 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 3802, Output: 32, Total: 3834, Cost: $0.007860
+2026-04-02 12:29:23 - app.services.chatbot - INFO - LLM response (iteration 1): None
+2026-04-02 12:29:23 - app.services.chatbot - INFO - LLM requested 1 function calls
+2026-04-02 12:29:23 - app.services.chatbot - INFO - Function call arguments: {'query': 'recent company performance highlights', 'data_category': 'consolidated', 'retrieve_priority_tables': False}
+2026-04-02 12:29:23 - app.services.chatbot - INFO - Executing function: combined_search with args: {'query': 'recent company performance highlights', 'data_category': 'consolidated', 'retrieve_priority_tables': False}
+2026-04-02 12:29:23 - app.services.retrieval - INFO - Starting semantic search for document 04c7bdc7-3c45-44b4-9b0a-38c4b1aff4bd with query: 'recent company performance highlights...'
+2026-04-02 12:29:23 - app.services.retrieval - INFO - No chunk_types specified, searching all chunk types
+2026-04-02 12:29:24 - app.services.retrieval - WARNING - No vectors found for semantic search - document may not be processed yet
+2026-04-02 12:29:24 - app.services.retrieval - INFO - Starting table search for document 04c7bdc7-3c45-44b4-9b0a-38c4b1aff4bd with query: 'recent company performance highlights...'
+2026-04-02 12:29:24 - app.services.retrieval - WARNING - No table vectors found for document 04c7bdc7-3c45-44b4-9b0a-38c4b1aff4bd
+2026-04-02 12:29:24 - app.services.chatbot - INFO - Executed combined_search in iteration 1, call 1: Found 0 sections and 0 tables
+2026-04-02 12:29:26 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 2119, Output: 57, Total: 2176, Cost: $0.004694
+2026-04-02 12:29:26 - app.services.chatbot - INFO - Evaluate and respond response: {"continue":"yes","remove_old_context_fully":"no","feedback":"No contexts or relevant results were found for recent company performance highlights. Try searching for key phrases from CEO messages, management discussion, director's report, or performance summary for more context.","final_answer":null}
+2026-04-02 12:29:26 - app.services.chatbot - INFO - Evaluate and respond result: continue=yes, remove_old_context_fully=no
+2026-04-02 12:29:26 - app.services.chatbot - INFO - Continuing to iteration 2 with feedback: No contexts or relevant results were found for recent company performance highlights. Try searching for key phrases from CEO messages, management discussion, director's report, or performance summary for more context.
+2026-04-02 12:29:26 - app.services.chatbot - INFO - LLM iteration 2
+2026-04-02 12:29:27 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 4072, Output: 96, Total: 4168, Cost: $0.008912
+2026-04-02 12:29:27 - app.services.chatbot - INFO - LLM response (iteration 2): No recent company performance highlights were found from the document based on the full-content search. There appear to be no processed vectors or tables available. For deeper CEO message context, consider referencing key management sections like CEO message, management discussion, director’s report, or the performance summary once available or processed, as these typically provide performance insights. 
+
+If you have a specific section or phrase to target, please clarify so I can refine the search further and attempt to locate relevant highlights.
+2026-04-02 12:29:27 - app.services.chatbot - INFO - No tool calls, so final answer is the message content
+2026-04-02 12:29:27 - app.services.token_tracker - INFO - Token usage saved to processed_docs/04c7bdc7-3c45-44b4-9b0a-38c4b1aff4bd/token_usage.json
+2026-04-02 12:29:27 - app.services.chatbot - INFO - Extracted metadata for 0 unique sources
+2026-04-02 12:29:27 - app.services.content_generation - INFO - Executing query 2: Key strategic initiatives undertaken in the past year
+2026-04-02 12:29:27 - app.services.chatbot - INFO - Processing query for document 04c7bdc7-3c45-44b4-9b0a-38c4b1aff4bd: Key strategic initiatives undertaken in the past year
+2026-04-02 12:29:27 - app.services.token_tracker - INFO - Token tracking initialized for document: 04c7bdc7-3c45-44b4-9b0a-38c4b1aff4bd
+2026-04-02 12:29:27 - app.services.chatbot - INFO - Starting new conversation - adding system prompt
+2026-04-02 12:29:27 - app.services.chatbot - INFO - LLM iteration 1
+2026-04-02 12:29:28 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 3802, Output: 36, Total: 3838, Cost: $0.007892
+2026-04-02 12:29:28 - app.services.chatbot - INFO - LLM response (iteration 1): None
+2026-04-02 12:29:28 - app.services.chatbot - INFO - LLM requested 1 function calls
+2026-04-02 12:29:28 - app.services.chatbot - INFO - Function call arguments: {'query': 'key strategic initiatives undertaken in the past year', 'data_category': 'consolidated', 'retrieve_priority_tables': False}
+2026-04-02 12:29:28 - app.services.chatbot - INFO - Executing function: combined_search with args: {'query': 'key strategic initiatives undertaken in the past year', 'data_category': 'consolidated', 'retrieve_priority_tables': False}
+2026-04-02 12:29:28 - app.services.retrieval - INFO - Starting semantic search for document 04c7bdc7-3c45-44b4-9b0a-38c4b1aff4bd with query: 'key strategic initiatives undertaken in the past year...'
+2026-04-02 12:29:28 - app.services.retrieval - INFO - No chunk_types specified, searching all chunk types
+2026-04-02 12:29:28 - app.services.retrieval - WARNING - No vectors found for semantic search - document may not be processed yet
+2026-04-02 12:29:28 - app.services.retrieval - INFO - Starting table search for document 04c7bdc7-3c45-44b4-9b0a-38c4b1aff4bd with query: 'key strategic initiatives undertaken in the past year...'
+2026-04-02 12:29:28 - app.services.retrieval - WARNING - No table vectors found for document 04c7bdc7-3c45-44b4-9b0a-38c4b1aff4bd
+2026-04-02 12:29:28 - app.services.chatbot - INFO - Executed combined_search in iteration 1, call 1: Found 0 sections and 0 tables
+2026-04-02 12:29:29 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 2131, Output: 75, Total: 2206, Cost: $0.004862
+2026-04-02 12:29:29 - app.services.chatbot - INFO - Evaluate and respond response: {"continue":"yes","remove_old_context_fully":"no","feedback":"No context or information regarding strategic initiatives was found. Try expanding search terms to include 'business review', 'management discussion and analysis', 'strategy', 'initiatives', or similar relevant sections to locate descriptions of key actions, projects, or strategic objectives undertaken in the year.","final_answer":null}
+2026-04-02 12:29:29 - app.services.chatbot - INFO - Evaluate and respond result: continue=yes, remove_old_context_fully=no
+2026-04-02 12:29:29 - app.services.chatbot - INFO - Continuing to iteration 2 with feedback: No context or information regarding strategic initiatives was found. Try expanding search terms to include 'business review', 'management discussion and analysis', 'strategy', 'initiatives', or similar relevant sections to locate descriptions of key actions, projects, or strategic objectives undertaken in the year.
+2026-04-02 12:29:29 - app.services.chatbot - INFO - LLM iteration 2
+2026-04-02 12:29:31 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 4098, Output: 127, Total: 4225, Cost: $0.009212
+2026-04-02 12:29:31 - app.services.chatbot - INFO - LLM response (iteration 2): I could not locate any context or information regarding the key strategic initiatives undertaken in the past year for document ID 04c7bdc7-3c45-44b4-9b0a-38c4b1aff4bd. This document currently does not contain processed content for vector or table search, which means no details about business review, management discussion and analysis, strategy, or initiatives were found.
+
+If you require this information, please ensure the document is properly processed and includes relevant sections. Let me know if you’d like to try searching with additional terms or if you have another document for review.
+2026-04-02 12:29:31 - app.services.chatbot - INFO - No tool calls, so final answer is the message content
+2026-04-02 12:29:31 - app.services.token_tracker - INFO - Token usage saved to processed_docs/04c7bdc7-3c45-44b4-9b0a-38c4b1aff4bd/token_usage.json
+2026-04-02 12:29:31 - app.services.chatbot - INFO - Extracted metadata for 0 unique sources
+2026-04-02 12:29:31 - app.services.content_generation - INFO - Executing query 3: Major financial milestones or achievements in the latest reporting period
+2026-04-02 12:29:31 - app.services.chatbot - INFO - Processing query for document 04c7bdc7-3c45-44b4-9b0a-38c4b1aff4bd: Major financial milestones or achievements in the latest reporting period
+2026-04-02 12:29:31 - app.services.token_tracker - INFO - Token tracking initialized for document: 04c7bdc7-3c45-44b4-9b0a-38c4b1aff4bd
+2026-04-02 12:29:31 - app.services.chatbot - INFO - Starting new conversation - adding system prompt
+2026-04-02 12:29:31 - app.services.chatbot - INFO - LLM iteration 1
+2026-04-02 12:29:32 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 3804, Output: 39, Total: 3843, Cost: $0.007920
+2026-04-02 12:29:32 - app.services.chatbot - INFO - LLM response (iteration 1): None
+2026-04-02 12:29:32 - app.services.chatbot - INFO - LLM requested 1 function calls
+2026-04-02 12:29:32 - app.services.chatbot - INFO - Function call arguments: {'query': 'major financial milestones achievements latest reporting period', 'chunk_types': ['semantic_chunk', 'table_chunk'], 'data_category': 'consolidated'}
+2026-04-02 12:29:32 - app.services.chatbot - INFO - Executing function: combined_search with args: {'query': 'major financial milestones achievements latest reporting period', 'chunk_types': ['semantic_chunk', 'table_chunk'], 'data_category': 'consolidated'}
+2026-04-02 12:29:32 - app.services.retrieval - INFO - Starting semantic search for document 04c7bdc7-3c45-44b4-9b0a-38c4b1aff4bd with query: 'major financial milestones achievements latest reporting period...'
+2026-04-02 12:29:32 - app.services.retrieval - WARNING - No vectors found for semantic search - document may not be processed yet
+2026-04-02 12:29:32 - app.services.retrieval - INFO - Starting table search for document 04c7bdc7-3c45-44b4-9b0a-38c4b1aff4bd with query: 'major financial milestones achievements latest reporting period...'
+2026-04-02 12:29:32 - app.services.retrieval - WARNING - No table vectors found for document 04c7bdc7-3c45-44b4-9b0a-38c4b1aff4bd
+2026-04-02 12:29:32 - app.services.chatbot - INFO - Executed combined_search in iteration 1, call 1: Found 0 sections and 0 tables
+2026-04-02 12:29:33 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 2141, Output: 64, Total: 2205, Cost: $0.004794
+2026-04-02 12:29:33 - app.services.chatbot - INFO - Evaluate and respond response: {"continue":"yes","remove_old_context_fully":"no","feedback":"No results were found for either semantic or table search. Try rephrasing the query or searching for terms like 'financial highlights,' 'annual achievements,' or 'key developments' instead, focusing on the latest period.","final_answer":null}
+2026-04-02 12:29:33 - app.services.chatbot - INFO - Evaluate and respond result: continue=yes, remove_old_context_fully=no
+2026-04-02 12:29:33 - app.services.chatbot - INFO - Continuing to iteration 2 with feedback: No results were found for either semantic or table search. Try rephrasing the query or searching for terms like 'financial highlights,' 'annual achievements,' or 'key developments' instead, focusing on the latest period.
+2026-04-02 12:29:33 - app.services.chatbot - INFO - LLM iteration 2
+2026-04-02 12:29:34 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 4091, Output: 71, Total: 4162, Cost: $0.008750
+2026-04-02 12:29:34 - app.services.chatbot - INFO - LLM response (iteration 2): No results were found regarding major financial milestones or achievements for the latest reporting period. The document appears not to have been processed for semantic or table-based searches, so I cannot retrieve highlights, annual achievements, or key developments at this time. If you have alternative document versions or more specific milestone keywords, please share them, and I will try again.
+2026-04-02 12:29:34 - app.services.chatbot - INFO - No tool calls, so final answer is the message content
+2026-04-02 12:29:34 - app.services.token_tracker - INFO - Token usage saved to processed_docs/04c7bdc7-3c45-44b4-9b0a-38c4b1aff4bd/token_usage.json
+2026-04-02 12:29:34 - app.services.chatbot - INFO - Extracted metadata for 0 unique sources
+2026-04-02 12:29:36 - app.services.content_generation - INFO - Content generation completed successfully in 14.29s
+2026-04-02 12:29:36 - app.services.content_generation - INFO - Total tokens used: 31555 input, 712 output
+2026-04-02 12:29:36 - app.services.content_generation - INFO - Total cost: $0.094221
+2026-04-02 12:29:36 - app.services.content_generation - INFO - Content saved to: /app/results/content-generation/undefined_20260402_122936_content.md
+2026-04-02 12:29:36 - app.services.content_generation - INFO - Response saved to: /app/results/content-generation/undefined_20260402_122936_response.json
+2026-04-02 12:29:36 - app.services.content_generation - INFO - ✅ Results saved successfully:
+2026-04-02 12:29:36 - app.services.content_generation - INFO -    📄 Content: /app/results/content-generation/undefined_20260402_122936_content.md
+2026-04-02 12:29:36 - app.services.content_generation - INFO -    📊 Response: /app/results/content-generation/undefined_20260402_122936_response.json
+2026-04-02 12:29:36 - app.routers.content_generation - INFO - Content generation completed for document 04c7bdc7-3c45-44b4-9b0a-38c4b1aff4bd in 14.29s
+2026-04-02 12:29:36 - app.routers.content_generation - INFO - Generated 3 queries and consulted 3 sources
+2026-04-02 12:29:36 - app.routers.content_generation - INFO - Input tokens: 31555, Output tokens: 712, Total cost: $0.094221
+2026-04-02 12:29:36 - root - INFO - Response: 200 user_id=aakanksha.s@irisbusiness.com processing_time=14.6312s
+2026-04-02 13:28:29 - app.main - INFO - Shutting down IRIS Co-Pilot application...
+2026-04-02 13:28:29 - app.services.vector_service - INFO - Shutting down VectorService
+2026-04-02 13:28:29 - app.services.vector_service - INFO - VectorService HTTP client cleanup completed
+2026-04-02 13:28:29 - app.services.vector_service - INFO - Closing Qdrant client connection
+2026-04-02 13:28:29 - app.services.vector_service - INFO - Qdrant client closed successfully
+2026-04-02 13:28:29 - app.core.dependencies - INFO - Vector service cleaned up
+2026-04-02 13:28:29 - app.services.reranking - INFO - RerankingService HTTP client cleanup completed
+2026-04-02 13:28:29 - app.services.reranking - INFO - RerankingService HTTP client cleanup completed
+2026-04-02 13:28:29 - app.services.reranking - INFO - Global reranking service cleaned up
+2026-04-02 13:28:29 - app.main - INFO - Reranking service cleaned up
+2026-04-02 13:28:29 - app.services.database - INFO - MongoDB connection closed
+2026-04-02 13:28:29 - app.main - INFO - Database connections closed
+2026-04-02 13:28:29 - app.main - INFO - Application shutdown complete
+2026-04-02 13:28:32 - app.core.dependencies - INFO - DependencyContainer initialized
+2026-04-02 13:28:37 - app.main - INFO - Starting IRIS Co-Pilot application...
+2026-04-02 13:28:38 - app.core.dependencies - INFO - Dependencies configured successfully
+2026-04-02 13:28:38 - app.main - INFO - Dependencies configured successfully
+2026-04-02 13:28:39 - app.services.context_manager - INFO - ContextManager initialized with cl100k_base tokenizer
+2026-04-02 13:28:39 - app.services.database - INFO - 🔵 Connecting to MongoDB cloud service
+2026-04-02 13:28:39 - app.services.database - INFO -    Using MongoDB Atlas SRV connection string
+2026-04-02 13:28:39 - app.services.database - INFO - ✅ Successfully connected to MongoDB cloud service
+2026-04-02 13:28:39 - app.main - INFO - Database service initialized successfully
+2026-04-02 13:28:39 - app.main - INFO - Checking vector service (Qdrant) connectivity...
+2026-04-02 13:28:39 - app.services.vector_service - INFO - VectorService initialized (embedding model not loaded yet)
+2026-04-02 13:28:39 - app.services.vector_service - INFO - Initializing Qdrant client
+2026-04-02 13:28:39 - app.services.vector_service - INFO - 🔵 Connecting to Qdrant cloud at https://8a5f10ba-86f0-461d-85fc-b087475424b0.eastus-0.azure.cloud.qdrant.io
+2026-04-02 13:28:39 - app.services.vector_service - INFO - ✅ Connected to Qdrant cloud at https://8a5f10ba-86f0-461d-85fc-b087475424b0.eastus-0.azure.cloud.qdrant.io
+2026-04-02 13:28:39 - app.main - INFO - ✅ Vector service (Qdrant) connected successfully
+2026-04-02 13:28:39 - app.main - INFO - NLTK tokenizer data ready
+2026-04-02 13:28:39 - app.main - INFO - Checking Inference Server connectivity at http://inference-server:6847...
+2026-04-02 13:28:39 - app.main - INFO - ✅ Inference Server: embedding model loaded (Snowflake/snowflake-arctic-embed-s)
+2026-04-02 13:28:39 - app.main - INFO - ✅ Inference Server: reranking model loaded (cross-encoder/ms-marco-MiniLM-L12-v2)
+2026-04-02 13:28:39 - app.main - INFO - Application startup complete
+2026-04-02 13:28:40 - app.services.retrieval - INFO - RetrievalService initialized with Qdrant vector search
+2026-04-02 13:28:40 - app.services.chatbot - INFO - Initializing ChatbotService
+2026-04-02 13:28:40 - app.services.chatbot - INFO - ChatbotService initialized successfully
+2026-04-02 13:28:40 - app.services.content_generation - INFO - Initializing ContentGenerationService
+2026-04-02 13:28:40 - app.services.content_generation - INFO - ContentGenerationService initialized with model: gpt-4.1
+2026-04-02 13:28:40 - app.services.content_generation - INFO - Results directory: /app/results/content-generation
+2026-04-02 13:28:47 - root - INFO - Request: POST http://127.0.0.1:7429/api/v1/content-generation/generate user_id=n/a
+2026-04-02 13:28:47 - app.core.auth - INFO - No X-User-Id provided for POST /api/v1/content-generation/generate; user_id will be None
+2026-04-02 13:28:47 - app.routers.content_generation - INFO - Received content generation request for document 04c7bdc7-3c45-44b4-9b0a-38c4b1aff4bd, conversation_id: None
+2026-04-02 13:28:47 - app.routers.content_generation - INFO - Content request: Write one short paragraph about the main topic of the document.
+2026-04-02 13:28:47 - app.routers.content_generation - INFO - Generated new conversation_id: 8f5b94df-35e3-4eba-98ff-71e3f8de1d19
+2026-04-02 13:28:48 - app.routers.content_generation - WARNING - No Qdrant points found for document 04c7bdc7-3c45-44b4-9b0a-38c4b1aff4bd (user_id=None, doc_collection=iris_doc_04c7bdc7-3c45-44b4-9b0a-38c4b1aff4bd, table_collection=iris_tables_04c7bdc7-3c45-44b4-9b0a-38c4b1aff4bd). doc_points=0 table_points=0
+2026-04-02 13:28:48 - root - INFO - Response: 404 user_id=n/a processing_time=0.4257s
+2026-04-02 13:28:52 - root - INFO - Request: POST http://127.0.0.1:7429/api/v1/content-generation/generate user_id=n/a
+2026-04-02 13:28:52 - app.core.auth - INFO - No X-User-Id provided for POST /api/v1/content-generation/generate; user_id will be None
+2026-04-02 13:28:52 - app.routers.content_generation - INFO - Received content generation request for document 04c7bdc7-3c45-44b4-9b0a-38c4b1aff4bd, conversation_id: None
+2026-04-02 13:28:52 - app.routers.content_generation - INFO - Content request: Write one short paragraph about the main topic.
+2026-04-02 13:28:52 - app.routers.content_generation - INFO - Generated new conversation_id: 26f061ca-ba7a-4b2f-bd68-def7ab636c46
+2026-04-02 13:28:52 - app.routers.content_generation - WARNING - No Qdrant points found for document 04c7bdc7-3c45-44b4-9b0a-38c4b1aff4bd (user_id=None, doc_collection=iris_doc_04c7bdc7-3c45-44b4-9b0a-38c4b1aff4bd, table_collection=iris_tables_04c7bdc7-3c45-44b4-9b0a-38c4b1aff4bd). doc_points=0 table_points=0
+2026-04-02 13:28:52 - root - INFO - Response: 404 user_id=n/a processing_time=0.2843s
+2026-04-02 13:28:57 - root - INFO - Request: POST http://127.0.0.1:7429/api/v1/content-generation/generate user_id=aakanksha.s@irisbusiness.com
+2026-04-02 13:28:57 - app.routers.content_generation - INFO - Received content generation request for document 04c7bdc7-3c45-44b4-9b0a-38c4b1aff4bd, conversation_id: None
+2026-04-02 13:28:57 - app.routers.content_generation - INFO - Content request: Write one short paragraph about the main topic.
+2026-04-02 13:28:57 - app.routers.content_generation - INFO - Generated new conversation_id: fd9a814c-1d24-4af1-b349-383b611d65b9
+2026-04-02 13:28:58 - app.routers.content_generation - WARNING - No Qdrant points found for document 04c7bdc7-3c45-44b4-9b0a-38c4b1aff4bd (user_id=aakanksha.s@irisbusiness.com, doc_collection=iris_doc_aakanksha.s@irisbusiness.com, table_collection=iris_tables_aakanksha.s@irisbusiness.com). doc_points=0 table_points=0
+2026-04-02 13:28:58 - root - INFO - Response: 404 user_id=aakanksha.s@irisbusiness.com processing_time=0.4695s
+2026-04-02 13:29:03 - root - INFO - Request: POST http://127.0.0.1:7429/api/v1/content-generation/generate user_id=n/a
+2026-04-02 13:29:03 - app.core.auth - INFO - No X-User-Id provided for POST /api/v1/content-generation/generate; user_id will be None
+2026-04-02 13:29:03 - app.routers.content_generation - INFO - Received content generation request for document 0a5672cc-df2e-4891-ac49-b7d53045ae60, conversation_id: None
+2026-04-02 13:29:03 - app.routers.content_generation - INFO - Content request: One sentence summary.
+2026-04-02 13:29:03 - app.routers.content_generation - INFO - Generated new conversation_id: 7f9a1fb9-fa45-4476-972e-5456094b83e7
+2026-04-02 13:29:03 - app.routers.content_generation - WARNING - No Qdrant points found for document 0a5672cc-df2e-4891-ac49-b7d53045ae60 (user_id=None, doc_collection=iris_doc_0a5672cc-df2e-4891-ac49-b7d53045ae60, table_collection=iris_tables_0a5672cc-df2e-4891-ac49-b7d53045ae60). doc_points=0 table_points=0
+2026-04-02 13:29:03 - root - INFO - Response: 404 user_id=n/a processing_time=0.3065s
+2026-04-02 13:29:03 - root - INFO - Request: POST http://127.0.0.1:7429/api/v1/content-generation/generate user_id=n/a
+2026-04-02 13:29:03 - app.core.auth - INFO - No X-User-Id provided for POST /api/v1/content-generation/generate; user_id will be None
+2026-04-02 13:29:03 - app.routers.content_generation - INFO - Received content generation request for document 02b1be08-0e43-4b9c-b88a-093c48ab2199, conversation_id: None
+2026-04-02 13:29:03 - app.routers.content_generation - INFO - Content request: One sentence summary.
+2026-04-02 13:29:03 - app.routers.content_generation - INFO - Generated new conversation_id: 9f59e955-3edf-46cb-b10f-4cbfdd25b7c1
+2026-04-02 13:29:03 - app.routers.content_generation - WARNING - No Qdrant points found for document 02b1be08-0e43-4b9c-b88a-093c48ab2199 (user_id=None, doc_collection=iris_doc_02b1be08-0e43-4b9c-b88a-093c48ab2199, table_collection=iris_tables_02b1be08-0e43-4b9c-b88a-093c48ab2199). doc_points=0 table_points=0
+2026-04-02 13:29:03 - root - INFO - Response: 404 user_id=n/a processing_time=0.3048s
+2026-04-02 13:29:13 - root - INFO - Request: POST http://127.0.0.1:7429/api/v1/query/document user_id=n/a
+2026-04-02 13:29:13 - app.core.auth - INFO - No X-User-Id provided for POST /api/v1/query/document; user_id will be None
+2026-04-02 13:29:13 - app.routers.query - INFO - Received query request for document 04c7bdc7-3c45-44b4-9b0a-38c4b1aff4bd, conversation_id: None, enable_reranking: None
+2026-04-02 13:29:13 - app.routers.query - INFO - Generated new conversation_id: d1013777-6d83-4fa8-b0cc-1c53d4ac4c47
+2026-04-02 13:29:13 - app.routers.query - WARNING - No Qdrant points found for document 04c7bdc7-3c45-44b4-9b0a-38c4b1aff4bd (user_id=None, doc_collection=iris_doc_04c7bdc7-3c45-44b4-9b0a-38c4b1aff4bd, table_collection=iris_tables_04c7bdc7-3c45-44b4-9b0a-38c4b1aff4bd). doc_points=0 table_points=0
+2026-04-02 13:29:13 - root - INFO - Response: 404 user_id=n/a processing_time=0.3099s
+2026-04-02 13:29:24 - root - INFO - Request: POST http://127.0.0.1:7429/api/v1/content-generation/generate user_id=n/a
+2026-04-02 13:29:24 - app.core.auth - INFO - No X-User-Id provided for POST /api/v1/content-generation/generate; user_id will be None
+2026-04-02 13:29:24 - app.routers.content_generation - INFO - Received content generation request for document 04c7bdc7-3c45-44b4-9b0a-38c4b1aff4bd, conversation_id: undefined
+2026-04-02 13:29:24 - app.routers.content_generation - INFO - Content request: test
+2026-04-02 13:29:24 - app.routers.content_generation - INFO - Generated new conversation_id: 7807ceff-1ebd-4770-b384-2bf058fea4c9
+2026-04-02 13:29:24 - app.routers.content_generation - WARNING - No Qdrant points found for document 04c7bdc7-3c45-44b4-9b0a-38c4b1aff4bd (user_id=None, doc_collection=iris_doc_04c7bdc7-3c45-44b4-9b0a-38c4b1aff4bd, table_collection=iris_tables_04c7bdc7-3c45-44b4-9b0a-38c4b1aff4bd). doc_points=0 table_points=0
+2026-04-02 13:29:24 - root - INFO - Response: 404 user_id=n/a processing_time=0.4489s

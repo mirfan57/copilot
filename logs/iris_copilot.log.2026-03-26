@@ -1,0 +1,12 @@
+2026-03-26 02:21:33 - root - INFO - Request: GET http://4.242.57.122/docs user_id=n/a
+2026-03-26 02:21:33 - root - INFO - Response: 200 user_id=n/a processing_time=0.0014s
+2026-03-26 02:21:40 - root - INFO - Request: GET http://4.242.57.122/docs user_id=n/a
+2026-03-26 02:21:40 - root - INFO - Response: 200 user_id=n/a processing_time=0.0010s
+2026-03-26 02:22:01 - root - INFO - Request: GET http://4.242.57.122/docs user_id=n/a
+2026-03-26 02:22:01 - root - INFO - Response: 200 user_id=n/a processing_time=0.0010s
+2026-03-26 02:22:12 - root - INFO - Request: GET http://4.242.57.122/docs user_id=n/a
+2026-03-26 02:22:12 - root - INFO - Response: 200 user_id=n/a processing_time=0.0009s
+2026-03-26 02:22:17 - root - INFO - Request: GET http://4.242.57.122/docs user_id=n/a
+2026-03-26 02:22:17 - root - INFO - Response: 200 user_id=n/a processing_time=0.0044s
+2026-03-26 02:22:24 - root - INFO - Request: GET http://4.242.57.122/docs user_id=n/a
+2026-03-26 02:22:24 - root - INFO - Response: 200 user_id=n/a processing_time=0.0009s

@@ -1,0 +1,1085 @@
+2026-04-01 00:24:07 - root - INFO - Request: GET http://4.242.57.122/redoc user_id=n/a
+2026-04-01 00:24:07 - root - INFO - Response: 200 user_id=n/a processing_time=0.0013s
+2026-04-01 07:06:27 - root - INFO - Request: POST http://iriscopilot.irisbusiness.com/api/v1/content-generation/generate user_id=nandit.verma@irisregtech.com
+2026-04-01 07:06:27 - app.routers.content_generation - INFO - Received content generation request for document 0a5672cc-df2e-4891-ac49-b7d53045ae60, conversation_id: None
+2026-04-01 07:06:27 - app.routers.content_generation - INFO - Content request: Draft a CEO Message
+2026-04-01 07:06:27 - app.routers.content_generation - INFO - Generated new conversation_id: 065152c0-1746-492f-844c-c675357771d2
+2026-04-01 07:06:27 - app.services.content_generation - INFO - Starting content generation for document 0a5672cc-df2e-4891-ac49-b7d53045ae60
+2026-04-01 07:06:29 - app.services.content_generation - INFO - Generated 3 search queries via function calling
+2026-04-01 07:06:29 - app.services.content_generation - INFO - Executing 3 queries in parallel (max 3 concurrent)
+2026-04-01 07:06:29 - app.services.content_generation - INFO - Executing query 1: Recent financial performance highlights for the company
+2026-04-01 07:06:29 - app.services.chatbot - INFO - Processing query for document 0a5672cc-df2e-4891-ac49-b7d53045ae60: Recent financial performance highlights for the company
+2026-04-01 07:06:29 - app.services.token_tracker - INFO - Token tracking initialized for document: 0a5672cc-df2e-4891-ac49-b7d53045ae60
+2026-04-01 07:06:29 - app.services.chatbot - INFO - Starting new conversation - adding system prompt
+2026-04-01 07:06:29 - app.services.chatbot - INFO - LLM iteration 1
+2026-04-01 07:06:30 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 3102, Output: 35, Total: 3137, Cost: $0.006484
+2026-04-01 07:06:30 - app.services.chatbot - INFO - LLM response (iteration 1): None
+2026-04-01 07:06:30 - app.services.chatbot - INFO - LLM requested 1 function calls
+2026-04-01 07:06:30 - app.services.chatbot - INFO - Function call arguments: {'query': 'recent financial performance highlights for the company', 'data_category': 'consolidated', 'retrieve_priority_tables': True}
+2026-04-01 07:06:30 - app.services.chatbot - INFO - Executing function: combined_search with args: {'query': 'recent financial performance highlights for the company', 'data_category': 'consolidated', 'retrieve_priority_tables': True}
+2026-04-01 07:06:30 - app.services.retrieval - INFO - Starting semantic search for document 0a5672cc-df2e-4891-ac49-b7d53045ae60 with query: 'recent financial performance highlights for the company...'
+2026-04-01 07:06:30 - app.services.retrieval - INFO - No chunk_types specified, searching all chunk types
+2026-04-01 07:06:30 - app.services.retrieval - WARNING - No vectors found for semantic search - document may not be processed yet
+2026-04-01 07:06:30 - app.services.retrieval - INFO - Starting table search for document 0a5672cc-df2e-4891-ac49-b7d53045ae60 with query: 'recent financial performance highlights for the company...'
+2026-04-01 07:06:30 - app.services.retrieval - WARNING - No table vectors found for document 0a5672cc-df2e-4891-ac49-b7d53045ae60
+2026-04-01 07:06:30 - app.services.chatbot - INFO - Executed combined_search in iteration 1, call 1: Found 0 sections and 0 tables
+2026-04-01 07:06:32 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 2105, Output: 55, Total: 2160, Cost: $0.004650
+2026-04-01 07:06:32 - app.services.chatbot - INFO - Evaluate and respond response: {"continue":"yes","remove_old_context_fully":"no","feedback":"No contexts or financial information were retrieved. Attempt to search for recent financial performance for the company using the standalone data category instead of consolidated, since the consolidated search found nothing.","final_answer":null}
+2026-04-01 07:06:32 - app.services.chatbot - INFO - Evaluate and respond result: continue=yes, remove_old_context_fully=no
+2026-04-01 07:06:32 - app.services.chatbot - INFO - Continuing to iteration 2 with feedback: No contexts or financial information were retrieved. Attempt to search for recent financial performance for the company using the standalone data category instead of consolidated, since the consolidated search found nothing.
+2026-04-01 07:06:32 - app.services.chatbot - INFO - LLM iteration 2
+2026-04-01 07:06:33 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 3362, Output: 34, Total: 3396, Cost: $0.006996
+2026-04-01 07:06:33 - app.services.chatbot - INFO - LLM response (iteration 2): None
+2026-04-01 07:06:33 - app.services.chatbot - INFO - LLM requested 1 function calls
+2026-04-01 07:06:33 - app.services.chatbot - INFO - Function call arguments: {'query': 'recent financial performance highlights for the company', 'data_category': 'standalone', 'retrieve_priority_tables': True}
+2026-04-01 07:06:33 - app.services.chatbot - INFO - Executing function: combined_search with args: {'query': 'recent financial performance highlights for the company', 'data_category': 'standalone', 'retrieve_priority_tables': True}
+2026-04-01 07:06:33 - app.services.retrieval - INFO - Starting semantic search for document 0a5672cc-df2e-4891-ac49-b7d53045ae60 with query: 'recent financial performance highlights for the company...'
+2026-04-01 07:06:33 - app.services.retrieval - INFO - No chunk_types specified, searching all chunk types
+2026-04-01 07:06:33 - app.services.retrieval - WARNING - No vectors found for semantic search - document may not be processed yet
+2026-04-01 07:06:33 - app.services.retrieval - INFO - Starting table search for document 0a5672cc-df2e-4891-ac49-b7d53045ae60 with query: 'recent financial performance highlights for the company...'
+2026-04-01 07:06:33 - app.services.retrieval - WARNING - No table vectors found for document 0a5672cc-df2e-4891-ac49-b7d53045ae60
+2026-04-01 07:06:33 - app.services.chatbot - INFO - Executed combined_search in iteration 2, call 1: Found 0 sections and 0 tables
+2026-04-01 07:06:34 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 2363, Output: 81, Total: 2444, Cost: $0.005374
+2026-04-01 07:06:34 - app.services.chatbot - INFO - Evaluate and respond response: {"continue":"yes","remove_old_context_fully":"yes","feedback":"No financial data or performance information was found. Try searching for financial statements or summary pages individually, such as 'Profit & Loss Statement', 'Balance Sheet', or 'Cash Flow Statement' using standalone data category. Also, try searching for management discussion, director's report, or highlights in semantic content.","final_answer":null}
+2026-04-01 07:06:34 - app.services.chatbot - INFO - Evaluate and respond result: continue=yes, remove_old_context_fully=yes
+2026-04-01 07:06:34 - app.services.chatbot - INFO - Clearing function call context and continuing to iteration 3
+2026-04-01 07:06:34 - app.services.chatbot - INFO - Continuing to iteration 3 with feedback: No financial data or performance information was found. Try searching for financial statements or summary pages individually, such as 'Profit & Loss Statement', 'Balance Sheet', or 'Cash Flow Statement' using standalone data category. Also, try searching for management discussion, director's report, or highlights in semantic content.
+2026-04-01 07:06:34 - app.services.chatbot - INFO - LLM iteration 3
+2026-04-01 07:06:36 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 3011, Output: 207, Total: 3218, Cost: $0.007678
+2026-04-01 07:06:36 - app.services.chatbot - INFO - LLM response (iteration 3): None
+2026-04-01 07:06:36 - app.services.chatbot - INFO - LLM requested 4 function calls
+2026-04-01 07:06:36 - app.services.chatbot - INFO - Function call arguments: {'query': 'Profit & Loss Statement Highlights', 'chunk_types': ['table_chunk', 'semantic_chunk'], 'section_filters': ['Profit & Loss Statement'], 'data_category': 'standalone', 'retrieve_priority_tables': True}
+2026-04-01 07:06:36 - app.services.chatbot - INFO - Executing function: combined_search with args: {'query': 'Profit & Loss Statement Highlights', 'chunk_types': ['table_chunk', 'semantic_chunk'], 'section_filters': ['Profit & Loss Statement'], 'data_category': 'standalone', 'retrieve_priority_tables': True}
+2026-04-01 07:06:36 - app.services.retrieval - INFO - Starting semantic search for document 0a5672cc-df2e-4891-ac49-b7d53045ae60 with query: 'Profit & Loss Statement Highlights...'
+2026-04-01 07:06:36 - app.services.retrieval - INFO - Applying section filters: ['Profit & Loss Statement']
+2026-04-01 07:06:36 - app.services.retrieval - WARNING - No vectors found for semantic search - document may not be processed yet
+2026-04-01 07:06:36 - app.services.retrieval - INFO - Starting table search for document 0a5672cc-df2e-4891-ac49-b7d53045ae60 with query: 'Profit & Loss Statement Highlights...'
+2026-04-01 07:06:36 - app.services.retrieval - WARNING - No table vectors found for document 0a5672cc-df2e-4891-ac49-b7d53045ae60
+2026-04-01 07:06:36 - app.services.chatbot - INFO - Executed combined_search in iteration 3, call 1: Found 0 sections and 0 tables
+2026-04-01 07:06:36 - app.services.chatbot - INFO - Function call arguments: {'query': 'Balance Sheet Highlights', 'chunk_types': ['table_chunk', 'semantic_chunk'], 'section_filters': ['Balance Sheet'], 'data_category': 'standalone', 'retrieve_priority_tables': True}
+2026-04-01 07:06:36 - app.services.chatbot - INFO - Executing function: combined_search with args: {'query': 'Balance Sheet Highlights', 'chunk_types': ['table_chunk', 'semantic_chunk'], 'section_filters': ['Balance Sheet'], 'data_category': 'standalone', 'retrieve_priority_tables': True}
+2026-04-01 07:06:36 - app.services.retrieval - INFO - Starting semantic search for document 0a5672cc-df2e-4891-ac49-b7d53045ae60 with query: 'Balance Sheet Highlights...'
+2026-04-01 07:06:36 - app.services.retrieval - INFO - Applying section filters: ['Balance Sheet']
+2026-04-01 07:06:36 - app.services.retrieval - WARNING - No vectors found for semantic search - document may not be processed yet
+2026-04-01 07:06:36 - app.services.retrieval - INFO - Starting table search for document 0a5672cc-df2e-4891-ac49-b7d53045ae60 with query: 'Balance Sheet Highlights...'
+2026-04-01 07:06:36 - app.services.retrieval - WARNING - No table vectors found for document 0a5672cc-df2e-4891-ac49-b7d53045ae60
+2026-04-01 07:06:36 - app.services.chatbot - INFO - Executed combined_search in iteration 3, call 2: Found 0 sections and 0 tables
+2026-04-01 07:06:36 - app.services.chatbot - INFO - Function call arguments: {'query': 'Cash Flow Statement Highlights', 'chunk_types': ['table_chunk', 'semantic_chunk'], 'section_filters': ['Cash Flow Statement'], 'data_category': 'standalone', 'retrieve_priority_tables': True}
+2026-04-01 07:06:36 - app.services.chatbot - INFO - Executing function: combined_search with args: {'query': 'Cash Flow Statement Highlights', 'chunk_types': ['table_chunk', 'semantic_chunk'], 'section_filters': ['Cash Flow Statement'], 'data_category': 'standalone', 'retrieve_priority_tables': True}
+2026-04-01 07:06:36 - app.services.retrieval - INFO - Starting semantic search for document 0a5672cc-df2e-4891-ac49-b7d53045ae60 with query: 'Cash Flow Statement Highlights...'
+2026-04-01 07:06:36 - app.services.retrieval - INFO - Applying section filters: ['Cash Flow Statement']
+2026-04-01 07:06:37 - app.services.retrieval - WARNING - No vectors found for semantic search - document may not be processed yet
+2026-04-01 07:06:37 - app.services.retrieval - INFO - Starting table search for document 0a5672cc-df2e-4891-ac49-b7d53045ae60 with query: 'Cash Flow Statement Highlights...'
+2026-04-01 07:06:37 - app.services.retrieval - WARNING - No table vectors found for document 0a5672cc-df2e-4891-ac49-b7d53045ae60
+2026-04-01 07:06:37 - app.services.chatbot - INFO - Executed combined_search in iteration 3, call 3: Found 0 sections and 0 tables
+2026-04-01 07:06:37 - app.services.chatbot - INFO - Function call arguments: {'query': 'financial performance highlights', 'chunk_types': ['semantic_chunk'], 'section_filters': ['Financial Performance', 'Business Highlights'], 'data_category': 'standalone', 'retrieve_priority_tables': False}
+2026-04-01 07:06:37 - app.services.chatbot - INFO - Executing function: combined_search with args: {'query': 'financial performance highlights', 'chunk_types': ['semantic_chunk'], 'section_filters': ['Financial Performance', 'Business Highlights'], 'data_category': 'standalone', 'retrieve_priority_tables': False}
+2026-04-01 07:06:37 - app.services.retrieval - INFO - Starting semantic search for document 0a5672cc-df2e-4891-ac49-b7d53045ae60 with query: 'financial performance highlights...'
+2026-04-01 07:06:37 - app.services.retrieval - INFO - Applying section filters: ['Financial Performance', 'Business Highlights']
+2026-04-01 07:06:37 - app.services.retrieval - WARNING - No vectors found for semantic search - document may not be processed yet
+2026-04-01 07:06:37 - app.services.retrieval - INFO - Starting table search for document 0a5672cc-df2e-4891-ac49-b7d53045ae60 with query: 'financial performance highlights...'
+2026-04-01 07:06:37 - app.services.retrieval - WARNING - No table vectors found for document 0a5672cc-df2e-4891-ac49-b7d53045ae60
+2026-04-01 07:06:37 - app.services.chatbot - INFO - Executed combined_search in iteration 3, call 4: Found 0 sections and 0 tables
+2026-04-01 07:06:38 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 2879, Output: 82, Total: 2961, Cost: $0.006414
+2026-04-01 07:06:38 - app.services.chatbot - INFO - Evaluate and respond response: {"continue":"yes","remove_old_context_fully":"no","feedback":"No financial highlights or relevant financial statement data was found. Try searching for basic terms like 'Profit', 'Revenue', 'Net Income', 'Turnover', 'Total Assets', or similar, and also target summary or management discussion pages. Consider broader terms or look for key metrics that indicate recent financial performance.","final_answer":null}
+2026-04-01 07:06:38 - app.services.chatbot - INFO - Evaluate and respond result: continue=yes, remove_old_context_fully=no
+2026-04-01 07:06:38 - app.services.chatbot - INFO - Continuing to iteration 4 with feedback: No financial highlights or relevant financial statement data was found. Try searching for basic terms like 'Profit', 'Revenue', 'Net Income', 'Turnover', 'Total Assets', or similar, and also target summary or management discussion pages. Consider broader terms or look for key metrics that indicate recent financial performance.
+2026-04-01 07:06:38 - app.services.chatbot - WARNING - Reached max iterations (3) without final answer - generating response with accumulated context
+2026-04-01 07:06:39 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 1947, Output: 61, Total: 2008, Cost: $0.004382
+2026-04-01 07:06:39 - app.services.chatbot - INFO - Generated final answer using accumulated context after 3 iterations
+2026-04-01 07:06:39 - app.services.token_tracker - INFO - Token usage saved to processed_docs/0a5672cc-df2e-4891-ac49-b7d53045ae60/token_usage.json
+2026-04-01 07:06:39 - app.services.chatbot - INFO - Extracted metadata for 0 unique sources
+2026-04-01 07:06:39 - app.services.content_generation - INFO - Executing query 2: Key strategic initiatives and achievements in the past year
+2026-04-01 07:06:39 - app.services.chatbot - INFO - Processing query for document 0a5672cc-df2e-4891-ac49-b7d53045ae60: Key strategic initiatives and achievements in the past year
+2026-04-01 07:06:39 - app.services.token_tracker - INFO - Token tracking initialized for document: 0a5672cc-df2e-4891-ac49-b7d53045ae60
+2026-04-01 07:06:39 - app.services.chatbot - INFO - Starting new conversation - adding system prompt
+2026-04-01 07:06:39 - app.services.chatbot - INFO - LLM iteration 1
+2026-04-01 07:06:40 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 3104, Output: 31, Total: 3135, Cost: $0.006456
+2026-04-01 07:06:40 - app.services.chatbot - INFO - LLM response (iteration 1): None
+2026-04-01 07:06:40 - app.services.chatbot - INFO - LLM requested 1 function calls
+2026-04-01 07:06:40 - app.services.chatbot - INFO - Function call arguments: {'query': 'key strategic initiatives and achievements in the past year', 'data_category': 'consolidated'}
+2026-04-01 07:06:40 - app.services.chatbot - INFO - Executing function: combined_search with args: {'query': 'key strategic initiatives and achievements in the past year', 'data_category': 'consolidated'}
+2026-04-01 07:06:40 - app.services.retrieval - INFO - Starting semantic search for document 0a5672cc-df2e-4891-ac49-b7d53045ae60 with query: 'key strategic initiatives and achievements in the past year...'
+2026-04-01 07:06:40 - app.services.retrieval - INFO - No chunk_types specified, searching all chunk types
+2026-04-01 07:06:40 - app.services.retrieval - WARNING - No vectors found for semantic search - document may not be processed yet
+2026-04-01 07:06:40 - app.services.retrieval - INFO - Starting table search for document 0a5672cc-df2e-4891-ac49-b7d53045ae60 with query: 'key strategic initiatives and achievements in the past year...'
+2026-04-01 07:06:40 - app.services.retrieval - WARNING - No table vectors found for document 0a5672cc-df2e-4891-ac49-b7d53045ae60
+2026-04-01 07:06:40 - app.services.chatbot - INFO - Executed combined_search in iteration 1, call 1: Found 0 sections and 0 tables
+2026-04-01 07:06:41 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 2102, Output: 60, Total: 2162, Cost: $0.004684
+2026-04-01 07:06:41 - app.services.chatbot - INFO - Evaluate and respond response: {"continue":"yes","remove_old_context_fully":"yes","feedback":"No context or results were retrieved regarding strategic initiatives and achievements for the past year. Reattempt with broader wording or check for relevant sections such as management discussion, directors' report, or performance highlights.","final_answer":null}
+2026-04-01 07:06:41 - app.services.chatbot - INFO - Evaluate and respond result: continue=yes, remove_old_context_fully=yes
+2026-04-01 07:06:41 - app.services.chatbot - INFO - Clearing function call context and continuing to iteration 2
+2026-04-01 07:06:41 - app.services.chatbot - INFO - Continuing to iteration 2 with feedback: No context or results were retrieved regarding strategic initiatives and achievements for the past year. Reattempt with broader wording or check for relevant sections such as management discussion, directors' report, or performance highlights.
+2026-04-01 07:06:41 - app.services.chatbot - INFO - LLM iteration 2
+2026-04-01 07:06:42 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 2992, Output: 68, Total: 3060, Cost: $0.006528
+2026-04-01 07:06:42 - app.services.chatbot - INFO - LLM response (iteration 2): None
+2026-04-01 07:06:42 - app.services.chatbot - INFO - LLM requested 1 function calls
+2026-04-01 07:06:42 - app.services.chatbot - INFO - Function call arguments: {'query': 'strategic initiatives and achievements in the past year', 'section_filters': ['Achievements', 'Key Initiatives', 'Key Highlights', 'Business Highlights', 'Performance Trends', 'Management Discussion and Analysis', 'Directors Report', 'Financial Performance'], 'data_category': 'consolidated', 'retrieve_priority_tables': False}
+2026-04-01 07:06:42 - app.services.chatbot - INFO - Executing function: combined_search with args: {'query': 'strategic initiatives and achievements in the past year', 'section_filters': ['Achievements', 'Key Initiatives', 'Key Highlights', 'Business Highlights', 'Performance Trends', 'Management Discussion and Analysis', 'Directors Report', 'Financial Performance'], 'data_category': 'consolidated', 'retrieve_priority_tables': False}
+2026-04-01 07:06:42 - app.services.retrieval - INFO - Starting semantic search for document 0a5672cc-df2e-4891-ac49-b7d53045ae60 with query: 'strategic initiatives and achievements in the past year...'
+2026-04-01 07:06:42 - app.services.retrieval - INFO - No chunk_types specified, searching all chunk types
+2026-04-01 07:06:42 - app.services.retrieval - INFO - Applying section filters: ['Achievements', 'Key Initiatives', 'Key Highlights', 'Business Highlights', 'Performance Trends', 'Management Discussion and Analysis', 'Directors Report', 'Financial Performance']
+2026-04-01 07:06:42 - app.services.retrieval - WARNING - No vectors found for semantic search - document may not be processed yet
+2026-04-01 07:06:42 - app.services.retrieval - INFO - Starting table search for document 0a5672cc-df2e-4891-ac49-b7d53045ae60 with query: 'strategic initiatives and achievements in the past year...'
+2026-04-01 07:06:43 - app.services.retrieval - WARNING - No table vectors found for document 0a5672cc-df2e-4891-ac49-b7d53045ae60
+2026-04-01 07:06:43 - app.services.chatbot - INFO - Executed combined_search in iteration 2, call 1: Found 0 sections and 0 tables
+2026-04-01 07:06:44 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 2073, Output: 85, Total: 2158, Cost: $0.004826
+2026-04-01 07:06:44 - app.services.chatbot - INFO - Evaluate and respond response: {"continue":"yes","remove_old_context_fully":"yes","feedback":"No contexts or results were retrieved. Broaden search to any mention of 'strategy', 'initiatives', 'achievements', 'performance', 'business review', or similar terms. Avoid filters and use general search across all content types, including director's reports and management analysis. Ensure document vectors are available for semantic search.","final_answer":null}
+2026-04-01 07:06:44 - app.services.chatbot - INFO - Evaluate and respond result: continue=yes, remove_old_context_fully=yes
+2026-04-01 07:06:44 - app.services.chatbot - INFO - Clearing function call context and continuing to iteration 3
+2026-04-01 07:06:44 - app.services.chatbot - INFO - Continuing to iteration 3 with feedback: No contexts or results were retrieved. Broaden search to any mention of 'strategy', 'initiatives', 'achievements', 'performance', 'business review', or similar terms. Avoid filters and use general search across all content types, including director's reports and management analysis. Ensure document vectors are available for semantic search.
+2026-04-01 07:06:44 - app.services.chatbot - INFO - LLM iteration 3
+2026-04-01 07:06:45 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 3017, Output: 62, Total: 3079, Cost: $0.006530
+2026-04-01 07:06:45 - app.services.chatbot - INFO - LLM response (iteration 3): None
+2026-04-01 07:06:45 - app.services.chatbot - INFO - LLM requested 1 function calls
+2026-04-01 07:06:45 - app.services.chatbot - INFO - Function call arguments: {'query': 'strategy OR strategic initiatives OR achievements OR performance OR business review OR business strategy OR accomplishments OR milestones OR execution OR objectives OR results', 'chunk_types': ['semantic_chunk', 'table_chunk'], 'data_category': 'consolidated', 'retrieve_priority_tables': False}
+2026-04-01 07:06:45 - app.services.chatbot - INFO - Executing function: combined_search with args: {'query': 'strategy OR strategic initiatives OR achievements OR performance OR business review OR business strategy OR accomplishments OR milestones OR execution OR objectives OR results', 'chunk_types': ['semantic_chunk', 'table_chunk'], 'data_category': 'consolidated', 'retrieve_priority_tables': False}
+2026-04-01 07:06:45 - app.services.retrieval - INFO - Starting semantic search for document 0a5672cc-df2e-4891-ac49-b7d53045ae60 with query: 'strategy OR strategic initiatives OR achievements OR performance OR business review OR business stra...'
+2026-04-01 07:06:45 - app.services.retrieval - WARNING - No vectors found for semantic search - document may not be processed yet
+2026-04-01 07:06:45 - app.services.retrieval - INFO - Starting table search for document 0a5672cc-df2e-4891-ac49-b7d53045ae60 with query: 'strategy OR strategic initiatives OR achievements OR performance OR business review OR business stra...'
+2026-04-01 07:06:45 - app.services.retrieval - WARNING - No table vectors found for document 0a5672cc-df2e-4891-ac49-b7d53045ae60
+2026-04-01 07:06:45 - app.services.chatbot - INFO - Executed combined_search in iteration 3, call 1: Found 0 sections and 0 tables
+2026-04-01 07:06:46 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 2095, Output: 76, Total: 2171, Cost: $0.004798
+2026-04-01 07:06:46 - app.services.chatbot - INFO - Evaluate and respond response: {"continue":"yes","remove_old_context_fully":"yes","feedback":"No contexts or results were retrieved. Suggest reprocessing the document to enable vector search and table extraction, ensuring director's reports and management discussion sections are indexed. Broaden search scope to include all mention of strategy, performance, or achievements. Retry retrieval once document processing is complete.","final_answer":null}
+2026-04-01 07:06:46 - app.services.chatbot - INFO - Evaluate and respond result: continue=yes, remove_old_context_fully=yes
+2026-04-01 07:06:46 - app.services.chatbot - INFO - Clearing function call context and continuing to iteration 4
+2026-04-01 07:06:46 - app.services.chatbot - INFO - Continuing to iteration 4 with feedback: No contexts or results were retrieved. Suggest reprocessing the document to enable vector search and table extraction, ensuring director's reports and management discussion sections are indexed. Broaden search scope to include all mention of strategy, performance, or achievements. Retry retrieval once document processing is complete.
+2026-04-01 07:06:46 - app.services.chatbot - WARNING - Reached max iterations (3) without final answer - generating response with accumulated context
+2026-04-01 07:06:48 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 968, Output: 148, Total: 1116, Cost: $0.003120
+2026-04-01 07:06:48 - app.services.chatbot - INFO - Generated final answer using accumulated context after 3 iterations
+2026-04-01 07:06:48 - app.services.token_tracker - INFO - Token usage saved to processed_docs/0a5672cc-df2e-4891-ac49-b7d53045ae60/token_usage.json
+2026-04-01 07:06:48 - app.services.chatbot - INFO - Extracted metadata for 0 unique sources
+2026-04-01 07:06:48 - app.services.content_generation - INFO - Executing query 3: CEO priorities and vision for the upcoming fiscal period
+2026-04-01 07:06:48 - app.services.chatbot - INFO - Processing query for document 0a5672cc-df2e-4891-ac49-b7d53045ae60: CEO priorities and vision for the upcoming fiscal period
+2026-04-01 07:06:48 - app.services.token_tracker - INFO - Token tracking initialized for document: 0a5672cc-df2e-4891-ac49-b7d53045ae60
+2026-04-01 07:06:48 - app.services.chatbot - INFO - Starting new conversation - adding system prompt
+2026-04-01 07:06:48 - app.services.chatbot - INFO - LLM iteration 1
+2026-04-01 07:06:48 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 3104, Output: 47, Total: 3151, Cost: $0.006584
+2026-04-01 07:06:48 - app.services.chatbot - INFO - LLM response (iteration 1): None
+2026-04-01 07:06:48 - app.services.chatbot - INFO - LLM requested 1 function calls
+2026-04-01 07:06:48 - app.services.chatbot - INFO - Function call arguments: {'query': 'CEO priorities and vision for the upcoming fiscal period', 'data_category': 'consolidated', 'chunk_types': ['semantic_chunk', 'table_chunk'], 'retrieve_priority_tables': False}
+2026-04-01 07:06:48 - app.services.chatbot - INFO - Executing function: combined_search with args: {'query': 'CEO priorities and vision for the upcoming fiscal period', 'data_category': 'consolidated', 'chunk_types': ['semantic_chunk', 'table_chunk'], 'retrieve_priority_tables': False}
+2026-04-01 07:06:48 - app.services.retrieval - INFO - Starting semantic search for document 0a5672cc-df2e-4891-ac49-b7d53045ae60 with query: 'CEO priorities and vision for the upcoming fiscal period...'
+2026-04-01 07:06:49 - app.services.retrieval - WARNING - No vectors found for semantic search - document may not be processed yet
+2026-04-01 07:06:49 - app.services.retrieval - INFO - Starting table search for document 0a5672cc-df2e-4891-ac49-b7d53045ae60 with query: 'CEO priorities and vision for the upcoming fiscal period...'
+2026-04-01 07:06:49 - app.services.retrieval - WARNING - No table vectors found for document 0a5672cc-df2e-4891-ac49-b7d53045ae60
+2026-04-01 07:06:49 - app.services.chatbot - INFO - Executed combined_search in iteration 1, call 1: Found 0 sections and 0 tables
+2026-04-01 07:06:50 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 2137, Output: 74, Total: 2211, Cost: $0.004866
+2026-04-01 07:06:50 - app.services.chatbot - INFO - Evaluate and respond response: {"continue":"yes","remove_old_context_fully":"no","feedback":"There were no contexts or results found regarding the CEO's priorities and vision for the upcoming fiscal period. Try searching for related sections such as 'CEO's message', 'Management Discussion and Analysis', 'Director's Report', or similar narrative sections that may contain this information.","final_answer":null}
+2026-04-01 07:06:50 - app.services.chatbot - INFO - Evaluate and respond result: continue=yes, remove_old_context_fully=no
+2026-04-01 07:06:50 - app.services.chatbot - INFO - Continuing to iteration 2 with feedback: There were no contexts or results found regarding the CEO's priorities and vision for the upcoming fiscal period. Try searching for related sections such as 'CEO's message', 'Management Discussion and Analysis', 'Director's Report', or similar narrative sections that may contain this information.
+2026-04-01 07:06:50 - app.services.chatbot - INFO - LLM iteration 2
+2026-04-01 07:06:51 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 3397, Output: 107, Total: 3504, Cost: $0.007650
+2026-04-01 07:06:51 - app.services.chatbot - INFO - LLM response (iteration 2): No information regarding the CEO’s priorities and vision for the upcoming fiscal period was found in the document. This includes both narrative and table sections.
+
+For such strategic insights, these details are often presented in sections like "CEO’s message," "Management Discussion and Analysis," or "Director’s Report." If you have identified these specific sections in your document, let me know their titles so I can target them directly for a more refined search. If you'd like, I can suggest alternate wording or look for similar management commentary within the document.
+2026-04-01 07:06:51 - app.services.chatbot - INFO - No tool calls, so final answer is the message content
+2026-04-01 07:06:51 - app.services.token_tracker - INFO - Token usage saved to processed_docs/0a5672cc-df2e-4891-ac49-b7d53045ae60/token_usage.json
+2026-04-01 07:06:51 - app.services.chatbot - INFO - Extracted metadata for 0 unique sources
+2026-04-01 07:06:54 - app.services.content_generation - INFO - Content generation completed successfully in 26.97s
+2026-04-01 07:06:54 - app.services.content_generation - INFO - Total tokens used: 45272 input, 1563 output
+2026-04-01 07:06:54 - app.services.content_generation - INFO - Total cost: $0.135730
+2026-04-01 07:06:54 - app.services.content_generation - INFO - Content saved to: /app/results/content-generation/065152c0-1746-492f-844c-c675357771d2_20260401_070654_content.md
+2026-04-01 07:06:54 - app.services.content_generation - INFO - Response saved to: /app/results/content-generation/065152c0-1746-492f-844c-c675357771d2_20260401_070654_response.json
+2026-04-01 07:06:54 - app.services.content_generation - INFO - ✅ Results saved successfully:
+2026-04-01 07:06:54 - app.services.content_generation - INFO -    📄 Content: /app/results/content-generation/065152c0-1746-492f-844c-c675357771d2_20260401_070654_content.md
+2026-04-01 07:06:54 - app.services.content_generation - INFO -    📊 Response: /app/results/content-generation/065152c0-1746-492f-844c-c675357771d2_20260401_070654_response.json
+2026-04-01 07:06:54 - app.routers.content_generation - INFO - Content generation completed for document 0a5672cc-df2e-4891-ac49-b7d53045ae60 in 26.97s
+2026-04-01 07:06:54 - app.routers.content_generation - INFO - Generated 3 queries and consulted 3 sources
+2026-04-01 07:06:54 - app.routers.content_generation - INFO - Input tokens: 45272, Output tokens: 1563, Total cost: $0.135730
+2026-04-01 07:06:55 - root - INFO - Response: 200 user_id=nandit.verma@irisregtech.com processing_time=27.5344s
+2026-04-01 08:08:39 - root - INFO - Request: POST http://iriscopilot.irisbusiness.com/api/v1/process-document-intelligence user_id=kunal.bariwal@irisbusiness.com
+2026-04-01 08:08:40 - app.routers.document_processing - INFO - Document processing started with generated document_id: 33bee607-6d16-4e8a-8e47-dac530c53a60, store_images: False, session_id: None
+2026-04-01 08:08:40 - app.routers.document_processing - INFO - Processing file: 20 F ENI SPA 2025 _04-01-2026.docx with document_id: 33bee607-6d16-4e8a-8e47-dac530c53a60
+2026-04-01 08:08:40 - app.core.auth - INFO - ✅ Azure credentials: USING ENVIRONMENT VARIABLES (.env)
+2026-04-01 08:08:40 - app.services.document_processor - INFO - Starting document processing pipeline for 33bee607-6d16-4e8a-8e47-dac530c53a60
+2026-04-01 08:08:40 - app.services.token_tracker - INFO - Token tracking initialized for document: 33bee607-6d16-4e8a-8e47-dac530c53a60
+2026-04-01 08:08:40 - app.services.document_processor - INFO - Processing mode: dual_input (DOCX: 20 F ENI SPA 2025 _04-01-2026.docx, PDF: 20 F ENI SPA 2025 _04-01-2026.pdf)
+2026-04-01 08:08:40 - app.services.document_processor - INFO - Created directory structure for 33bee607-6d16-4e8a-8e47-dac530c53a60
+2026-04-01 08:08:41 - app.services.document_processor - INFO - Version for document_title=20 F ENI SPA 2025  04-01-2026 (user_id=kunal.bariwal@irisbusiness.com): max_ver=0 -> version=1
+2026-04-01 08:08:41 - app.services.document_processor - INFO - Wrote DOCX to temp for processing: /app/processed_docs/33bee607-6d16-4e8a-8e47-dac530c53a60/temp/20 F ENI SPA 2025 _04-01-2026.docx
+2026-04-01 08:08:41 - app.services.document_processor - INFO - Wrote PDF to temp for processing: /app/processed_docs/33bee607-6d16-4e8a-8e47-dac530c53a60/temp/20 F ENI SPA 2025 _04-01-2026.pdf
+2026-04-01 08:08:41 - app.services.document_processor - INFO - PDF detected, skipping conversion: 20 F ENI SPA 2025 _04-01-2026.pdf
+2026-04-01 08:08:41 - app.services.document_processor - INFO - Using provided PDF for processing: /app/processed_docs/33bee607-6d16-4e8a-8e47-dac530c53a60/temp/20 F ENI SPA 2025 _04-01-2026.pdf
+2026-04-01 08:08:41 - app.services.document_processor - INFO - PDF validation successful: 511 pages, 11398217 bytes
+2026-04-01 08:08:41 - app.services.document_processor - INFO - Enhanced table extraction from DOCX to CSV: 20 F ENI SPA 2025 _04-01-2026.docx
+2026-04-01 08:08:41 - app.services.enhanced_table_processor - INFO - Enhanced table extraction from DOCX: 20 F ENI SPA 2025 _04-01-2026.docx
+2026-04-01 08:08:42 - app.services.enhanced_table_processor - INFO - Table extraction completed: 113 final tables (0 merges performed from 113 processed)
+2026-04-01 08:08:42 - app.services.document_processor - INFO - Table extraction completed
+2026-04-01 08:08:42 - app.services.document_processor - INFO - Extracting text and high-fidelity images from PDF: 20 F ENI SPA 2025 _04-01-2026.pdf
+2026-04-01 08:08:42 - app.services.document_processor - INFO - Processing 511 actual pages from PDF
+2026-04-01 08:08:43 - app.services.document_processor - INFO - PDF extraction completed: 511 pages processed, 0 real page images saved
+2026-04-01 08:08:43 - app.services.document_processor - INFO - Text/image extraction completed with stats: {'total_pages': 511, 'extracted_pages': 511, 'extracted_images': 0, 'source_format': 'pdf_high_fidelity'}
+2026-04-01 08:08:43 - app.services.document_processor - INFO - Extracting TOC from PDF: 20 F ENI SPA 2025 _04-01-2026.pdf
+2026-04-01 08:08:43 - app.services.document_processor - INFO - No TOC found in PDF outline
+2026-04-01 08:08:43 - app.services.document_processor - INFO - Detected TABLE OF CONTENTS on PDF page 2
+2026-04-01 08:08:59 - app.services.document_processor - INFO - TOC saved to /app/processed_docs/33bee607-6d16-4e8a-8e47-dac530c53a60/original/toc.json
+2026-04-01 08:08:59 - app.services.document_processor - INFO - Starting intelligent section-aware document chunking
+2026-04-01 08:08:59 - app.services.document_processor - INFO - Empty TOC file, proceeding without section awareness
+2026-04-01 08:08:59 - app.services.document_processor - INFO - Loaded TOC with 0 sections for section-aware chunking
+2026-04-01 08:08:59 - app.services.document_processor - INFO - Using in-memory page contents for chunking (511 pages)
+2026-04-01 08:09:03 - app.services.document_processor - INFO - Section-aware chunking completed: 978 chunks from 431 pages - Table: 878, Semantic: 57, List: 1, Single: 6, Sections: 0
+2026-04-01 08:09:03 - app.services.document_processor - INFO - 📋 Ignored 80 pages due to quality issues
+2026-04-01 08:09:03 - app.services.document_processor - INFO - Chunking completed with stats: {'chunks_created': 978, 'pages_processed': 511, 'total_words': 340357, 'average_chunk_size': 348, 'chunk_type_stats': {'semantic_chunk': 57, 'table_chunk': 878, 'list_chunk': 1, 'single_chunk': 6, 'word_split_chunk': 36}, 'section_aware': True, 'toc_sections_used': 0}
+2026-04-01 08:09:03 - app.services.document_processor - INFO - Starting vector embedding processing for document 33bee607-6d16-4e8a-8e47-dac530c53a60
+2026-04-01 08:09:04 - app.services.vector_service - INFO - Created Qdrant collection: iris_doc_kunal.bariwal@irisbusiness.com with optimization settings
+2026-04-01 08:09:07 - app.services.vector_service - INFO - Created payload indexes for collection: iris_doc_kunal.bariwal@irisbusiness.com (including section_title, data_category, store, and is_priority indexes)
+2026-04-01 08:09:07 - app.services.vector_service - INFO - Deleted all points for document 33bee607-6d16-4e8a-8e47-dac530c53a60
+2026-04-01 08:09:07 - app.services.document_processor - INFO - Cleaned up existing vectors for document 33bee607-6d16-4e8a-8e47-dac530c53a60
+2026-04-01 08:09:07 - app.services.document_processor - INFO - Found 978 chunks to process
+2026-04-01 08:09:08 - app.services.vector_service - INFO - Created payload indexes for collection: iris_doc_kunal.bariwal@irisbusiness.com (including section_title, data_category, store, and is_priority indexes)
+2026-04-01 08:10:11 - app.services.vector_service - INFO - Successfully upserted 978 points for document 33bee607-6d16-4e8a-8e47-dac530c53a60 in 10 batches
+2026-04-01 08:10:11 - app.services.document_processor - INFO - Successfully created 978 embeddings for document 33bee607-6d16-4e8a-8e47-dac530c53a60 in collection iris_doc_kunal.bariwal@irisbusiness.com
+2026-04-01 08:10:11 - app.services.document_processor - INFO - Vector embedding processing completed with stats: {'embeddings_created': 978, 'chunks_processed': 978, 'document_title': '20 F ENI SPA 2025  04-01-2026', 'collection_name': 'iris_doc_kunal.bariwal@irisbusiness.com', 'collection_stats': {'collection_name': 'iris_doc_kunal.bariwal@irisbusiness.com', 'collection_exists': True, 'vectors_count': 978, 'indexed_vectors_count': 0, 'points_count': 978, 'segments_count': 6, 'config': {'vector_size': 384, 'distance': 'Cosine'}}, 'embedding_model': 'Snowflake/snowflake-arctic-embed-s', 'embedding_dimension': 384}
+2026-04-01 08:10:11 - app.services.document_processor - INFO - Starting table metadata extraction for document 33bee607-6d16-4e8a-8e47-dac530c53a60
+2026-04-01 08:10:11 - app.services.document_processor - INFO - DOCX: /app/processed_docs/33bee607-6d16-4e8a-8e47-dac530c53a60/temp/20 F ENI SPA 2025 _04-01-2026.docx, PDF: /app/processed_docs/33bee607-6d16-4e8a-8e47-dac530c53a60/temp/20 F ENI SPA 2025 _04-01-2026.pdf
+2026-04-01 08:10:11 - app.services.table_matcher - INFO - Optimized Table Matcher initialized
+2026-04-01 08:10:11 - app.services.table_metadata_extractor - INFO - Table Metadata Extractor initialized
+2026-04-01 08:10:11 - app.services.document_processor - INFO - Extracted 83 tables from DOCX
+2026-04-01 08:10:11 - app.services.document_processor - INFO - Step 2: Extracting PDF page content...
+2026-04-01 08:10:12 - app.services.document_processor - INFO - Extracted content from 511 PDF pages
+2026-04-01 08:10:12 - app.services.document_processor - INFO - Step 3: Matching DOCX tables to PDF pages...
+2026-04-01 08:10:12 - app.services.table_matcher - INFO - Matching 83 DOCX tables to 511 PDF pages
+2026-04-01 08:10:12 - app.services.table_matcher - INFO - Pre-processing 511 pages...
+2026-04-01 08:10:13 - app.services.table_matcher - INFO - Building BM25 index...
+2026-04-01 08:10:14 - app.services.table_matcher - INFO - Fitting TF-IDF vectorizer...
+2026-04-01 08:10:14 - app.services.table_matcher - INFO - Pre-processing complete!
+2026-04-01 08:10:15 - app.services.table_matcher - INFO - Successfully matched 83/83 tables
+2026-04-01 08:10:15 - app.services.document_processor - INFO - Successfully matched 83/83 DOCX tables to pages
+2026-04-01 08:10:15 - app.services.document_processor - INFO - Step 4: Extracting and storing metadata...
+2026-04-01 08:10:15 - app.services.document_processor - INFO - Successfully extracted metadata for 83/83 matched tables
+2026-04-01 08:10:15 - app.services.document_processor - INFO - Table metadata extraction completed with stats: {'metadata_extracted': 83, 'tables_matched': 83, 'docx_tables_extracted': 83}
+2026-04-01 08:10:15 - app.services.document_processor - INFO - Starting table summarization processing for document 33bee607-6d16-4e8a-8e47-dac530c53a60
+2026-04-01 08:10:16 - app.services.vector_service - INFO - Created Qdrant collection: iris_tables_kunal.bariwal@irisbusiness.com with optimization settings
+2026-04-01 08:10:18 - app.services.vector_service - INFO - Created payload indexes for collection: iris_tables_kunal.bariwal@irisbusiness.com (including section_title, data_category, store, and is_priority indexes)
+2026-04-01 08:10:18 - app.services.document_processor - INFO - Found 113 table CSV files to process
+2026-04-01 08:10:18 - app.services.document_processor - INFO - 📋 Skipped 30 tables with insufficient data (1 row or 1 column)
+2026-04-01 08:10:18 - app.services.document_processor - INFO - Dynamic batch sizing: avg_chars_per_table=1447, avg_tokens_per_table=362, batch_size=10
+2026-04-01 08:10:18 - app.services.document_processor - INFO - Processing 9 batches of tables (batch_size=10, model=gpt-4.1)
+2026-04-01 08:10:18 - app.services.table_metadata_extractor - INFO - Table Metadata Extractor initialized
+2026-04-01 08:10:18 - app.services.document_processor - INFO - Processing 9 batches with max 30 concurrent requests
+2026-04-01 08:10:18 - app.services.document_processor - INFO - Processing batch 1/9 with 10 tables
+2026-04-01 08:10:18 - app.services.document_processor - INFO - Processing batch 2/9 with 10 tables
+2026-04-01 08:10:18 - app.services.document_processor - INFO - Processing batch 3/9 with 10 tables
+2026-04-01 08:10:18 - app.services.document_processor - INFO - Processing batch 4/9 with 10 tables
+2026-04-01 08:10:18 - app.services.document_processor - INFO - Processing batch 5/9 with 10 tables
+2026-04-01 08:10:18 - app.services.document_processor - INFO - Processing batch 6/9 with 10 tables
+2026-04-01 08:10:18 - app.services.document_processor - INFO - Processing batch 7/9 with 10 tables
+2026-04-01 08:10:18 - app.services.document_processor - INFO - Processing batch 8/9 with 10 tables
+2026-04-01 08:10:18 - app.services.document_processor - INFO - Processing batch 9/9 with 3 tables
+2026-04-01 08:10:23 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 2305, Output: 232, Total: 2537, Cost: $0.006466
+2026-04-01 08:10:26 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 5791, Output: 574, Total: 6365, Cost: $0.016174
+2026-04-01 08:10:27 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 5109, Output: 609, Total: 5718, Cost: $0.015090
+2026-04-01 08:10:28 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 5626, Output: 629, Total: 6255, Cost: $0.016284
+2026-04-01 08:10:28 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 5519, Output: 659, Total: 6178, Cost: $0.016310
+2026-04-01 08:10:28 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 4783, Output: 625, Total: 5408, Cost: $0.014566
+2026-04-01 08:10:29 - app.services.document_processor - INFO - 💰 Keeping priority table T47 (6 cells) of type 'P&L' - will store in Qdrant
+2026-04-01 08:10:30 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 4604, Output: 617, Total: 5221, Cost: $0.014144
+2026-04-01 08:10:30 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 4836, Output: 694, Total: 5530, Cost: $0.015224
+2026-04-01 08:10:30 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 5775, Output: 688, Total: 6463, Cost: $0.017054
+2026-04-01 08:10:40 - app.services.document_processor - INFO - Parallel processing completed: 9/9 batches processed, 83 summaries created, 0 errors
+2026-04-01 08:10:40 - app.services.document_processor - INFO - Table metadata saved to processed_docs/33bee607-6d16-4e8a-8e47-dac530c53a60/table_metadata.json (83 tables)
+2026-04-01 08:10:40 - app.services.document_processor - INFO - LLM batch responses saved to processed_docs/33bee607-6d16-4e8a-8e47-dac530c53a60/llm_batch_responses.json (9 responses)
+2026-04-01 08:10:40 - app.services.document_processor - INFO - ✅ Table summarization completed: 83/83 summaries created
+2026-04-01 08:10:40 - app.services.document_processor - INFO - Table summarization completed with stats: {'tables_processed': 83, 'summaries_created': 83, 'batches_processed': 9, 'tables_skipped': 30, 'table_collection_name': 'iris_tables_kunal.bariwal@irisbusiness.com', 'collection_stats': {'collection_name': 'iris_tables_kunal.bariwal@irisbusiness.com', 'collection_exists': True, 'vectors_count': 83, 'indexed_vectors_count': 0, 'points_count': 83, 'segments_count': 6, 'config': {'vector_size': 384, 'distance': 'Cosine'}}, 'llm_model': 'gpt-4.1', 'batch_size_used': 10}
+2026-04-01 08:10:40 - app.services.document_processor - INFO - Document processing completed - ready for semantic search queries
+2026-04-01 08:10:40 - app.services.token_tracker - INFO - Token usage saved to processed_docs/33bee607-6d16-4e8a-8e47-dac530c53a60/token_usage.json
+2026-04-01 08:10:40 - app.services.document_processor - INFO - Document processing completed successfully for 33bee607-6d16-4e8a-8e47-dac530c53a60
+2026-04-01 08:10:40 - app.services.document_processor - INFO - Document metadata saved to /app/processed_docs/33bee607-6d16-4e8a-8e47-dac530c53a60/metadata.json
+2026-04-01 08:10:40 - app.routers.document_processing - INFO - Document processing completed successfully for document_id: 33bee607-6d16-4e8a-8e47-dac530c53a60
+2026-04-01 08:10:40 - root - INFO - Response: 200 user_id=kunal.bariwal@irisbusiness.com processing_time=120.7763s
+2026-04-01 08:18:09 - root - INFO - Request: POST http://iriscopilot.irisbusiness.com/api/v1/content-generation/generate user_id=kunal.bariwal@irisbusiness.com
+2026-04-01 08:18:09 - app.routers.content_generation - INFO - Received content generation request for document 33bee607-6d16-4e8a-8e47-dac530c53a60, conversation_id: None
+2026-04-01 08:18:09 - app.routers.content_generation - INFO - Content request: Based on the ongoing crisis in the middle east, specifically the conflict between US, Israel and Iran - provide a narrative on what impact it will have on the company and what risk management strategi...
+2026-04-01 08:18:09 - app.routers.content_generation - INFO - Generated new conversation_id: 8773db15-1b2c-4d54-8085-76d94f7aba17
+2026-04-01 08:18:09 - app.services.content_generation - INFO - Starting content generation for document 33bee607-6d16-4e8a-8e47-dac530c53a60
+2026-04-01 08:18:10 - app.services.content_generation - INFO - Generated 3 search queries via function calling
+2026-04-01 08:18:10 - app.services.content_generation - INFO - Executing 3 queries in parallel (max 3 concurrent)
+2026-04-01 08:18:10 - app.services.content_generation - INFO - Executing query 1: Impact of US-Israel-Iran conflict on global supply chains and company operations
+2026-04-01 08:18:10 - app.services.chatbot - INFO - Processing query for document 33bee607-6d16-4e8a-8e47-dac530c53a60: Impact of US-Israel-Iran conflict on global supply chains and company operations
+2026-04-01 08:18:10 - app.services.token_tracker - INFO - Token tracking initialized for document: 33bee607-6d16-4e8a-8e47-dac530c53a60
+2026-04-01 08:18:10 - app.services.chatbot - INFO - Starting new conversation - adding system prompt
+2026-04-01 08:18:10 - app.services.chatbot - INFO - LLM iteration 1
+2026-04-01 08:18:11 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 1478, Output: 47, Total: 1525, Cost: $0.003332
+2026-04-01 08:18:11 - app.services.chatbot - INFO - LLM response (iteration 1): None
+2026-04-01 08:18:11 - app.services.chatbot - INFO - LLM requested 1 function calls
+2026-04-01 08:18:11 - app.services.chatbot - INFO - Function call arguments: {'query': 'Impact of US-Israel-Iran conflict on global supply chains and company operations', 'chunk_types': ['semantic_chunk', 'table_chunk'], 'data_category': 'consolidated'}
+2026-04-01 08:18:11 - app.services.chatbot - INFO - Executing function: combined_search with args: {'query': 'Impact of US-Israel-Iran conflict on global supply chains and company operations', 'chunk_types': ['semantic_chunk', 'table_chunk'], 'data_category': 'consolidated'}
+2026-04-01 08:18:11 - app.services.retrieval - INFO - Starting semantic search for document 33bee607-6d16-4e8a-8e47-dac530c53a60 with query: 'Impact of US-Israel-Iran conflict on global supply chains and company operations...'
+2026-04-01 08:18:11 - app.services.retrieval - WARNING - No vectors found for semantic search - document may not be processed yet
+2026-04-01 08:18:11 - app.services.retrieval - INFO - Starting table search for document 33bee607-6d16-4e8a-8e47-dac530c53a60 with query: 'Impact of US-Israel-Iran conflict on global supply chains and company operations...'
+2026-04-01 08:18:11 - app.services.retrieval - WARNING - No table vectors found for document 33bee607-6d16-4e8a-8e47-dac530c53a60
+2026-04-01 08:18:11 - app.services.chatbot - INFO - Executed combined_search in iteration 1, call 1: Found 0 sections and 0 tables
+2026-04-01 08:18:12 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 2160, Output: 70, Total: 2230, Cost: $0.004880
+2026-04-01 08:18:12 - app.services.chatbot - INFO - Evaluate and respond response: {"continue":"yes","remove_old_context_fully":"yes","feedback":"No relevant content about the impact of the US-Israel-Iran conflict on global supply chains and company operations was retrieved. Please search for broader geopolitical risk discussion, supply chain disruptions, or management commentary sections that may mention regional conflicts or global events.","final_answer":null}
+2026-04-01 08:18:12 - app.services.chatbot - INFO - Evaluate and respond result: continue=yes, remove_old_context_fully=yes
+2026-04-01 08:18:12 - app.services.chatbot - INFO - Clearing function call context and continuing to iteration 2
+2026-04-01 08:18:12 - app.services.chatbot - INFO - Continuing to iteration 2 with feedback: No relevant content about the impact of the US-Israel-Iran conflict on global supply chains and company operations was retrieved. Please search for broader geopolitical risk discussion, supply chain disruptions, or management commentary sections that may mention regional conflicts or global events.
+2026-04-01 08:18:12 - app.services.chatbot - INFO - LLM iteration 2
+2026-04-01 08:18:13 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 1376, Output: 75, Total: 1451, Cost: $0.003352
+2026-04-01 08:18:13 - app.services.chatbot - INFO - LLM response (iteration 2): None
+2026-04-01 08:18:13 - app.services.chatbot - INFO - LLM requested 1 function calls
+2026-04-01 08:18:13 - app.services.chatbot - INFO - Function call arguments: {'query': 'geopolitical risks, global supply chain disruptions, regional conflicts (US-Israel-Iran), impact on operations, management commentary, risk factors', 'section_filters': ['Management Discussion and Analysis', 'Risk Factors', 'Directors Report', 'Outlook'], 'data_category': 'consolidated', 'retrieve_priority_tables': False}
+2026-04-01 08:18:13 - app.services.chatbot - INFO - Executing function: combined_search with args: {'query': 'geopolitical risks, global supply chain disruptions, regional conflicts (US-Israel-Iran), impact on operations, management commentary, risk factors', 'section_filters': ['Management Discussion and Analysis', 'Risk Factors', 'Directors Report', 'Outlook'], 'data_category': 'consolidated', 'retrieve_priority_tables': False}
+2026-04-01 08:18:13 - app.services.retrieval - INFO - Starting semantic search for document 33bee607-6d16-4e8a-8e47-dac530c53a60 with query: 'geopolitical risks, global supply chain disruptions, regional conflicts (US-Israel-Iran), impact on ...'
+2026-04-01 08:18:13 - app.services.retrieval - INFO - No chunk_types specified, searching all chunk types
+2026-04-01 08:18:13 - app.services.retrieval - INFO - Applying section filters: ['Management Discussion and Analysis', 'Risk Factors', 'Directors Report', 'Outlook']
+2026-04-01 08:18:13 - app.services.retrieval - WARNING - No vectors found for semantic search - document may not be processed yet
+2026-04-01 08:18:13 - app.services.retrieval - INFO - Starting table search for document 33bee607-6d16-4e8a-8e47-dac530c53a60 with query: 'geopolitical risks, global supply chain disruptions, regional conflicts (US-Israel-Iran), impact on ...'
+2026-04-01 08:18:13 - app.services.retrieval - WARNING - No table vectors found for document 33bee607-6d16-4e8a-8e47-dac530c53a60
+2026-04-01 08:18:13 - app.services.chatbot - INFO - Executed combined_search in iteration 2, call 1: Found 0 sections and 0 tables
+2026-04-01 08:18:15 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 2130, Output: 91, Total: 2221, Cost: $0.004988
+2026-04-01 08:18:15 - app.services.chatbot - INFO - Evaluate and respond response: {"continue":"yes","remove_old_context_fully":"no","feedback":"No content or results were found for the search. Please confirm the document ID has been processed. If processed, broaden the search to include all sections and look for any discussion related to geopolitical events, supply chain disruptions, regional conflict impacts, or risk disclosures, without restricting to specific management sections. Check for any mentions in notes to accounts or general commentary.","final_answer":null}
+2026-04-01 08:18:15 - app.services.chatbot - INFO - Evaluate and respond result: continue=yes, remove_old_context_fully=no
+2026-04-01 08:18:15 - app.services.chatbot - INFO - Continuing to iteration 3 with feedback: No content or results were found for the search. Please confirm the document ID has been processed. If processed, broaden the search to include all sections and look for any discussion related to geopolitical events, supply chain disruptions, regional conflict impacts, or risk disclosures, without restricting to specific management sections. Check for any mentions in notes to accounts or general commentary.
+2026-04-01 08:18:15 - app.services.chatbot - INFO - LLM iteration 3
+2026-04-01 08:18:16 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 1736, Output: 92, Total: 1828, Cost: $0.004208
+2026-04-01 08:18:16 - app.services.chatbot - INFO - LLM response (iteration 3): After searching the document, there is no content or commentary regarding the impact of the US-Israel-Iran conflict, geopolitical risks, global supply chain disruptions, or related operational impacts. There is also no broader discussion on risk factors or supply chain challenges in management commentary or other relevant sections.
+
+If you have other documents or want to narrow down the search criteria, please let me know. Currently, this document does not contain relevant information on the topic requested.
+2026-04-01 08:18:16 - app.services.chatbot - INFO - No tool calls, so final answer is the message content
+2026-04-01 08:18:16 - app.services.chatbot - WARNING - Reached max iterations (3) without final answer - generating response with accumulated context
+2026-04-01 08:18:17 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 1397, Output: 69, Total: 1466, Cost: $0.003346
+2026-04-01 08:18:17 - app.services.chatbot - INFO - Generated final answer using accumulated context after 3 iterations
+2026-04-01 08:18:17 - app.services.token_tracker - INFO - Token usage saved to processed_docs/33bee607-6d16-4e8a-8e47-dac530c53a60/token_usage.json
+2026-04-01 08:18:17 - app.services.chatbot - INFO - Extracted metadata for 0 unique sources
+2026-04-01 08:18:17 - app.services.content_generation - INFO - Executing query 2: Risk management strategies for companies facing geopolitical instability in the Middle East
+2026-04-01 08:18:17 - app.services.chatbot - INFO - Processing query for document 33bee607-6d16-4e8a-8e47-dac530c53a60: Risk management strategies for companies facing geopolitical instability in the Middle East
+2026-04-01 08:18:17 - app.services.token_tracker - INFO - Token tracking initialized for document: 33bee607-6d16-4e8a-8e47-dac530c53a60
+2026-04-01 08:18:17 - app.services.chatbot - INFO - Starting new conversation - adding system prompt
+2026-04-01 08:18:17 - app.services.chatbot - INFO - LLM iteration 1
+2026-04-01 08:18:17 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 1475, Output: 34, Total: 1509, Cost: $0.003222
+2026-04-01 08:18:17 - app.services.chatbot - INFO - LLM response (iteration 1): None
+2026-04-01 08:18:17 - app.services.chatbot - INFO - LLM requested 1 function calls
+2026-04-01 08:18:17 - app.services.chatbot - INFO - Function call arguments: {'query': 'Risk management strategies for companies facing geopolitical instability in the Middle East', 'data_category': 'consolidated'}
+2026-04-01 08:18:17 - app.services.chatbot - INFO - Executing function: combined_search with args: {'query': 'Risk management strategies for companies facing geopolitical instability in the Middle East', 'data_category': 'consolidated'}
+2026-04-01 08:18:17 - app.services.retrieval - INFO - Starting semantic search for document 33bee607-6d16-4e8a-8e47-dac530c53a60 with query: 'Risk management strategies for companies facing geopolitical instability in the Middle East...'
+2026-04-01 08:18:17 - app.services.retrieval - INFO - No chunk_types specified, searching all chunk types
+2026-04-01 08:18:18 - app.services.retrieval - WARNING - No vectors found for semantic search - document may not be processed yet
+2026-04-01 08:18:18 - app.services.retrieval - INFO - Starting table search for document 33bee607-6d16-4e8a-8e47-dac530c53a60 with query: 'Risk management strategies for companies facing geopolitical instability in the Middle East...'
+2026-04-01 08:18:18 - app.services.retrieval - WARNING - No table vectors found for document 33bee607-6d16-4e8a-8e47-dac530c53a60
+2026-04-01 08:18:18 - app.services.chatbot - INFO - Executed combined_search in iteration 1, call 1: Found 0 sections and 0 tables
+2026-04-01 08:18:19 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 2123, Output: 64, Total: 2187, Cost: $0.004758
+2026-04-01 08:18:19 - app.services.chatbot - INFO - Evaluate and respond response: {"continue":"yes","remove_old_context_fully":"no","feedback":"No relevant information was found in this iteration. Try searching for risk management strategies, geopolitical instability, Middle East, and related terms individually. Also, consider searching in both standalone and consolidated categories to cover all possible mentions.","final_answer":null}
+2026-04-01 08:18:19 - app.services.chatbot - INFO - Evaluate and respond result: continue=yes, remove_old_context_fully=no
+2026-04-01 08:18:19 - app.services.chatbot - INFO - Continuing to iteration 2 with feedback: No relevant information was found in this iteration. Try searching for risk management strategies, geopolitical instability, Middle East, and related terms individually. Also, consider searching in both standalone and consolidated categories to cover all possible mentions.
+2026-04-01 08:18:19 - app.services.chatbot - INFO - LLM iteration 2
+2026-04-01 08:18:20 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 1752, Output: 83, Total: 1835, Cost: $0.004168
+2026-04-01 08:18:20 - app.services.chatbot - INFO - LLM response (iteration 2): None
+2026-04-01 08:18:20 - app.services.chatbot - INFO - LLM requested 3 function calls
+2026-04-01 08:18:20 - app.services.chatbot - INFO - Function call arguments: {'query': 'risk management strategies', 'data_category': 'both'}
+2026-04-01 08:18:20 - app.services.chatbot - INFO - Executing function: combined_search with args: {'query': 'risk management strategies', 'data_category': 'both'}
+2026-04-01 08:18:20 - app.services.retrieval - INFO - Starting semantic search for document 33bee607-6d16-4e8a-8e47-dac530c53a60 with query: 'risk management strategies...'
+2026-04-01 08:18:20 - app.services.retrieval - INFO - No chunk_types specified, searching all chunk types
+2026-04-01 08:18:20 - app.services.retrieval - WARNING - No vectors found for semantic search - document may not be processed yet
+2026-04-01 08:18:20 - app.services.retrieval - INFO - Starting table search for document 33bee607-6d16-4e8a-8e47-dac530c53a60 with query: 'risk management strategies...'
+2026-04-01 08:18:20 - app.services.retrieval - WARNING - No table vectors found for document 33bee607-6d16-4e8a-8e47-dac530c53a60
+2026-04-01 08:18:20 - app.services.chatbot - INFO - Executed combined_search in iteration 2, call 1: Found 0 sections and 0 tables
+2026-04-01 08:18:20 - app.services.chatbot - INFO - Function call arguments: {'query': 'geopolitical instability', 'data_category': 'both'}
+2026-04-01 08:18:20 - app.services.chatbot - INFO - Executing function: combined_search with args: {'query': 'geopolitical instability', 'data_category': 'both'}
+2026-04-01 08:18:20 - app.services.retrieval - INFO - Starting semantic search for document 33bee607-6d16-4e8a-8e47-dac530c53a60 with query: 'geopolitical instability...'
+2026-04-01 08:18:20 - app.services.retrieval - INFO - No chunk_types specified, searching all chunk types
+2026-04-01 08:18:20 - app.services.retrieval - WARNING - No vectors found for semantic search - document may not be processed yet
+2026-04-01 08:18:20 - app.services.retrieval - INFO - Starting table search for document 33bee607-6d16-4e8a-8e47-dac530c53a60 with query: 'geopolitical instability...'
+2026-04-01 08:18:20 - app.services.retrieval - WARNING - No table vectors found for document 33bee607-6d16-4e8a-8e47-dac530c53a60
+2026-04-01 08:18:20 - app.services.chatbot - INFO - Executed combined_search in iteration 2, call 2: Found 0 sections and 0 tables
+2026-04-01 08:18:20 - app.services.chatbot - INFO - Function call arguments: {'query': 'Middle East', 'data_category': 'both'}
+2026-04-01 08:18:20 - app.services.chatbot - INFO - Executing function: combined_search with args: {'query': 'Middle East', 'data_category': 'both'}
+2026-04-01 08:18:20 - app.services.retrieval - INFO - Starting semantic search for document 33bee607-6d16-4e8a-8e47-dac530c53a60 with query: 'Middle East...'
+2026-04-01 08:18:20 - app.services.retrieval - INFO - No chunk_types specified, searching all chunk types
+2026-04-01 08:18:20 - app.services.retrieval - WARNING - No vectors found for semantic search - document may not be processed yet
+2026-04-01 08:18:20 - app.services.retrieval - INFO - Starting table search for document 33bee607-6d16-4e8a-8e47-dac530c53a60 with query: 'Middle East...'
+2026-04-01 08:18:21 - app.services.retrieval - WARNING - No table vectors found for document 33bee607-6d16-4e8a-8e47-dac530c53a60
+2026-04-01 08:18:21 - app.services.chatbot - INFO - Executed combined_search in iteration 2, call 3: Found 0 sections and 0 tables
+2026-04-01 08:18:22 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 2831, Output: 83, Total: 2914, Cost: $0.006326
+2026-04-01 08:18:22 - app.services.chatbot - INFO - Evaluate and respond response: {"continue":"yes","remove_old_context_fully":"no","feedback":"No relevant information or context was retrieved regarding risk management strategies, geopolitical instability, or the Middle East. Try searching for related terms such as crisis management, political risks, regional risks, international operations, or supply chain risk. Consider broadening the search to sections like management discussion, risk disclosures, or corporate governance.","final_answer":null}
+2026-04-01 08:18:22 - app.services.chatbot - INFO - Evaluate and respond result: continue=yes, remove_old_context_fully=no
+2026-04-01 08:18:22 - app.services.chatbot - INFO - Continuing to iteration 3 with feedback: No relevant information or context was retrieved regarding risk management strategies, geopolitical instability, or the Middle East. Try searching for related terms such as crisis management, political risks, regional risks, international operations, or supply chain risk. Consider broadening the search to sections like management discussion, risk disclosures, or corporate governance.
+2026-04-01 08:18:22 - app.services.chatbot - INFO - LLM iteration 3
+2026-04-01 08:18:23 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 2447, Output: 81, Total: 2528, Cost: $0.005542
+2026-04-01 08:18:23 - app.services.chatbot - INFO - LLM response (iteration 3): No relevant information regarding risk management strategies for companies facing geopolitical instability in the Middle East was found in the document. There were no mentions of risk management strategies, geopolitical instability, or the Middle East in either the standalone or consolidated sections. 
+
+If you would like, I can assist with general best practices for risk management in such situations based on industry standards, or you can provide another document for analysis.
+2026-04-01 08:18:23 - app.services.chatbot - INFO - No tool calls, so final answer is the message content
+2026-04-01 08:18:23 - app.services.chatbot - WARNING - Reached max iterations (3) without final answer - generating response with accumulated context
+2026-04-01 08:18:24 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 2105, Output: 86, Total: 2191, Cost: $0.004898
+2026-04-01 08:18:24 - app.services.chatbot - INFO - Generated final answer using accumulated context after 3 iterations
+2026-04-01 08:18:24 - app.services.token_tracker - INFO - Token usage saved to processed_docs/33bee607-6d16-4e8a-8e47-dac530c53a60/token_usage.json
+2026-04-01 08:18:24 - app.services.chatbot - INFO - Extracted metadata for 0 unique sources
+2026-04-01 08:18:24 - app.services.content_generation - INFO - Executing query 3: Financial and operational risks for companies due to Middle East crisis (2024)
+2026-04-01 08:18:24 - app.services.chatbot - INFO - Processing query for document 33bee607-6d16-4e8a-8e47-dac530c53a60: Financial and operational risks for companies due to Middle East crisis (2024)
+2026-04-01 08:18:24 - app.services.token_tracker - INFO - Token tracking initialized for document: 33bee607-6d16-4e8a-8e47-dac530c53a60
+2026-04-01 08:18:24 - app.services.chatbot - INFO - Starting new conversation - adding system prompt
+2026-04-01 08:18:24 - app.services.chatbot - INFO - LLM iteration 1
+2026-04-01 08:18:25 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 1478, Output: 42, Total: 1520, Cost: $0.003292
+2026-04-01 08:18:25 - app.services.chatbot - INFO - LLM response (iteration 1): None
+2026-04-01 08:18:25 - app.services.chatbot - INFO - LLM requested 1 function calls
+2026-04-01 08:18:25 - app.services.chatbot - INFO - Function call arguments: {'query': 'Financial and operational risks Middle East crisis 2024', 'chunk_types': ['semantic_chunk', 'table_chunk'], 'data_category': 'consolidated'}
+2026-04-01 08:18:25 - app.services.chatbot - INFO - Executing function: combined_search with args: {'query': 'Financial and operational risks Middle East crisis 2024', 'chunk_types': ['semantic_chunk', 'table_chunk'], 'data_category': 'consolidated'}
+2026-04-01 08:18:25 - app.services.retrieval - INFO - Starting semantic search for document 33bee607-6d16-4e8a-8e47-dac530c53a60 with query: 'Financial and operational risks Middle East crisis 2024...'
+2026-04-01 08:18:25 - app.services.retrieval - WARNING - No vectors found for semantic search - document may not be processed yet
+2026-04-01 08:18:25 - app.services.retrieval - INFO - Starting table search for document 33bee607-6d16-4e8a-8e47-dac530c53a60 with query: 'Financial and operational risks Middle East crisis 2024...'
+2026-04-01 08:18:25 - app.services.retrieval - WARNING - No table vectors found for document 33bee607-6d16-4e8a-8e47-dac530c53a60
+2026-04-01 08:18:25 - app.services.chatbot - INFO - Executed combined_search in iteration 1, call 1: Found 0 sections and 0 tables
+2026-04-01 08:18:26 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 2144, Output: 69, Total: 2213, Cost: $0.004840
+2026-04-01 08:18:26 - app.services.chatbot - INFO - Evaluate and respond response: {"continue":"yes","remove_old_context_fully":"no","feedback":"There were zero results for both semantic and table searches related to financial and operational risks due to the Middle East crisis (2024). Try expanding the search to include broader risk discussions, geopolitical impacts, or risk management disclosures to locate relevant information.","final_answer":null}
+2026-04-01 08:18:26 - app.services.chatbot - INFO - Evaluate and respond result: continue=yes, remove_old_context_fully=no
+2026-04-01 08:18:26 - app.services.chatbot - INFO - Continuing to iteration 2 with feedback: There were zero results for both semantic and table searches related to financial and operational risks due to the Middle East crisis (2024). Try expanding the search to include broader risk discussions, geopolitical impacts, or risk management disclosures to locate relevant information.
+2026-04-01 08:18:26 - app.services.chatbot - INFO - LLM iteration 2
+2026-04-01 08:18:28 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 1765, Output: 94, Total: 1859, Cost: $0.004282
+2026-04-01 08:18:28 - app.services.chatbot - INFO - LLM response (iteration 2): There are no results directly addressing financial and operational risks for companies due to the Middle East crisis (2024) in the document. This includes both semantic content and structured tables, indicating that the document does not explicitly discuss this specific risk or related impacts.
+
+If you require broader risk disclosures, geopolitical impacts, or general risk management information, please let me know so I can expand the search further to include general risk discussions or related risk management disclosures found in the document.
+2026-04-01 08:18:28 - app.services.chatbot - INFO - No tool calls, so final answer is the message content
+2026-04-01 08:18:28 - app.services.token_tracker - INFO - Token usage saved to processed_docs/33bee607-6d16-4e8a-8e47-dac530c53a60/token_usage.json
+2026-04-01 08:18:28 - app.services.chatbot - INFO - Extracted metadata for 0 unique sources
+2026-04-01 08:18:30 - app.services.content_generation - INFO - Content generation completed successfully in 21.21s
+2026-04-01 08:18:30 - app.services.content_generation - INFO - Total tokens used: 29988 input, 1177 output
+2026-04-01 08:18:30 - app.services.content_generation - INFO - Total cost: $0.095119
+2026-04-01 08:18:30 - app.services.content_generation - INFO - Content saved to: /app/results/content-generation/8773db15-1b2c-4d54-8085-76d94f7aba17_20260401_081830_content.md
+2026-04-01 08:18:30 - app.services.content_generation - INFO - Response saved to: /app/results/content-generation/8773db15-1b2c-4d54-8085-76d94f7aba17_20260401_081830_response.json
+2026-04-01 08:18:30 - app.services.content_generation - INFO - ✅ Results saved successfully:
+2026-04-01 08:18:30 - app.services.content_generation - INFO -    📄 Content: /app/results/content-generation/8773db15-1b2c-4d54-8085-76d94f7aba17_20260401_081830_content.md
+2026-04-01 08:18:30 - app.services.content_generation - INFO -    📊 Response: /app/results/content-generation/8773db15-1b2c-4d54-8085-76d94f7aba17_20260401_081830_response.json
+2026-04-01 08:18:30 - app.routers.content_generation - INFO - Content generation completed for document 33bee607-6d16-4e8a-8e47-dac530c53a60 in 21.21s
+2026-04-01 08:18:30 - app.routers.content_generation - INFO - Generated 3 queries and consulted 3 sources
+2026-04-01 08:18:30 - app.routers.content_generation - INFO - Input tokens: 29988, Output tokens: 1177, Total cost: $0.095119
+2026-04-01 08:18:30 - root - INFO - Response: 200 user_id=kunal.bariwal@irisbusiness.com processing_time=21.5538s
+2026-04-01 09:05:24 - root - INFO - Request: POST http://iriscopilot.irisbusiness.com/api/v1/content-generation/generate user_id=kunal.bariwal@irisbusiness.com
+2026-04-01 09:05:24 - app.routers.content_generation - INFO - Received content generation request for document 33bee607-6d16-4e8a-8e47-dac530c53a60, conversation_id: 8773db15-1b2c-4d54-8085-76d94f7aba17
+2026-04-01 09:05:24 - app.routers.content_generation - INFO - Content request: provide a short narrative about company's performance for the reporting period
+2026-04-01 09:05:24 - app.routers.content_generation - INFO - Using provided conversation_id: 8773db15-1b2c-4d54-8085-76d94f7aba17
+2026-04-01 09:05:24 - app.services.content_generation - INFO - Starting content generation for document 33bee607-6d16-4e8a-8e47-dac530c53a60
+2026-04-01 09:05:25 - app.services.content_generation - INFO - Generated 3 search queries via function calling
+2026-04-01 09:05:25 - app.services.content_generation - INFO - Executing 3 queries in parallel (max 3 concurrent)
+2026-04-01 09:05:25 - app.services.content_generation - INFO - Executing query 1: Find summary of company performance for the reporting period
+2026-04-01 09:05:25 - app.services.chatbot - INFO - Processing query for document 33bee607-6d16-4e8a-8e47-dac530c53a60: Find summary of company performance for the reporting period
+2026-04-01 09:05:25 - app.services.token_tracker - INFO - Token tracking initialized for document: 33bee607-6d16-4e8a-8e47-dac530c53a60
+2026-04-01 09:05:25 - app.services.chatbot - INFO - Starting new conversation - adding system prompt
+2026-04-01 09:05:25 - app.services.chatbot - INFO - LLM iteration 1
+2026-04-01 09:05:26 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 1472, Output: 46, Total: 1518, Cost: $0.003312
+2026-04-01 09:05:26 - app.services.chatbot - INFO - LLM response (iteration 1): None
+2026-04-01 09:05:26 - app.services.chatbot - INFO - LLM requested 1 function calls
+2026-04-01 09:05:26 - app.services.chatbot - INFO - Function call arguments: {'query': 'summary of company performance for the reporting period', 'chunk_types': ['semantic_chunk', 'table_chunk'], 'data_category': 'consolidated', 'retrieve_priority_tables': True}
+2026-04-01 09:05:26 - app.services.chatbot - INFO - Executing function: combined_search with args: {'query': 'summary of company performance for the reporting period', 'chunk_types': ['semantic_chunk', 'table_chunk'], 'data_category': 'consolidated', 'retrieve_priority_tables': True}
+2026-04-01 09:05:26 - app.services.retrieval - INFO - Starting semantic search for document 33bee607-6d16-4e8a-8e47-dac530c53a60 with query: 'summary of company performance for the reporting period...'
+2026-04-01 09:05:27 - app.services.retrieval - WARNING - No vectors found for semantic search - document may not be processed yet
+2026-04-01 09:05:27 - app.services.retrieval - INFO - Starting table search for document 33bee607-6d16-4e8a-8e47-dac530c53a60 with query: 'summary of company performance for the reporting period...'
+2026-04-01 09:05:27 - app.services.retrieval - WARNING - No table vectors found for document 33bee607-6d16-4e8a-8e47-dac530c53a60
+2026-04-01 09:05:27 - app.services.chatbot - INFO - Executed combined_search in iteration 1, call 1: Found 0 sections and 0 tables
+2026-04-01 09:05:28 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 2140, Output: 67, Total: 2207, Cost: $0.004816
+2026-04-01 09:05:28 - app.services.chatbot - INFO - Evaluate and respond response: {"continue":"yes","remove_old_context_fully":"no","feedback":"No performance summary or related financial statements were found. Try searching for management discussion and analysis, board report, or directors' report. Also, consider looking specifically for profit and loss, balance sheet, or financial highlights in consolidated data.","final_answer":null}
+2026-04-01 09:05:28 - app.services.chatbot - INFO - Evaluate and respond result: continue=yes, remove_old_context_fully=no
+2026-04-01 09:05:28 - app.services.chatbot - INFO - Continuing to iteration 2 with feedback: No performance summary or related financial statements were found. Try searching for management discussion and analysis, board report, or directors' report. Also, consider looking specifically for profit and loss, balance sheet, or financial highlights in consolidated data.
+2026-04-01 09:05:28 - app.services.chatbot - INFO - LLM iteration 2
+2026-04-01 09:05:29 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 1760, Output: 83, Total: 1843, Cost: $0.004184
+2026-04-01 09:05:29 - app.services.chatbot - INFO - LLM response (iteration 2): No summary of company performance or related financial statements (such as profit and loss, balance sheet, or performance highlights) were found in the document. Additionally, there is no management discussion and analysis, board report, or directors' report available in the consolidated section for this reporting period. If you have access to other sections or a different version of the document, please provide them for a more detailed performance summary.
+2026-04-01 09:05:29 - app.services.chatbot - INFO - No tool calls, so final answer is the message content
+2026-04-01 09:05:29 - app.services.token_tracker - INFO - Token usage saved to processed_docs/33bee607-6d16-4e8a-8e47-dac530c53a60/token_usage.json
+2026-04-01 09:05:29 - app.services.chatbot - INFO - Extracted metadata for 0 unique sources
+2026-04-01 09:05:29 - app.services.content_generation - INFO - Executing query 2: Locate key financial highlights for the reporting period
+2026-04-01 09:05:29 - app.services.chatbot - INFO - Processing query for document 33bee607-6d16-4e8a-8e47-dac530c53a60: Locate key financial highlights for the reporting period
+2026-04-01 09:05:29 - app.services.token_tracker - INFO - Token tracking initialized for document: 33bee607-6d16-4e8a-8e47-dac530c53a60
+2026-04-01 09:05:29 - app.services.chatbot - INFO - Starting new conversation - adding system prompt
+2026-04-01 09:05:29 - app.services.chatbot - INFO - LLM iteration 1
+2026-04-01 09:05:30 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 1471, Output: 35, Total: 1506, Cost: $0.003222
+2026-04-01 09:05:30 - app.services.chatbot - INFO - LLM response (iteration 1): None
+2026-04-01 09:05:30 - app.services.chatbot - INFO - LLM requested 1 function calls
+2026-04-01 09:05:30 - app.services.chatbot - INFO - Function call arguments: {'query': 'key financial highlights for the reporting period', 'data_category': 'consolidated', 'retrieve_priority_tables': True}
+2026-04-01 09:05:30 - app.services.chatbot - INFO - Executing function: combined_search with args: {'query': 'key financial highlights for the reporting period', 'data_category': 'consolidated', 'retrieve_priority_tables': True}
+2026-04-01 09:05:30 - app.services.retrieval - INFO - Starting semantic search for document 33bee607-6d16-4e8a-8e47-dac530c53a60 with query: 'key financial highlights for the reporting period...'
+2026-04-01 09:05:30 - app.services.retrieval - INFO - No chunk_types specified, searching all chunk types
+2026-04-01 09:05:30 - app.services.retrieval - WARNING - No vectors found for semantic search - document may not be processed yet
+2026-04-01 09:05:30 - app.services.retrieval - INFO - Starting table search for document 33bee607-6d16-4e8a-8e47-dac530c53a60 with query: 'key financial highlights for the reporting period...'
+2026-04-01 09:05:30 - app.services.retrieval - WARNING - No table vectors found for document 33bee607-6d16-4e8a-8e47-dac530c53a60
+2026-04-01 09:05:30 - app.services.chatbot - INFO - Executed combined_search in iteration 1, call 1: Found 0 sections and 0 tables
+2026-04-01 09:05:31 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 2113, Output: 74, Total: 2187, Cost: $0.004818
+2026-04-01 09:05:31 - app.services.chatbot - INFO - Evaluate and respond response: {"continue":"yes","remove_old_context_fully":"yes","feedback":"No data was retrieved from the document. Please attempt to locate financial highlights using alternative search terms such as 'financial summary', 'performance overview', or by searching for core financial statement tables (Profit & Loss, Balance Sheet, Cash Flow Statement) for the reporting period.","final_answer":null}
+2026-04-01 09:05:31 - app.services.chatbot - INFO - Evaluate and respond result: continue=yes, remove_old_context_fully=yes
+2026-04-01 09:05:31 - app.services.chatbot - INFO - Clearing function call context and continuing to iteration 2
+2026-04-01 09:05:31 - app.services.chatbot - INFO - Continuing to iteration 2 with feedback: No data was retrieved from the document. Please attempt to locate financial highlights using alternative search terms such as 'financial summary', 'performance overview', or by searching for core financial statement tables (Profit & Loss, Balance Sheet, Cash Flow Statement) for the reporting period.
+2026-04-01 09:05:31 - app.services.chatbot - INFO - LLM iteration 2
+2026-04-01 09:05:33 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 1373, Output: 244, Total: 1617, Cost: $0.004698
+2026-04-01 09:05:33 - app.services.chatbot - INFO - LLM response (iteration 2): None
+2026-04-01 09:05:33 - app.services.chatbot - INFO - LLM requested 6 function calls
+2026-04-01 09:05:33 - app.services.chatbot - INFO - Function call arguments: {'query': 'financial highlights', 'chunk_types': ['semantic_chunk', 'table_chunk'], 'data_category': 'consolidated', 'retrieve_priority_tables': True}
+2026-04-01 09:05:33 - app.services.chatbot - INFO - Executing function: combined_search with args: {'query': 'financial highlights', 'chunk_types': ['semantic_chunk', 'table_chunk'], 'data_category': 'consolidated', 'retrieve_priority_tables': True}
+2026-04-01 09:05:33 - app.services.retrieval - INFO - Starting semantic search for document 33bee607-6d16-4e8a-8e47-dac530c53a60 with query: 'financial highlights...'
+2026-04-01 09:05:33 - app.services.retrieval - WARNING - No vectors found for semantic search - document may not be processed yet
+2026-04-01 09:05:33 - app.services.retrieval - INFO - Starting table search for document 33bee607-6d16-4e8a-8e47-dac530c53a60 with query: 'financial highlights...'
+2026-04-01 09:05:33 - app.services.retrieval - WARNING - No table vectors found for document 33bee607-6d16-4e8a-8e47-dac530c53a60
+2026-04-01 09:05:33 - app.services.chatbot - INFO - Executed combined_search in iteration 2, call 1: Found 0 sections and 0 tables
+2026-04-01 09:05:33 - app.services.chatbot - INFO - Function call arguments: {'query': 'financial summary', 'chunk_types': ['semantic_chunk', 'table_chunk'], 'data_category': 'consolidated', 'retrieve_priority_tables': True}
+2026-04-01 09:05:33 - app.services.chatbot - INFO - Executing function: combined_search with args: {'query': 'financial summary', 'chunk_types': ['semantic_chunk', 'table_chunk'], 'data_category': 'consolidated', 'retrieve_priority_tables': True}
+2026-04-01 09:05:33 - app.services.retrieval - INFO - Starting semantic search for document 33bee607-6d16-4e8a-8e47-dac530c53a60 with query: 'financial summary...'
+2026-04-01 09:05:33 - app.services.retrieval - WARNING - No vectors found for semantic search - document may not be processed yet
+2026-04-01 09:05:33 - app.services.retrieval - INFO - Starting table search for document 33bee607-6d16-4e8a-8e47-dac530c53a60 with query: 'financial summary...'
+2026-04-01 09:05:33 - app.services.retrieval - WARNING - No table vectors found for document 33bee607-6d16-4e8a-8e47-dac530c53a60
+2026-04-01 09:05:33 - app.services.chatbot - INFO - Executed combined_search in iteration 2, call 2: Found 0 sections and 0 tables
+2026-04-01 09:05:33 - app.services.chatbot - INFO - Function call arguments: {'query': 'performance overview', 'chunk_types': ['semantic_chunk', 'table_chunk'], 'data_category': 'consolidated', 'retrieve_priority_tables': True}
+2026-04-01 09:05:33 - app.services.chatbot - INFO - Executing function: combined_search with args: {'query': 'performance overview', 'chunk_types': ['semantic_chunk', 'table_chunk'], 'data_category': 'consolidated', 'retrieve_priority_tables': True}
+2026-04-01 09:05:33 - app.services.retrieval - INFO - Starting semantic search for document 33bee607-6d16-4e8a-8e47-dac530c53a60 with query: 'performance overview...'
+2026-04-01 09:05:34 - app.services.retrieval - WARNING - No vectors found for semantic search - document may not be processed yet
+2026-04-01 09:05:34 - app.services.retrieval - INFO - Starting table search for document 33bee607-6d16-4e8a-8e47-dac530c53a60 with query: 'performance overview...'
+2026-04-01 09:05:34 - app.services.retrieval - WARNING - No table vectors found for document 33bee607-6d16-4e8a-8e47-dac530c53a60
+2026-04-01 09:05:34 - app.services.chatbot - INFO - Executed combined_search in iteration 2, call 3: Found 0 sections and 0 tables
+2026-04-01 09:05:34 - app.services.chatbot - INFO - Function call arguments: {'query': 'Profit and Loss', 'chunk_types': ['table_chunk'], 'data_category': 'consolidated', 'retrieve_priority_tables': True}
+2026-04-01 09:05:34 - app.services.chatbot - INFO - Executing function: combined_search with args: {'query': 'Profit and Loss', 'chunk_types': ['table_chunk'], 'data_category': 'consolidated', 'retrieve_priority_tables': True}
+2026-04-01 09:05:34 - app.services.retrieval - INFO - Starting semantic search for document 33bee607-6d16-4e8a-8e47-dac530c53a60 with query: 'Profit and Loss...'
+2026-04-01 09:05:34 - app.services.retrieval - WARNING - No vectors found for semantic search - document may not be processed yet
+2026-04-01 09:05:34 - app.services.retrieval - INFO - Starting table search for document 33bee607-6d16-4e8a-8e47-dac530c53a60 with query: 'Profit and Loss...'
+2026-04-01 09:05:34 - app.services.retrieval - WARNING - No table vectors found for document 33bee607-6d16-4e8a-8e47-dac530c53a60
+2026-04-01 09:05:34 - app.services.chatbot - INFO - Executed combined_search in iteration 2, call 4: Found 0 sections and 0 tables
+2026-04-01 09:05:34 - app.services.chatbot - INFO - Function call arguments: {'query': 'Balance Sheet', 'chunk_types': ['table_chunk'], 'data_category': 'consolidated', 'retrieve_priority_tables': True}
+2026-04-01 09:05:34 - app.services.chatbot - INFO - Executing function: combined_search with args: {'query': 'Balance Sheet', 'chunk_types': ['table_chunk'], 'data_category': 'consolidated', 'retrieve_priority_tables': True}
+2026-04-01 09:05:34 - app.services.retrieval - INFO - Starting semantic search for document 33bee607-6d16-4e8a-8e47-dac530c53a60 with query: 'Balance Sheet...'
+2026-04-01 09:05:34 - app.services.retrieval - WARNING - No vectors found for semantic search - document may not be processed yet
+2026-04-01 09:05:34 - app.services.retrieval - INFO - Starting table search for document 33bee607-6d16-4e8a-8e47-dac530c53a60 with query: 'Balance Sheet...'
+2026-04-01 09:05:34 - app.services.retrieval - WARNING - No table vectors found for document 33bee607-6d16-4e8a-8e47-dac530c53a60
+2026-04-01 09:05:34 - app.services.chatbot - INFO - Executed combined_search in iteration 2, call 5: Found 0 sections and 0 tables
+2026-04-01 09:05:34 - app.services.chatbot - INFO - Function call arguments: {'query': 'Cash Flow Statement', 'chunk_types': ['table_chunk'], 'data_category': 'consolidated', 'retrieve_priority_tables': True}
+2026-04-01 09:05:34 - app.services.chatbot - INFO - Executing function: combined_search with args: {'query': 'Cash Flow Statement', 'chunk_types': ['table_chunk'], 'data_category': 'consolidated', 'retrieve_priority_tables': True}
+2026-04-01 09:05:34 - app.services.retrieval - INFO - Starting semantic search for document 33bee607-6d16-4e8a-8e47-dac530c53a60 with query: 'Cash Flow Statement...'
+2026-04-01 09:05:34 - app.services.retrieval - WARNING - No vectors found for semantic search - document may not be processed yet
+2026-04-01 09:05:34 - app.services.retrieval - INFO - Starting table search for document 33bee607-6d16-4e8a-8e47-dac530c53a60 with query: 'Cash Flow Statement...'
+2026-04-01 09:05:35 - app.services.retrieval - WARNING - No table vectors found for document 33bee607-6d16-4e8a-8e47-dac530c53a60
+2026-04-01 09:05:35 - app.services.chatbot - INFO - Executed combined_search in iteration 2, call 6: Found 0 sections and 0 tables
+2026-04-01 09:05:36 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 3312, Output: 74, Total: 3386, Cost: $0.007216
+2026-04-01 09:05:36 - app.services.chatbot - INFO - Evaluate and respond response: {"continue":"yes","remove_old_context_fully":"no","feedback":"No financial data or context was retrieved from the document, including core financial tables and key highlights. Attempt retrieval using broader queries like 'results', 'reporting period', or explore document structure for executive summary or director's report sections. Also, verify document processing status.","final_answer":null}
+2026-04-01 09:05:36 - app.services.chatbot - INFO - Evaluate and respond result: continue=yes, remove_old_context_fully=no
+2026-04-01 09:05:36 - app.services.chatbot - INFO - Continuing to iteration 3 with feedback: No financial data or context was retrieved from the document, including core financial tables and key highlights. Attempt retrieval using broader queries like 'results', 'reporting period', or explore document structure for executive summary or director's report sections. Also, verify document processing status.
+2026-04-01 09:05:36 - app.services.chatbot - INFO - LLM iteration 3
+2026-04-01 09:05:37 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 2750, Output: 138, Total: 2888, Cost: $0.006604
+2026-04-01 09:05:37 - app.services.chatbot - INFO - LLM response (iteration 3): Key financial highlights for the reporting period could not be retrieved because the document (ID: 33bee607-6d16-4e8a-8e47-dac530c53a60) does not contain processed vectors or tables for search. This means that neither core financial statement tables (Profit & Loss, Balance Sheet, Cash Flow Statement) nor summary sections such as "financial highlights," "financial summary," or "performance overview" are accessible for extraction.
+
+If you have access to another version of the file or can ensure it is properly processed for table and semantic search, please re-upload or re-process the document to enable analysis and retrieval of key financial highlights.
+2026-04-01 09:05:37 - app.services.chatbot - INFO - No tool calls, so final answer is the message content
+2026-04-01 09:05:37 - app.services.chatbot - WARNING - Reached max iterations (3) without final answer - generating response with accumulated context
+2026-04-01 09:05:39 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 2404, Output: 67, Total: 2471, Cost: $0.005344
+2026-04-01 09:05:39 - app.services.chatbot - INFO - Generated final answer using accumulated context after 3 iterations
+2026-04-01 09:05:39 - app.services.token_tracker - INFO - Token usage saved to processed_docs/33bee607-6d16-4e8a-8e47-dac530c53a60/token_usage.json
+2026-04-01 09:05:39 - app.services.chatbot - INFO - Extracted metadata for 0 unique sources
+2026-04-01 09:05:39 - app.services.content_generation - INFO - Executing query 3: Extract management discussion and analysis (MD&A) for the reporting period
+2026-04-01 09:05:39 - app.services.chatbot - INFO - Processing query for document 33bee607-6d16-4e8a-8e47-dac530c53a60: Extract management discussion and analysis (MD&A) for the reporting period
+2026-04-01 09:05:39 - app.services.token_tracker - INFO - Token tracking initialized for document: 33bee607-6d16-4e8a-8e47-dac530c53a60
+2026-04-01 09:05:39 - app.services.chatbot - INFO - Starting new conversation - adding system prompt
+2026-04-01 09:05:39 - app.services.chatbot - INFO - LLM iteration 1
+2026-04-01 09:05:40 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 1476, Output: 51, Total: 1527, Cost: $0.003360
+2026-04-01 09:05:40 - app.services.chatbot - INFO - LLM response (iteration 1): None
+2026-04-01 09:05:40 - app.services.chatbot - INFO - LLM requested 1 function calls
+2026-04-01 09:05:40 - app.services.chatbot - INFO - Function call arguments: {'query': 'management discussion and analysis', 'chunk_types': ['semantic_chunk', 'table_chunk'], 'section_filters': ['Management Discussion and Analysis'], 'data_category': 'consolidated', 'retrieve_priority_tables': False}
+2026-04-01 09:05:40 - app.services.chatbot - INFO - Executing function: combined_search with args: {'query': 'management discussion and analysis', 'chunk_types': ['semantic_chunk', 'table_chunk'], 'section_filters': ['Management Discussion and Analysis'], 'data_category': 'consolidated', 'retrieve_priority_tables': False}
+2026-04-01 09:05:40 - app.services.retrieval - INFO - Starting semantic search for document 33bee607-6d16-4e8a-8e47-dac530c53a60 with query: 'management discussion and analysis...'
+2026-04-01 09:05:40 - app.services.retrieval - INFO - Applying section filters: ['Management Discussion and Analysis']
+2026-04-01 09:05:40 - app.services.retrieval - WARNING - No vectors found for semantic search - document may not be processed yet
+2026-04-01 09:05:40 - app.services.retrieval - INFO - Starting table search for document 33bee607-6d16-4e8a-8e47-dac530c53a60 with query: 'management discussion and analysis...'
+2026-04-01 09:05:40 - app.services.retrieval - WARNING - No table vectors found for document 33bee607-6d16-4e8a-8e47-dac530c53a60
+2026-04-01 09:05:40 - app.services.chatbot - INFO - Executed combined_search in iteration 1, call 1: Found 0 sections and 0 tables
+2026-04-01 09:05:41 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 2155, Output: 67, Total: 2222, Cost: $0.004846
+2026-04-01 09:05:41 - app.services.chatbot - INFO - Evaluate and respond response: {"continue":"yes","remove_old_context_fully":"yes","feedback":"No content was retrieved for management discussion and analysis (MD&A). Broaden search to include entire document without section filters and also check for synonyms, such as 'MD&A', 'Management Report', or 'Discussion of Results'.","final_answer":null}
+2026-04-01 09:05:41 - app.services.chatbot - INFO - Evaluate and respond result: continue=yes, remove_old_context_fully=yes
+2026-04-01 09:05:41 - app.services.chatbot - INFO - Clearing function call context and continuing to iteration 2
+2026-04-01 09:05:41 - app.services.chatbot - INFO - Continuing to iteration 2 with feedback: No content was retrieved for management discussion and analysis (MD&A). Broaden search to include entire document without section filters and also check for synonyms, such as 'MD&A', 'Management Report', or 'Discussion of Results'.
+2026-04-01 09:05:41 - app.services.chatbot - INFO - LLM iteration 2
+2026-04-01 09:05:42 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 1370, Output: 36, Total: 1406, Cost: $0.003028
+2026-04-01 09:05:42 - app.services.chatbot - INFO - LLM response (iteration 2): None
+2026-04-01 09:05:42 - app.services.chatbot - INFO - LLM requested 1 function calls
+2026-04-01 09:05:42 - app.services.chatbot - INFO - Function call arguments: {'query': 'Management discussion and analysis, MD&A, Management Report, Discussion of Results', 'data_category': 'consolidated'}
+2026-04-01 09:05:42 - app.services.chatbot - INFO - Executing function: combined_search with args: {'query': 'Management discussion and analysis, MD&A, Management Report, Discussion of Results', 'data_category': 'consolidated'}
+2026-04-01 09:05:42 - app.services.retrieval - INFO - Starting semantic search for document 33bee607-6d16-4e8a-8e47-dac530c53a60 with query: 'Management discussion and analysis, MD&A, Management Report, Discussion of Results...'
+2026-04-01 09:05:42 - app.services.retrieval - INFO - No chunk_types specified, searching all chunk types
+2026-04-01 09:05:42 - app.services.retrieval - WARNING - No vectors found for semantic search - document may not be processed yet
+2026-04-01 09:05:42 - app.services.retrieval - INFO - Starting table search for document 33bee607-6d16-4e8a-8e47-dac530c53a60 with query: 'Management discussion and analysis, MD&A, Management Report, Discussion of Results...'
+2026-04-01 09:05:42 - app.services.retrieval - WARNING - No table vectors found for document 33bee607-6d16-4e8a-8e47-dac530c53a60
+2026-04-01 09:05:42 - app.services.chatbot - INFO - Executed combined_search in iteration 2, call 1: Found 0 sections and 0 tables
+2026-04-01 09:05:43 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 2025, Output: 81, Total: 2106, Cost: $0.004698
+2026-04-01 09:05:43 - app.services.chatbot - INFO - Evaluate and respond response: {"continue":"yes","remove_old_context_fully":"yes","feedback":"No content has been retrieved from the document, possibly due to a processing issue. If possible, retry extraction using a broader approach (such as full-text or OCR extraction) across the entire document, without relying on vector or table processing, to locate any Management Discussion and Analysis or related management commentary sections.","final_answer":null}
+2026-04-01 09:05:43 - app.services.chatbot - INFO - Evaluate and respond result: continue=yes, remove_old_context_fully=yes
+2026-04-01 09:05:43 - app.services.chatbot - INFO - Clearing function call context and continuing to iteration 3
+2026-04-01 09:05:43 - app.services.chatbot - INFO - Continuing to iteration 3 with feedback: No content has been retrieved from the document, possibly due to a processing issue. If possible, retry extraction using a broader approach (such as full-text or OCR extraction) across the entire document, without relying on vector or table processing, to locate any Management Discussion and Analysis or related management commentary sections.
+2026-04-01 09:05:43 - app.services.chatbot - INFO - LLM iteration 3
+2026-04-01 09:05:44 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 1385, Output: 43, Total: 1428, Cost: $0.003114
+2026-04-01 09:05:44 - app.services.chatbot - INFO - LLM response (iteration 3): None
+2026-04-01 09:05:44 - app.services.chatbot - INFO - LLM requested 1 function calls
+2026-04-01 09:05:44 - app.services.chatbot - INFO - Function call arguments: {'query': 'Management Discussion and Analysis', 'chunk_types': ['semantic_chunk'], 'section_filters': [], 'data_category': 'not_applicable', 'retrieve_priority_tables': False}
+2026-04-01 09:05:44 - app.services.chatbot - INFO - Executing function: combined_search with args: {'query': 'Management Discussion and Analysis', 'chunk_types': ['semantic_chunk'], 'section_filters': [], 'data_category': 'not_applicable', 'retrieve_priority_tables': False}
+2026-04-01 09:05:44 - app.services.retrieval - INFO - Starting semantic search for document 33bee607-6d16-4e8a-8e47-dac530c53a60 with query: 'Management Discussion and Analysis...'
+2026-04-01 09:05:44 - app.services.retrieval - WARNING - No vectors found for semantic search - document may not be processed yet
+2026-04-01 09:05:44 - app.services.retrieval - INFO - Starting table search for document 33bee607-6d16-4e8a-8e47-dac530c53a60 with query: 'Management Discussion and Analysis...'
+2026-04-01 09:05:44 - app.services.retrieval - WARNING - No table vectors found for document 33bee607-6d16-4e8a-8e47-dac530c53a60
+2026-04-01 09:05:44 - app.services.chatbot - INFO - Executed combined_search in iteration 3, call 1: Found 0 sections and 0 tables
+2026-04-01 09:05:45 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 2047, Output: 68, Total: 2115, Cost: $0.004638
+2026-04-01 09:05:45 - app.services.chatbot - INFO - Evaluate and respond response: {"continue":"yes","remove_old_context_fully":"yes","feedback":"No content was retrieved. Retry extraction using a full-document scan or OCR extraction approach, aiming to locate any Management Discussion and Analysis or related management commentary sections. Use broader search terms, and do not rely solely on vector or table extraction.","final_answer":null}
+2026-04-01 09:05:45 - app.services.chatbot - INFO - Evaluate and respond result: continue=yes, remove_old_context_fully=yes
+2026-04-01 09:05:45 - app.services.chatbot - INFO - Clearing function call context and continuing to iteration 4
+2026-04-01 09:05:45 - app.services.chatbot - INFO - Continuing to iteration 4 with feedback: No content was retrieved. Retry extraction using a full-document scan or OCR extraction approach, aiming to locate any Management Discussion and Analysis or related management commentary sections. Use broader search terms, and do not rely solely on vector or table extraction.
+2026-04-01 09:05:45 - app.services.chatbot - WARNING - Reached max iterations (3) without final answer - generating response with accumulated context
+2026-04-01 09:05:47 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 978, Output: 186, Total: 1164, Cost: $0.003444
+2026-04-01 09:05:47 - app.services.chatbot - INFO - Generated final answer using accumulated context after 3 iterations
+2026-04-01 09:05:47 - app.services.token_tracker - INFO - Token usage saved to processed_docs/33bee607-6d16-4e8a-8e47-dac530c53a60/token_usage.json
+2026-04-01 09:05:47 - app.services.chatbot - INFO - Extracted metadata for 0 unique sources
+2026-04-01 09:05:51 - app.services.content_generation - INFO - Content generation completed successfully in 26.75s
+2026-04-01 09:05:51 - app.services.content_generation - INFO - Total tokens used: 31796 input, 1546 output
+2026-04-01 09:05:51 - app.services.content_generation - INFO - Total cost: $0.105977
+2026-04-01 09:05:51 - app.services.content_generation - INFO - Content saved to: /app/results/content-generation/8773db15-1b2c-4d54-8085-76d94f7aba17_20260401_090551_content.md
+2026-04-01 09:05:51 - app.services.content_generation - INFO - Response saved to: /app/results/content-generation/8773db15-1b2c-4d54-8085-76d94f7aba17_20260401_090551_response.json
+2026-04-01 09:05:51 - app.services.content_generation - INFO - ✅ Results saved successfully:
+2026-04-01 09:05:51 - app.services.content_generation - INFO -    📄 Content: /app/results/content-generation/8773db15-1b2c-4d54-8085-76d94f7aba17_20260401_090551_content.md
+2026-04-01 09:05:51 - app.services.content_generation - INFO -    📊 Response: /app/results/content-generation/8773db15-1b2c-4d54-8085-76d94f7aba17_20260401_090551_response.json
+2026-04-01 09:05:51 - app.routers.content_generation - INFO - Content generation completed for document 33bee607-6d16-4e8a-8e47-dac530c53a60 in 26.75s
+2026-04-01 09:05:51 - app.routers.content_generation - INFO - Generated 3 queries and consulted 3 sources
+2026-04-01 09:05:51 - app.routers.content_generation - INFO - Input tokens: 31796, Output tokens: 1546, Total cost: $0.105977
+2026-04-01 09:05:51 - root - INFO - Response: 200 user_id=kunal.bariwal@irisbusiness.com processing_time=26.7559s
+2026-04-01 09:07:27 - root - INFO - Request: POST http://iriscopilot.irisbusiness.com/api/v1/content-generation/generate user_id=kunal.bariwal@irisbusiness.com
+2026-04-01 09:07:27 - app.routers.content_generation - INFO - Received content generation request for document 33bee607-6d16-4e8a-8e47-dac530c53a60, conversation_id: 8773db15-1b2c-4d54-8085-76d94f7aba17
+2026-04-01 09:07:27 - app.routers.content_generation - INFO - Content request: provide a comparative analysis of company's performance between reporting period and previous year
+2026-04-01 09:07:27 - app.routers.content_generation - INFO - Using provided conversation_id: 8773db15-1b2c-4d54-8085-76d94f7aba17
+2026-04-01 09:07:27 - app.services.content_generation - INFO - Starting content generation for document 33bee607-6d16-4e8a-8e47-dac530c53a60
+2026-04-01 09:07:28 - app.services.content_generation - INFO - Generated 5 search queries via function calling
+2026-04-01 09:07:28 - app.services.content_generation - INFO - Executing 5 queries in parallel (max 5 concurrent)
+2026-04-01 09:07:28 - app.services.content_generation - INFO - Executing query 1: Extract key financial performance indicators for the current reporting period from the income statement.
+2026-04-01 09:07:28 - app.services.chatbot - INFO - Processing query for document 33bee607-6d16-4e8a-8e47-dac530c53a60: Extract key financial performance indicators for the current reporting period from the income statement.
+2026-04-01 09:07:28 - app.services.token_tracker - INFO - Token tracking initialized for document: 33bee607-6d16-4e8a-8e47-dac530c53a60
+2026-04-01 09:07:28 - app.services.chatbot - INFO - Starting new conversation - adding system prompt
+2026-04-01 09:07:28 - app.services.chatbot - INFO - LLM iteration 1
+2026-04-01 09:07:29 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 1478, Output: 51, Total: 1529, Cost: $0.003364
+2026-04-01 09:07:29 - app.services.chatbot - INFO - LLM response (iteration 1): None
+2026-04-01 09:07:29 - app.services.chatbot - INFO - LLM requested 1 function calls
+2026-04-01 09:07:29 - app.services.chatbot - INFO - Function call arguments: {'query': 'key financial performance indicators for the current reporting period from the income statement', 'chunk_types': ['table_chunk', 'semantic_chunk'], 'data_category': 'consolidated', 'retrieve_priority_tables': True}
+2026-04-01 09:07:29 - app.services.chatbot - INFO - Executing function: combined_search with args: {'query': 'key financial performance indicators for the current reporting period from the income statement', 'chunk_types': ['table_chunk', 'semantic_chunk'], 'data_category': 'consolidated', 'retrieve_priority_tables': True}
+2026-04-01 09:07:29 - app.services.retrieval - INFO - Starting semantic search for document 33bee607-6d16-4e8a-8e47-dac530c53a60 with query: 'key financial performance indicators for the current reporting period from the income statement...'
+2026-04-01 09:07:29 - app.services.retrieval - WARNING - No vectors found for semantic search - document may not be processed yet
+2026-04-01 09:07:29 - app.services.retrieval - INFO - Starting table search for document 33bee607-6d16-4e8a-8e47-dac530c53a60 with query: 'key financial performance indicators for the current reporting period from the income statement...'
+2026-04-01 09:07:29 - app.services.retrieval - WARNING - No table vectors found for document 33bee607-6d16-4e8a-8e47-dac530c53a60
+2026-04-01 09:07:29 - app.services.chatbot - INFO - Executed combined_search in iteration 1, call 1: Found 0 sections and 0 tables
+2026-04-01 09:07:30 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 2166, Output: 84, Total: 2250, Cost: $0.005004
+2026-04-01 09:07:30 - app.services.chatbot - INFO - Evaluate and respond response: {"continue":"yes","remove_old_context_fully":"no","feedback":"No financial tables or semantic data were found during the search. Try searching again, but verify that the document has been processed properly or indexed for search. If possible, search using different keywords related to income statement, such as 'Statement of Profit and Loss', 'Revenue', 'Net Income', 'Operating Profit'.","final_answer":null}
+2026-04-01 09:07:30 - app.services.chatbot - INFO - Evaluate and respond result: continue=yes, remove_old_context_fully=no
+2026-04-01 09:07:30 - app.services.chatbot - INFO - Continuing to iteration 2 with feedback: No financial tables or semantic data were found during the search. Try searching again, but verify that the document has been processed properly or indexed for search. If possible, search using different keywords related to income statement, such as 'Statement of Profit and Loss', 'Revenue', 'Net Income', 'Operating Profit'.
+2026-04-01 09:07:30 - app.services.chatbot - INFO - LLM iteration 2
+2026-04-01 09:07:32 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 1791, Output: 79, Total: 1870, Cost: $0.004214
+2026-04-01 09:07:32 - app.services.chatbot - INFO - LLM response (iteration 2): No financial tables or semantic data related to the income statement were found during my search for this document. It appears the document may not have been processed properly for search, or the relevant financial tables and text have not been indexed. If you have access to a more recent or properly processed version of this document, please upload it for a more comprehensive search and extraction of key financial performance indicators.
+2026-04-01 09:07:32 - app.services.chatbot - INFO - No tool calls, so final answer is the message content
+2026-04-01 09:07:32 - app.services.token_tracker - INFO - Token usage saved to processed_docs/33bee607-6d16-4e8a-8e47-dac530c53a60/token_usage.json
+2026-04-01 09:07:32 - app.services.chatbot - INFO - Extracted metadata for 0 unique sources
+2026-04-01 09:07:32 - app.services.content_generation - INFO - Executing query 2: Extract key financial performance indicators for the previous year from the income statement.
+2026-04-01 09:07:32 - app.services.chatbot - INFO - Processing query for document 33bee607-6d16-4e8a-8e47-dac530c53a60: Extract key financial performance indicators for the previous year from the income statement.
+2026-04-01 09:07:32 - app.services.token_tracker - INFO - Token tracking initialized for document: 33bee607-6d16-4e8a-8e47-dac530c53a60
+2026-04-01 09:07:32 - app.services.chatbot - INFO - Starting new conversation - adding system prompt
+2026-04-01 09:07:32 - app.services.chatbot - INFO - LLM iteration 1
+2026-04-01 09:07:32 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 1477, Output: 50, Total: 1527, Cost: $0.003354
+2026-04-01 09:07:32 - app.services.chatbot - INFO - LLM response (iteration 1): None
+2026-04-01 09:07:32 - app.services.chatbot - INFO - LLM requested 1 function calls
+2026-04-01 09:07:32 - app.services.chatbot - INFO - Function call arguments: {'query': 'key financial performance indicators for the previous year from the income statement', 'chunk_types': ['table_chunk', 'semantic_chunk'], 'data_category': 'consolidated', 'retrieve_priority_tables': True}
+2026-04-01 09:07:32 - app.services.chatbot - INFO - Executing function: combined_search with args: {'query': 'key financial performance indicators for the previous year from the income statement', 'chunk_types': ['table_chunk', 'semantic_chunk'], 'data_category': 'consolidated', 'retrieve_priority_tables': True}
+2026-04-01 09:07:32 - app.services.retrieval - INFO - Starting semantic search for document 33bee607-6d16-4e8a-8e47-dac530c53a60 with query: 'key financial performance indicators for the previous year from the income statement...'
+2026-04-01 09:07:33 - app.services.retrieval - WARNING - No vectors found for semantic search - document may not be processed yet
+2026-04-01 09:07:33 - app.services.retrieval - INFO - Starting table search for document 33bee607-6d16-4e8a-8e47-dac530c53a60 with query: 'key financial performance indicators for the previous year from the income statement...'
+2026-04-01 09:07:33 - app.services.retrieval - WARNING - No table vectors found for document 33bee607-6d16-4e8a-8e47-dac530c53a60
+2026-04-01 09:07:33 - app.services.chatbot - INFO - Executed combined_search in iteration 1, call 1: Found 0 sections and 0 tables
+2026-04-01 09:07:34 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 2161, Output: 75, Total: 2236, Cost: $0.004922
+2026-04-01 09:07:34 - app.services.chatbot - INFO - Evaluate and respond response: {"continue":"yes","remove_old_context_fully":"no","feedback":"No consolidated income statement information or key financial indicators were found in the retrieved context. Attempt semantic search with broader keywords (e.g., 'income statement', 'profit and loss', and 'financial performance') and consider searching both standalone and consolidated sections to ensure nothing is missed.","final_answer":null}
+2026-04-01 09:07:34 - app.services.chatbot - INFO - Evaluate and respond result: continue=yes, remove_old_context_fully=no
+2026-04-01 09:07:34 - app.services.chatbot - INFO - Continuing to iteration 2 with feedback: No consolidated income statement information or key financial indicators were found in the retrieved context. Attempt semantic search with broader keywords (e.g., 'income statement', 'profit and loss', and 'financial performance') and consider searching both standalone and consolidated sections to ensure nothing is missed.
+2026-04-01 09:07:34 - app.services.chatbot - INFO - LLM iteration 2
+2026-04-01 09:07:35 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 1780, Output: 65, Total: 1845, Cost: $0.004080
+2026-04-01 09:07:35 - app.services.chatbot - INFO - LLM response (iteration 2): No consolidated income statement information or key financial performance indicators for the previous year were found in the document. It appears that the income statement tables and related data may not have been processed or included in the current document version. If you have access to other document versions or sections, please provide those for a more thorough search.
+2026-04-01 09:07:35 - app.services.chatbot - INFO - No tool calls, so final answer is the message content
+2026-04-01 09:07:35 - app.services.token_tracker - INFO - Token usage saved to processed_docs/33bee607-6d16-4e8a-8e47-dac530c53a60/token_usage.json
+2026-04-01 09:07:35 - app.services.chatbot - INFO - Extracted metadata for 0 unique sources
+2026-04-01 09:07:35 - app.services.content_generation - INFO - Executing query 3: Compare revenue figures between the current reporting period and the previous year.
+2026-04-01 09:07:35 - app.services.chatbot - INFO - Processing query for document 33bee607-6d16-4e8a-8e47-dac530c53a60: Compare revenue figures between the current reporting period and the previous year.
+2026-04-01 09:07:35 - app.services.token_tracker - INFO - Token tracking initialized for document: 33bee607-6d16-4e8a-8e47-dac530c53a60
+2026-04-01 09:07:35 - app.services.chatbot - INFO - Starting new conversation - adding system prompt
+2026-04-01 09:07:35 - app.services.chatbot - INFO - LLM iteration 1
+2026-04-01 09:07:36 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 1476, Output: 37, Total: 1513, Cost: $0.003248
+2026-04-01 09:07:36 - app.services.chatbot - INFO - LLM response (iteration 1): None
+2026-04-01 09:07:36 - app.services.chatbot - INFO - LLM requested 1 function calls
+2026-04-01 09:07:36 - app.services.chatbot - INFO - Function call arguments: {'query': 'revenue figures for current period and previous year', 'data_category': 'consolidated', 'retrieve_priority_tables': True}
+2026-04-01 09:07:36 - app.services.chatbot - INFO - Executing function: combined_search with args: {'query': 'revenue figures for current period and previous year', 'data_category': 'consolidated', 'retrieve_priority_tables': True}
+2026-04-01 09:07:36 - app.services.retrieval - INFO - Starting semantic search for document 33bee607-6d16-4e8a-8e47-dac530c53a60 with query: 'revenue figures for current period and previous year...'
+2026-04-01 09:07:36 - app.services.retrieval - INFO - No chunk_types specified, searching all chunk types
+2026-04-01 09:07:36 - app.services.retrieval - WARNING - No vectors found for semantic search - document may not be processed yet
+2026-04-01 09:07:36 - app.services.retrieval - INFO - Starting table search for document 33bee607-6d16-4e8a-8e47-dac530c53a60 with query: 'revenue figures for current period and previous year...'
+2026-04-01 09:07:36 - app.services.retrieval - WARNING - No table vectors found for document 33bee607-6d16-4e8a-8e47-dac530c53a60
+2026-04-01 09:07:36 - app.services.chatbot - INFO - Executed combined_search in iteration 1, call 1: Found 0 sections and 0 tables
+2026-04-01 09:07:37 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 2128, Output: 78, Total: 2206, Cost: $0.004880
+2026-04-01 09:07:37 - app.services.chatbot - INFO - Evaluate and respond response: {"continue":"yes","remove_old_context_fully":"no","feedback":"No financial tables or semantic contexts were found. Attempt to search specifically for profit and loss (income statement) tables or textual summary using a broader query such as 'income statement', 'financial results', or 'sales'. Additionally, check for standalone data as a fallback if consolidated is unavailable.","final_answer":null}
+2026-04-01 09:07:37 - app.services.chatbot - INFO - Evaluate and respond result: continue=yes, remove_old_context_fully=no
+2026-04-01 09:07:37 - app.services.chatbot - INFO - Continuing to iteration 2 with feedback: No financial tables or semantic contexts were found. Attempt to search specifically for profit and loss (income statement) tables or textual summary using a broader query such as 'income statement', 'financial results', or 'sales'. Additionally, check for standalone data as a fallback if consolidated is unavailable.
+2026-04-01 09:07:37 - app.services.chatbot - INFO - LLM iteration 2
+2026-04-01 09:07:38 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 1766, Output: 92, Total: 1858, Cost: $0.004268
+2026-04-01 09:07:38 - app.services.chatbot - INFO - LLM response (iteration 2): None
+2026-04-01 09:07:38 - app.services.chatbot - INFO - LLM requested 2 function calls
+2026-04-01 09:07:38 - app.services.chatbot - INFO - Function call arguments: {'query': 'income statement OR profit and loss OR sales OR financial results', 'data_category': 'consolidated', 'retrieve_priority_tables': True}
+2026-04-01 09:07:38 - app.services.chatbot - INFO - Executing function: combined_search with args: {'query': 'income statement OR profit and loss OR sales OR financial results', 'data_category': 'consolidated', 'retrieve_priority_tables': True}
+2026-04-01 09:07:38 - app.services.retrieval - INFO - Starting semantic search for document 33bee607-6d16-4e8a-8e47-dac530c53a60 with query: 'income statement OR profit and loss OR sales OR financial results...'
+2026-04-01 09:07:38 - app.services.retrieval - INFO - No chunk_types specified, searching all chunk types
+2026-04-01 09:07:38 - app.services.retrieval - WARNING - No vectors found for semantic search - document may not be processed yet
+2026-04-01 09:07:38 - app.services.retrieval - INFO - Starting table search for document 33bee607-6d16-4e8a-8e47-dac530c53a60 with query: 'income statement OR profit and loss OR sales OR financial results...'
+2026-04-01 09:07:39 - app.services.retrieval - WARNING - No table vectors found for document 33bee607-6d16-4e8a-8e47-dac530c53a60
+2026-04-01 09:07:39 - app.services.chatbot - INFO - Executed combined_search in iteration 2, call 1: Found 0 sections and 0 tables
+2026-04-01 09:07:39 - app.services.chatbot - INFO - Function call arguments: {'query': 'income statement OR profit and loss OR sales OR financial results', 'data_category': 'standalone', 'retrieve_priority_tables': True}
+2026-04-01 09:07:39 - app.services.chatbot - INFO - Executing function: combined_search with args: {'query': 'income statement OR profit and loss OR sales OR financial results', 'data_category': 'standalone', 'retrieve_priority_tables': True}
+2026-04-01 09:07:39 - app.services.retrieval - INFO - Starting semantic search for document 33bee607-6d16-4e8a-8e47-dac530c53a60 with query: 'income statement OR profit and loss OR sales OR financial results...'
+2026-04-01 09:07:39 - app.services.retrieval - INFO - No chunk_types specified, searching all chunk types
+2026-04-01 09:07:39 - app.services.retrieval - WARNING - No vectors found for semantic search - document may not be processed yet
+2026-04-01 09:07:39 - app.services.retrieval - INFO - Starting table search for document 33bee607-6d16-4e8a-8e47-dac530c53a60 with query: 'income statement OR profit and loss OR sales OR financial results...'
+2026-04-01 09:07:39 - app.services.retrieval - WARNING - No table vectors found for document 33bee607-6d16-4e8a-8e47-dac530c53a60
+2026-04-01 09:07:39 - app.services.chatbot - INFO - Executed combined_search in iteration 2, call 2: Found 0 sections and 0 tables
+2026-04-01 09:07:44 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 2704, Output: 91, Total: 2795, Cost: $0.006136
+2026-04-01 09:07:44 - app.services.chatbot - INFO - Evaluate and respond response: {"continue":"yes","remove_old_context_fully":"yes","feedback":"Both combined searches for income statement, profit and loss, sales, or financial results in consolidated and standalone categories failed to retrieve any financial data or tables. Attempt a fresh search for revenue figures, financial highlights, or management discussion and analysis summaries. Explore all available chunk types and broader financial keywords, and seek any summary or textual data if tables are absent.","final_answer":null}
+2026-04-01 09:07:44 - app.services.chatbot - INFO - Evaluate and respond result: continue=yes, remove_old_context_fully=yes
+2026-04-01 09:07:44 - app.services.chatbot - INFO - Clearing function call context and continuing to iteration 3
+2026-04-01 09:07:44 - app.services.chatbot - INFO - Continuing to iteration 3 with feedback: Both combined searches for income statement, profit and loss, sales, or financial results in consolidated and standalone categories failed to retrieve any financial data or tables. Attempt a fresh search for revenue figures, financial highlights, or management discussion and analysis summaries. Explore all available chunk types and broader financial keywords, and seek any summary or textual data if tables are absent.
+2026-04-01 09:07:44 - app.services.chatbot - INFO - LLM iteration 3
+2026-04-01 09:07:45 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 1394, Output: 117, Total: 1511, Cost: $0.003724
+2026-04-01 09:07:45 - app.services.chatbot - INFO - LLM response (iteration 3): None
+2026-04-01 09:07:45 - app.services.chatbot - INFO - LLM requested 2 function calls
+2026-04-01 09:07:45 - app.services.chatbot - INFO - Function call arguments: {'query': 'revenue figures, financial highlights, summary of financial performance, sales, turnover, management discussion', 'chunk_types': ['semantic_chunk', 'table_chunk'], 'data_category': 'both', 'retrieve_priority_tables': False}
+2026-04-01 09:07:45 - app.services.chatbot - INFO - Executing function: combined_search with args: {'query': 'revenue figures, financial highlights, summary of financial performance, sales, turnover, management discussion', 'chunk_types': ['semantic_chunk', 'table_chunk'], 'data_category': 'both', 'retrieve_priority_tables': False}
+2026-04-01 09:07:45 - app.services.retrieval - INFO - Starting semantic search for document 33bee607-6d16-4e8a-8e47-dac530c53a60 with query: 'revenue figures, financial highlights, summary of financial performance, sales, turnover, management...'
+2026-04-01 09:07:45 - app.services.retrieval - WARNING - No vectors found for semantic search - document may not be processed yet
+2026-04-01 09:07:45 - app.services.retrieval - INFO - Starting table search for document 33bee607-6d16-4e8a-8e47-dac530c53a60 with query: 'revenue figures, financial highlights, summary of financial performance, sales, turnover, management...'
+2026-04-01 09:07:45 - app.services.retrieval - WARNING - No table vectors found for document 33bee607-6d16-4e8a-8e47-dac530c53a60
+2026-04-01 09:07:45 - app.services.chatbot - INFO - Executed combined_search in iteration 3, call 1: Found 0 sections and 0 tables
+2026-04-01 09:07:45 - app.services.chatbot - INFO - Function call arguments: {'query': 'income statement, profit and loss, sales, turnover, revenue, financials', 'chunk_types': ['table_chunk'], 'data_category': 'both', 'retrieve_priority_tables': True}
+2026-04-01 09:07:45 - app.services.chatbot - INFO - Executing function: combined_search with args: {'query': 'income statement, profit and loss, sales, turnover, revenue, financials', 'chunk_types': ['table_chunk'], 'data_category': 'both', 'retrieve_priority_tables': True}
+2026-04-01 09:07:45 - app.services.retrieval - INFO - Starting semantic search for document 33bee607-6d16-4e8a-8e47-dac530c53a60 with query: 'income statement, profit and loss, sales, turnover, revenue, financials...'
+2026-04-01 09:07:45 - app.services.retrieval - WARNING - No vectors found for semantic search - document may not be processed yet
+2026-04-01 09:07:45 - app.services.retrieval - INFO - Starting table search for document 33bee607-6d16-4e8a-8e47-dac530c53a60 with query: 'income statement, profit and loss, sales, turnover, revenue, financials...'
+2026-04-01 09:07:45 - app.services.retrieval - WARNING - No table vectors found for document 33bee607-6d16-4e8a-8e47-dac530c53a60
+2026-04-01 09:07:45 - app.services.chatbot - INFO - Executed combined_search in iteration 3, call 2: Found 0 sections and 0 tables
+2026-04-01 09:07:47 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 2396, Output: 106, Total: 2502, Cost: $0.005640
+2026-04-01 09:07:47 - app.services.chatbot - INFO - Evaluate and respond response: {"continue":"yes","remove_old_context_fully":"yes","feedback":"No relevant financial data, tables, or semantic chunks regarding revenue were retrieved. For the next iteration, attempt fresh searches using broader financial and performance keywords including 'topline', 'operating income', 'annual report', 'results', 'performance summary', and explore any available textual overview or key numbers. Also, attempt searching for extracts from auditor's report, director's report, or any summary section if structured tables are absent.","final_answer":null}
+2026-04-01 09:07:47 - app.services.chatbot - INFO - Evaluate and respond result: continue=yes, remove_old_context_fully=yes
+2026-04-01 09:07:47 - app.services.chatbot - INFO - Clearing function call context and continuing to iteration 4
+2026-04-01 09:07:47 - app.services.chatbot - INFO - Continuing to iteration 4 with feedback: No relevant financial data, tables, or semantic chunks regarding revenue were retrieved. For the next iteration, attempt fresh searches using broader financial and performance keywords including 'topline', 'operating income', 'annual report', 'results', 'performance summary', and explore any available textual overview or key numbers. Also, attempt searching for extracts from auditor's report, director's report, or any summary section if structured tables are absent.
+2026-04-01 09:07:47 - app.services.chatbot - WARNING - Reached max iterations (3) without final answer - generating response with accumulated context
+2026-04-01 09:07:48 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 977, Output: 118, Total: 1095, Cost: $0.002898
+2026-04-01 09:07:48 - app.services.chatbot - INFO - Generated final answer using accumulated context after 3 iterations
+2026-04-01 09:07:48 - app.services.token_tracker - INFO - Token usage saved to processed_docs/33bee607-6d16-4e8a-8e47-dac530c53a60/token_usage.json
+2026-04-01 09:07:48 - app.services.chatbot - INFO - Extracted metadata for 0 unique sources
+2026-04-01 09:07:48 - app.services.content_generation - INFO - Executing query 4: Compare net profit margins between the current reporting period and the previous year.
+2026-04-01 09:07:48 - app.services.chatbot - INFO - Processing query for document 33bee607-6d16-4e8a-8e47-dac530c53a60: Compare net profit margins between the current reporting period and the previous year.
+2026-04-01 09:07:48 - app.services.token_tracker - INFO - Token tracking initialized for document: 33bee607-6d16-4e8a-8e47-dac530c53a60
+2026-04-01 09:07:48 - app.services.chatbot - INFO - Starting new conversation - adding system prompt
+2026-04-01 09:07:48 - app.services.chatbot - INFO - LLM iteration 1
+2026-04-01 09:07:49 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 1477, Output: 40, Total: 1517, Cost: $0.003274
+2026-04-01 09:07:49 - app.services.chatbot - INFO - LLM response (iteration 1): None
+2026-04-01 09:07:49 - app.services.chatbot - INFO - LLM requested 1 function calls
+2026-04-01 09:07:49 - app.services.chatbot - INFO - Function call arguments: {'query': 'net profit margin for the current reporting period and the previous year', 'data_category': 'consolidated', 'retrieve_priority_tables': True}
+2026-04-01 09:07:49 - app.services.chatbot - INFO - Executing function: combined_search with args: {'query': 'net profit margin for the current reporting period and the previous year', 'data_category': 'consolidated', 'retrieve_priority_tables': True}
+2026-04-01 09:07:49 - app.services.retrieval - INFO - Starting semantic search for document 33bee607-6d16-4e8a-8e47-dac530c53a60 with query: 'net profit margin for the current reporting period and the previous year...'
+2026-04-01 09:07:49 - app.services.retrieval - INFO - No chunk_types specified, searching all chunk types
+2026-04-01 09:07:49 - app.services.retrieval - WARNING - No vectors found for semantic search - document may not be processed yet
+2026-04-01 09:07:49 - app.services.retrieval - INFO - Starting table search for document 33bee607-6d16-4e8a-8e47-dac530c53a60 with query: 'net profit margin for the current reporting period and the previous year...'
+2026-04-01 09:07:49 - app.services.retrieval - WARNING - No table vectors found for document 33bee607-6d16-4e8a-8e47-dac530c53a60
+2026-04-01 09:07:49 - app.services.chatbot - INFO - Executed combined_search in iteration 1, call 1: Found 0 sections and 0 tables
+2026-04-01 09:07:51 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 2139, Output: 68, Total: 2207, Cost: $0.004822
+2026-04-01 09:07:51 - app.services.chatbot - INFO - Evaluate and respond response: {"continue":"yes","remove_old_context_fully":"yes","feedback":"No net profit margin data or related financial results found in the document. Search for profit & loss statement tables (consolidated), specifically net profit/total income figures for both current and previous periods to calculate net profit margin and compare.","final_answer":null}
+2026-04-01 09:07:51 - app.services.chatbot - INFO - Evaluate and respond result: continue=yes, remove_old_context_fully=yes
+2026-04-01 09:07:51 - app.services.chatbot - INFO - Clearing function call context and continuing to iteration 2
+2026-04-01 09:07:51 - app.services.chatbot - INFO - Continuing to iteration 2 with feedback: No net profit margin data or related financial results found in the document. Search for profit & loss statement tables (consolidated), specifically net profit/total income figures for both current and previous periods to calculate net profit margin and compare.
+2026-04-01 09:07:51 - app.services.chatbot - INFO - LLM iteration 2
+2026-04-01 09:07:51 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 1372, Output: 48, Total: 1420, Cost: $0.003128
+2026-04-01 09:07:51 - app.services.chatbot - INFO - LLM response (iteration 2): None
+2026-04-01 09:07:51 - app.services.chatbot - INFO - LLM requested 1 function calls
+2026-04-01 09:07:51 - app.services.chatbot - INFO - Function call arguments: {'query': 'net profit and total income or revenue for current and previous reporting periods', 'chunk_types': ['table_chunk'], 'data_category': 'consolidated', 'retrieve_priority_tables': True}
+2026-04-01 09:07:51 - app.services.chatbot - INFO - Executing function: combined_search with args: {'query': 'net profit and total income or revenue for current and previous reporting periods', 'chunk_types': ['table_chunk'], 'data_category': 'consolidated', 'retrieve_priority_tables': True}
+2026-04-01 09:07:51 - app.services.retrieval - INFO - Starting semantic search for document 33bee607-6d16-4e8a-8e47-dac530c53a60 with query: 'net profit and total income or revenue for current and previous reporting periods...'
+2026-04-01 09:07:52 - app.services.retrieval - WARNING - No vectors found for semantic search - document may not be processed yet
+2026-04-01 09:07:52 - app.services.retrieval - INFO - Starting table search for document 33bee607-6d16-4e8a-8e47-dac530c53a60 with query: 'net profit and total income or revenue for current and previous reporting periods...'
+2026-04-01 09:07:52 - app.services.retrieval - WARNING - No table vectors found for document 33bee607-6d16-4e8a-8e47-dac530c53a60
+2026-04-01 09:07:52 - app.services.chatbot - INFO - Executed combined_search in iteration 2, call 1: Found 0 sections and 0 tables
+2026-04-01 09:07:53 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 2052, Output: 74, Total: 2126, Cost: $0.004696
+2026-04-01 09:07:53 - app.services.chatbot - INFO - Evaluate and respond response: {"continue":"yes","remove_old_context_fully":"no","feedback":"No net profit or total income/revenue figures found. Search for profit & loss statement tables or financial summary sections (consolidated) that specify net profit and total income/revenue for both the current and previous reporting periods, then calculate and compare net profit margins.","final_answer":null}
+2026-04-01 09:07:53 - app.services.chatbot - INFO - Evaluate and respond result: continue=yes, remove_old_context_fully=no
+2026-04-01 09:07:53 - app.services.chatbot - INFO - Continuing to iteration 3 with feedback: No net profit or total income/revenue figures found. Search for profit & loss statement tables or financial summary sections (consolidated) that specify net profit and total income/revenue for both the current and previous reporting periods, then calculate and compare net profit margins.
+2026-04-01 09:07:53 - app.services.chatbot - INFO - LLM iteration 3
+2026-04-01 09:07:54 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 1673, Output: 74, Total: 1747, Cost: $0.003938
+2026-04-01 09:07:54 - app.services.chatbot - INFO - LLM response (iteration 3): I could not locate any profit & loss tables or financial summaries containing net profit and total income/revenue data for the current and previous reporting periods in the document. Therefore, I am unable to compare the net profit margins as requested.
+
+If you can provide another version of the document or specify the section where these figures might be found, I can try searching again.
+2026-04-01 09:07:54 - app.services.chatbot - INFO - No tool calls, so final answer is the message content
+2026-04-01 09:07:54 - app.services.chatbot - WARNING - Reached max iterations (3) without final answer - generating response with accumulated context
+2026-04-01 09:07:55 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 1332, Output: 55, Total: 1387, Cost: $0.003104
+2026-04-01 09:07:55 - app.services.chatbot - INFO - Generated final answer using accumulated context after 3 iterations
+2026-04-01 09:07:55 - app.services.token_tracker - INFO - Token usage saved to processed_docs/33bee607-6d16-4e8a-8e47-dac530c53a60/token_usage.json
+2026-04-01 09:07:55 - app.services.chatbot - INFO - Extracted metadata for 0 unique sources
+2026-04-01 09:07:55 - app.services.content_generation - INFO - Executing query 5: Analyze changes in operating expenses between the current reporting period and the previous year.
+2026-04-01 09:07:55 - app.services.chatbot - INFO - Processing query for document 33bee607-6d16-4e8a-8e47-dac530c53a60: Analyze changes in operating expenses between the current reporting period and the previous year.
+2026-04-01 09:07:55 - app.services.token_tracker - INFO - Token tracking initialized for document: 33bee607-6d16-4e8a-8e47-dac530c53a60
+2026-04-01 09:07:55 - app.services.chatbot - INFO - Starting new conversation - adding system prompt
+2026-04-01 09:07:55 - app.services.chatbot - INFO - LLM iteration 1
+2026-04-01 09:07:55 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 1478, Output: 35, Total: 1513, Cost: $0.003236
+2026-04-01 09:07:55 - app.services.chatbot - INFO - LLM response (iteration 1): None
+2026-04-01 09:07:55 - app.services.chatbot - INFO - LLM requested 1 function calls
+2026-04-01 09:07:55 - app.services.chatbot - INFO - Function call arguments: {'query': 'operating expenses comparison with previous year', 'data_category': 'consolidated', 'retrieve_priority_tables': True}
+2026-04-01 09:07:55 - app.services.chatbot - INFO - Executing function: combined_search with args: {'query': 'operating expenses comparison with previous year', 'data_category': 'consolidated', 'retrieve_priority_tables': True}
+2026-04-01 09:07:55 - app.services.retrieval - INFO - Starting semantic search for document 33bee607-6d16-4e8a-8e47-dac530c53a60 with query: 'operating expenses comparison with previous year...'
+2026-04-01 09:07:55 - app.services.retrieval - INFO - No chunk_types specified, searching all chunk types
+2026-04-01 09:07:56 - app.services.retrieval - WARNING - No vectors found for semantic search - document may not be processed yet
+2026-04-01 09:07:56 - app.services.retrieval - INFO - Starting table search for document 33bee607-6d16-4e8a-8e47-dac530c53a60 with query: 'operating expenses comparison with previous year...'
+2026-04-01 09:07:56 - app.services.retrieval - WARNING - No table vectors found for document 33bee607-6d16-4e8a-8e47-dac530c53a60
+2026-04-01 09:07:56 - app.services.chatbot - INFO - Executed combined_search in iteration 1, call 1: Found 0 sections and 0 tables
+2026-04-01 09:07:57 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 2126, Output: 66, Total: 2192, Cost: $0.004780
+2026-04-01 09:07:57 - app.services.chatbot - INFO - Evaluate and respond response: {"continue":"yes","remove_old_context_fully":"no","feedback":"No relevant financial tables or semantic content were retrieved, and no information about operating expenses for current or previous year is available. Reattempt retrieval or try a broader search for operating expenses and financial statements in both consolidated and standalone categories.","final_answer":null}
+2026-04-01 09:07:57 - app.services.chatbot - INFO - Evaluate and respond result: continue=yes, remove_old_context_fully=no
+2026-04-01 09:07:57 - app.services.chatbot - INFO - Continuing to iteration 2 with feedback: No relevant financial tables or semantic content were retrieved, and no information about operating expenses for current or previous year is available. Reattempt retrieval or try a broader search for operating expenses and financial statements in both consolidated and standalone categories.
+2026-04-01 09:07:57 - app.services.chatbot - INFO - LLM iteration 2
+2026-04-01 09:07:58 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 1752, Output: 62, Total: 1814, Cost: $0.004000
+2026-04-01 09:07:58 - app.services.chatbot - INFO - LLM response (iteration 2): No information regarding operating expenses for the current or previous year could be retrieved from this document. There are no relevant financial tables or semantic content available to analyze the changes in operating expenses between reporting periods. If you have another version of the document or additional sources, please provide them for a more comprehensive analysis.
+2026-04-01 09:07:58 - app.services.chatbot - INFO - No tool calls, so final answer is the message content
+2026-04-01 09:07:58 - app.services.token_tracker - INFO - Token usage saved to processed_docs/33bee607-6d16-4e8a-8e47-dac530c53a60/token_usage.json
+2026-04-01 09:07:58 - app.services.chatbot - INFO - Extracted metadata for 0 unique sources
+2026-04-01 09:08:01 - app.services.content_generation - INFO - Content generation completed successfully in 34.28s
+2026-04-01 09:08:01 - app.services.content_generation - INFO - Total tokens used: 40790 input, 1810 output
+2026-04-01 09:08:01 - app.services.content_generation - INFO - Total cost: $0.130835
+2026-04-01 09:08:01 - app.services.content_generation - INFO - Content saved to: /app/results/content-generation/8773db15-1b2c-4d54-8085-76d94f7aba17_20260401_090801_content.md
+2026-04-01 09:08:01 - app.services.content_generation - INFO - Response saved to: /app/results/content-generation/8773db15-1b2c-4d54-8085-76d94f7aba17_20260401_090801_response.json
+2026-04-01 09:08:01 - app.services.content_generation - INFO - ✅ Results saved successfully:
+2026-04-01 09:08:01 - app.services.content_generation - INFO -    📄 Content: /app/results/content-generation/8773db15-1b2c-4d54-8085-76d94f7aba17_20260401_090801_content.md
+2026-04-01 09:08:01 - app.services.content_generation - INFO -    📊 Response: /app/results/content-generation/8773db15-1b2c-4d54-8085-76d94f7aba17_20260401_090801_response.json
+2026-04-01 09:08:01 - app.routers.content_generation - INFO - Content generation completed for document 33bee607-6d16-4e8a-8e47-dac530c53a60 in 34.28s
+2026-04-01 09:08:01 - app.routers.content_generation - INFO - Generated 5 queries and consulted 5 sources
+2026-04-01 09:08:01 - app.routers.content_generation - INFO - Input tokens: 40790, Output tokens: 1810, Total cost: $0.130835
+2026-04-01 09:08:02 - root - INFO - Response: 200 user_id=kunal.bariwal@irisbusiness.com processing_time=34.7785s
+2026-04-01 09:25:16 - root - INFO - Request: POST http://iriscopilot.irisbusiness.com/api/v1/content-generation/generate user_id=kunal.bariwal@irisbusiness.com
+2026-04-01 09:25:16 - app.routers.content_generation - INFO - Received content generation request for document 33bee607-6d16-4e8a-8e47-dac530c53a60, conversation_id: 8773db15-1b2c-4d54-8085-76d94f7aba17
+2026-04-01 09:25:16 - app.routers.content_generation - INFO - Content request: prepare a narrative on company's performance in the reporting period
+2026-04-01 09:25:16 - app.routers.content_generation - INFO - Using provided conversation_id: 8773db15-1b2c-4d54-8085-76d94f7aba17
+2026-04-01 09:25:16 - app.services.content_generation - INFO - Starting content generation for document 33bee607-6d16-4e8a-8e47-dac530c53a60
+2026-04-01 09:25:17 - app.services.content_generation - INFO - Generated 3 search queries via function calling
+2026-04-01 09:25:17 - app.services.content_generation - INFO - Executing 3 queries in parallel (max 3 concurrent)
+2026-04-01 09:25:17 - app.services.content_generation - INFO - Executing query 1: Company financial highlights for the reporting period
+2026-04-01 09:25:17 - app.services.chatbot - INFO - Processing query for document 33bee607-6d16-4e8a-8e47-dac530c53a60: Company financial highlights for the reporting period
+2026-04-01 09:25:17 - app.services.token_tracker - INFO - Token tracking initialized for document: 33bee607-6d16-4e8a-8e47-dac530c53a60
+2026-04-01 09:25:17 - app.services.chatbot - INFO - Starting new conversation - adding system prompt
+2026-04-01 09:25:17 - app.services.chatbot - INFO - LLM iteration 1
+2026-04-01 09:25:18 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 1470, Output: 33, Total: 1503, Cost: $0.003204
+2026-04-01 09:25:18 - app.services.chatbot - INFO - LLM response (iteration 1): None
+2026-04-01 09:25:18 - app.services.chatbot - INFO - LLM requested 1 function calls
+2026-04-01 09:25:18 - app.services.chatbot - INFO - Function call arguments: {'query': 'financial highlights for the reporting period', 'data_category': 'standalone', 'retrieve_priority_tables': True}
+2026-04-01 09:25:18 - app.services.chatbot - INFO - Executing function: combined_search with args: {'query': 'financial highlights for the reporting period', 'data_category': 'standalone', 'retrieve_priority_tables': True}
+2026-04-01 09:25:18 - app.services.retrieval - INFO - Starting semantic search for document 33bee607-6d16-4e8a-8e47-dac530c53a60 with query: 'financial highlights for the reporting period...'
+2026-04-01 09:25:18 - app.services.retrieval - INFO - No chunk_types specified, searching all chunk types
+2026-04-01 09:25:18 - app.services.retrieval - WARNING - No vectors found for semantic search - document may not be processed yet
+2026-04-01 09:25:18 - app.services.retrieval - INFO - Starting table search for document 33bee607-6d16-4e8a-8e47-dac530c53a60 with query: 'financial highlights for the reporting period...'
+2026-04-01 09:25:18 - app.services.retrieval - WARNING - No table vectors found for document 33bee607-6d16-4e8a-8e47-dac530c53a60
+2026-04-01 09:25:18 - app.services.chatbot - INFO - Executed combined_search in iteration 1, call 1: Found 0 sections and 0 tables
+2026-04-01 09:25:19 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 2106, Output: 62, Total: 2168, Cost: $0.004708
+2026-04-01 09:25:19 - app.services.chatbot - INFO - Evaluate and respond response: {"continue":"yes","remove_old_context_fully":"no","feedback":"No contexts or tables were retrieved. Try searching for 'standalone financial statements', 'Profit and Loss Statement', 'Balance Sheet', or other relevant company-level statement terms to locate key company financial data tables.","final_answer":null}
+2026-04-01 09:25:19 - app.services.chatbot - INFO - Evaluate and respond result: continue=yes, remove_old_context_fully=no
+2026-04-01 09:25:19 - app.services.chatbot - INFO - Continuing to iteration 2 with feedback: No contexts or tables were retrieved. Try searching for 'standalone financial statements', 'Profit and Loss Statement', 'Balance Sheet', or other relevant company-level statement terms to locate key company financial data tables.
+2026-04-01 09:25:19 - app.services.chatbot - INFO - LLM iteration 2
+2026-04-01 09:25:20 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 1738, Output: 78, Total: 1816, Cost: $0.004100
+2026-04-01 09:25:20 - app.services.chatbot - INFO - LLM response (iteration 2): No company-level financial highlights or standalone financial statement tables were retrieved for the reporting period from this document. The document appears not to have processed financial tables or vectors yet, so I cannot provide the company's financial highlights at this moment.
+
+If you have a specific section or additional information about where the standalone financial highlights might be located, please provide it, and I will attempt to search again.
+2026-04-01 09:25:20 - app.services.chatbot - INFO - No tool calls, so final answer is the message content
+2026-04-01 09:25:20 - app.services.token_tracker - INFO - Token usage saved to processed_docs/33bee607-6d16-4e8a-8e47-dac530c53a60/token_usage.json
+2026-04-01 09:25:20 - app.services.chatbot - INFO - Extracted metadata for 0 unique sources
+2026-04-01 09:25:20 - app.services.content_generation - INFO - Executing query 2: Management discussion and analysis of performance during the reporting period
+2026-04-01 09:25:20 - app.services.chatbot - INFO - Processing query for document 33bee607-6d16-4e8a-8e47-dac530c53a60: Management discussion and analysis of performance during the reporting period
+2026-04-01 09:25:20 - app.services.token_tracker - INFO - Token tracking initialized for document: 33bee607-6d16-4e8a-8e47-dac530c53a60
+2026-04-01 09:25:20 - app.services.chatbot - INFO - Starting new conversation - adding system prompt
+2026-04-01 09:25:20 - app.services.chatbot - INFO - LLM iteration 1
+2026-04-01 09:25:21 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 1473, Output: 32, Total: 1505, Cost: $0.003202
+2026-04-01 09:25:21 - app.services.chatbot - INFO - LLM response (iteration 1): None
+2026-04-01 09:25:21 - app.services.chatbot - INFO - LLM requested 1 function calls
+2026-04-01 09:25:21 - app.services.chatbot - INFO - Function call arguments: {'query': 'Management discussion and analysis of performance during the reporting period', 'data_category': 'consolidated'}
+2026-04-01 09:25:21 - app.services.chatbot - INFO - Executing function: combined_search with args: {'query': 'Management discussion and analysis of performance during the reporting period', 'data_category': 'consolidated'}
+2026-04-01 09:25:21 - app.services.retrieval - INFO - Starting semantic search for document 33bee607-6d16-4e8a-8e47-dac530c53a60 with query: 'Management discussion and analysis of performance during the reporting period...'
+2026-04-01 09:25:21 - app.services.retrieval - INFO - No chunk_types specified, searching all chunk types
+2026-04-01 09:25:21 - app.services.retrieval - WARNING - No vectors found for semantic search - document may not be processed yet
+2026-04-01 09:25:21 - app.services.retrieval - INFO - Starting table search for document 33bee607-6d16-4e8a-8e47-dac530c53a60 with query: 'Management discussion and analysis of performance during the reporting period...'
+2026-04-01 09:25:21 - app.services.retrieval - WARNING - No table vectors found for document 33bee607-6d16-4e8a-8e47-dac530c53a60
+2026-04-01 09:25:21 - app.services.chatbot - INFO - Executed combined_search in iteration 1, call 1: Found 0 sections and 0 tables
+2026-04-01 09:25:23 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 2113, Output: 67, Total: 2180, Cost: $0.004762
+2026-04-01 09:25:23 - app.services.chatbot - INFO - Evaluate and respond response: {"continue":"yes","remove_old_context_fully":"yes","feedback":"No results were found for the management discussion and analysis. Try searching with variations such as 'management discussion' or 'analysis of performance' or search for related MD&A topics, possibly extend to standalone data if not found in consolidated.","final_answer":null}
+2026-04-01 09:25:23 - app.services.chatbot - INFO - Evaluate and respond result: continue=yes, remove_old_context_fully=yes
+2026-04-01 09:25:23 - app.services.chatbot - INFO - Clearing function call context and continuing to iteration 2
+2026-04-01 09:25:23 - app.services.chatbot - INFO - Continuing to iteration 2 with feedback: No results were found for the management discussion and analysis. Try searching with variations such as 'management discussion' or 'analysis of performance' or search for related MD&A topics, possibly extend to standalone data if not found in consolidated.
+2026-04-01 09:25:23 - app.services.chatbot - INFO - LLM iteration 2
+2026-04-01 09:25:25 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 1368, Output: 199, Total: 1567, Cost: $0.004328
+2026-04-01 09:25:25 - app.services.chatbot - INFO - LLM response (iteration 2): None
+2026-04-01 09:25:25 - app.services.chatbot - INFO - LLM requested 4 function calls
+2026-04-01 09:25:25 - app.services.chatbot - INFO - Function call arguments: {'query': 'management discussion and analysis', 'chunk_types': ['semantic_chunk'], 'section_filters': ['Management Discussion and Analysis'], 'data_category': 'consolidated', 'retrieve_priority_tables': False}
+2026-04-01 09:25:25 - app.services.chatbot - INFO - Executing function: combined_search with args: {'query': 'management discussion and analysis', 'chunk_types': ['semantic_chunk'], 'section_filters': ['Management Discussion and Analysis'], 'data_category': 'consolidated', 'retrieve_priority_tables': False}
+2026-04-01 09:25:25 - app.services.retrieval - INFO - Starting semantic search for document 33bee607-6d16-4e8a-8e47-dac530c53a60 with query: 'management discussion and analysis...'
+2026-04-01 09:25:25 - app.services.retrieval - INFO - Applying section filters: ['Management Discussion and Analysis']
+2026-04-01 09:25:25 - app.services.retrieval - WARNING - No vectors found for semantic search - document may not be processed yet
+2026-04-01 09:25:25 - app.services.retrieval - INFO - Starting table search for document 33bee607-6d16-4e8a-8e47-dac530c53a60 with query: 'management discussion and analysis...'
+2026-04-01 09:25:25 - app.services.retrieval - WARNING - No table vectors found for document 33bee607-6d16-4e8a-8e47-dac530c53a60
+2026-04-01 09:25:25 - app.services.chatbot - INFO - Executed combined_search in iteration 2, call 1: Found 0 sections and 0 tables
+2026-04-01 09:25:25 - app.services.chatbot - INFO - Function call arguments: {'query': 'analysis of performance', 'chunk_types': ['semantic_chunk'], 'section_filters': ['Management Discussion and Analysis'], 'data_category': 'consolidated', 'retrieve_priority_tables': False}
+2026-04-01 09:25:25 - app.services.chatbot - INFO - Executing function: combined_search with args: {'query': 'analysis of performance', 'chunk_types': ['semantic_chunk'], 'section_filters': ['Management Discussion and Analysis'], 'data_category': 'consolidated', 'retrieve_priority_tables': False}
+2026-04-01 09:25:25 - app.services.retrieval - INFO - Starting semantic search for document 33bee607-6d16-4e8a-8e47-dac530c53a60 with query: 'analysis of performance...'
+2026-04-01 09:25:25 - app.services.retrieval - INFO - Applying section filters: ['Management Discussion and Analysis']
+2026-04-01 09:25:25 - app.services.retrieval - WARNING - No vectors found for semantic search - document may not be processed yet
+2026-04-01 09:25:25 - app.services.retrieval - INFO - Starting table search for document 33bee607-6d16-4e8a-8e47-dac530c53a60 with query: 'analysis of performance...'
+2026-04-01 09:25:25 - app.services.retrieval - WARNING - No table vectors found for document 33bee607-6d16-4e8a-8e47-dac530c53a60
+2026-04-01 09:25:25 - app.services.chatbot - INFO - Executed combined_search in iteration 2, call 2: Found 0 sections and 0 tables
+2026-04-01 09:25:25 - app.services.chatbot - INFO - Function call arguments: {'query': 'management discussion', 'chunk_types': ['semantic_chunk'], 'section_filters': ['Management Discussion and Analysis'], 'data_category': 'standalone', 'retrieve_priority_tables': False}
+2026-04-01 09:25:25 - app.services.chatbot - INFO - Executing function: combined_search with args: {'query': 'management discussion', 'chunk_types': ['semantic_chunk'], 'section_filters': ['Management Discussion and Analysis'], 'data_category': 'standalone', 'retrieve_priority_tables': False}
+2026-04-01 09:25:25 - app.services.retrieval - INFO - Starting semantic search for document 33bee607-6d16-4e8a-8e47-dac530c53a60 with query: 'management discussion...'
+2026-04-01 09:25:25 - app.services.retrieval - INFO - Applying section filters: ['Management Discussion and Analysis']
+2026-04-01 09:25:25 - app.services.retrieval - WARNING - No vectors found for semantic search - document may not be processed yet
+2026-04-01 09:25:25 - app.services.retrieval - INFO - Starting table search for document 33bee607-6d16-4e8a-8e47-dac530c53a60 with query: 'management discussion...'
+2026-04-01 09:25:25 - app.services.retrieval - WARNING - No table vectors found for document 33bee607-6d16-4e8a-8e47-dac530c53a60
+2026-04-01 09:25:25 - app.services.chatbot - INFO - Executed combined_search in iteration 2, call 3: Found 0 sections and 0 tables
+2026-04-01 09:25:25 - app.services.chatbot - INFO - Function call arguments: {'query': 'analysis of performance', 'chunk_types': ['semantic_chunk'], 'section_filters': ['Management Discussion and Analysis'], 'data_category': 'standalone', 'retrieve_priority_tables': False}
+2026-04-01 09:25:25 - app.services.chatbot - INFO - Executing function: combined_search with args: {'query': 'analysis of performance', 'chunk_types': ['semantic_chunk'], 'section_filters': ['Management Discussion and Analysis'], 'data_category': 'standalone', 'retrieve_priority_tables': False}
+2026-04-01 09:25:25 - app.services.retrieval - INFO - Starting semantic search for document 33bee607-6d16-4e8a-8e47-dac530c53a60 with query: 'analysis of performance...'
+2026-04-01 09:25:25 - app.services.retrieval - INFO - Applying section filters: ['Management Discussion and Analysis']
+2026-04-01 09:25:25 - app.services.retrieval - WARNING - No vectors found for semantic search - document may not be processed yet
+2026-04-01 09:25:25 - app.services.retrieval - INFO - Starting table search for document 33bee607-6d16-4e8a-8e47-dac530c53a60 with query: 'analysis of performance...'
+2026-04-01 09:25:26 - app.services.retrieval - WARNING - No table vectors found for document 33bee607-6d16-4e8a-8e47-dac530c53a60
+2026-04-01 09:25:26 - app.services.chatbot - INFO - Executed combined_search in iteration 2, call 4: Found 0 sections and 0 tables
+2026-04-01 09:25:27 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 2866, Output: 96, Total: 2962, Cost: $0.006500
+2026-04-01 09:25:27 - app.services.chatbot - INFO - Evaluate and respond response: {"continue":"yes","remove_old_context_fully":"no","feedback":"No results or relevant contexts were found for 'management discussion and analysis' or performance analysis in either consolidated or standalone categories. Try broader search queries, such as 'MD&A', 'annual performance', 'operational overview', or search the entire document for summaries or highlights that discuss overall performance. Also, remove section filters and search document-wide to locate any commentary related to performance.","final_answer":null}
+2026-04-01 09:25:27 - app.services.chatbot - INFO - Evaluate and respond result: continue=yes, remove_old_context_fully=no
+2026-04-01 09:25:27 - app.services.chatbot - INFO - Continuing to iteration 3 with feedback: No results or relevant contexts were found for 'management discussion and analysis' or performance analysis in either consolidated or standalone categories. Try broader search queries, such as 'MD&A', 'annual performance', 'operational overview', or search the entire document for summaries or highlights that discuss overall performance. Also, remove section filters and search document-wide to locate any commentary related to performance.
+2026-04-01 09:25:27 - app.services.chatbot - INFO - LLM iteration 3
+2026-04-01 09:25:28 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 2370, Output: 71, Total: 2441, Cost: $0.005308
+2026-04-01 09:25:28 - app.services.chatbot - INFO - LLM response (iteration 3): No results or relevant content were found for "management discussion and analysis" or any related queries regarding performance analysis in your document. There are no processed sections or tables for these topics in either consolidated or standalone categories. If you have other performance-related keywords or want an operational overview, please specify, and I'll attempt a broader search across all document content.
+2026-04-01 09:25:28 - app.services.chatbot - INFO - No tool calls, so final answer is the message content
+2026-04-01 09:25:28 - app.services.chatbot - WARNING - Reached max iterations (3) without final answer - generating response with accumulated context
+2026-04-01 09:25:30 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 2026, Output: 92, Total: 2118, Cost: $0.004788
+2026-04-01 09:25:30 - app.services.chatbot - INFO - Generated final answer using accumulated context after 3 iterations
+2026-04-01 09:25:30 - app.services.token_tracker - INFO - Token usage saved to processed_docs/33bee607-6d16-4e8a-8e47-dac530c53a60/token_usage.json
+2026-04-01 09:25:30 - app.services.chatbot - INFO - Extracted metadata for 0 unique sources
+2026-04-01 09:25:30 - app.services.content_generation - INFO - Executing query 3: Key operational achievements and milestones in the reporting period
+2026-04-01 09:25:30 - app.services.chatbot - INFO - Processing query for document 33bee607-6d16-4e8a-8e47-dac530c53a60: Key operational achievements and milestones in the reporting period
+2026-04-01 09:25:30 - app.services.token_tracker - INFO - Token tracking initialized for document: 33bee607-6d16-4e8a-8e47-dac530c53a60
+2026-04-01 09:25:30 - app.services.chatbot - INFO - Starting new conversation - adding system prompt
+2026-04-01 09:25:30 - app.services.chatbot - INFO - LLM iteration 1
+2026-04-01 09:25:30 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 1472, Output: 41, Total: 1513, Cost: $0.003272
+2026-04-01 09:25:30 - app.services.chatbot - INFO - LLM response (iteration 1): None
+2026-04-01 09:25:30 - app.services.chatbot - INFO - LLM requested 1 function calls
+2026-04-01 09:25:30 - app.services.chatbot - INFO - Function call arguments: {'query': 'Key operational achievements and milestones in the reporting period', 'data_category': 'consolidated', 'chunk_types': ['semantic_chunk', 'table_chunk']}
+2026-04-01 09:25:30 - app.services.chatbot - INFO - Executing function: combined_search with args: {'query': 'Key operational achievements and milestones in the reporting period', 'data_category': 'consolidated', 'chunk_types': ['semantic_chunk', 'table_chunk']}
+2026-04-01 09:25:30 - app.services.retrieval - INFO - Starting semantic search for document 33bee607-6d16-4e8a-8e47-dac530c53a60 with query: 'Key operational achievements and milestones in the reporting period...'
+2026-04-01 09:25:30 - app.services.retrieval - WARNING - No vectors found for semantic search - document may not be processed yet
+2026-04-01 09:25:30 - app.services.retrieval - INFO - Starting table search for document 33bee607-6d16-4e8a-8e47-dac530c53a60 with query: 'Key operational achievements and milestones in the reporting period...'
+2026-04-01 09:25:31 - app.services.retrieval - WARNING - No table vectors found for document 33bee607-6d16-4e8a-8e47-dac530c53a60
+2026-04-01 09:25:31 - app.services.chatbot - INFO - Executed combined_search in iteration 1, call 1: Found 0 sections and 0 tables
+2026-04-01 09:25:33 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 2131, Output: 86, Total: 2217, Cost: $0.004950
+2026-04-01 09:25:33 - app.services.chatbot - INFO - Evaluate and respond response: {"continue":"yes","remove_old_context_fully":"yes","feedback":"No relevant information was retrieved. To answer the query about key operational achievements and milestones, search for phrases like 'operational achievements,' 'key milestones,' 'performance highlights,' or 'major accomplishments' in both semantic and table contexts. You may also search for sections such as 'Management Discussion' or 'Director's Report.'","final_answer":null}
+2026-04-01 09:25:33 - app.services.chatbot - INFO - Evaluate and respond result: continue=yes, remove_old_context_fully=yes
+2026-04-01 09:25:33 - app.services.chatbot - INFO - Clearing function call context and continuing to iteration 2
+2026-04-01 09:25:33 - app.services.chatbot - INFO - Continuing to iteration 2 with feedback: No relevant information was retrieved. To answer the query about key operational achievements and milestones, search for phrases like 'operational achievements,' 'key milestones,' 'performance highlights,' or 'major accomplishments' in both semantic and table contexts. You may also search for sections such as 'Management Discussion' or 'Director's Report.'
+2026-04-01 09:25:33 - app.services.chatbot - INFO - LLM iteration 2
+2026-04-01 09:25:33 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 1385, Output: 68, Total: 1453, Cost: $0.003314
+2026-04-01 09:25:33 - app.services.chatbot - INFO - LLM response (iteration 2): None
+2026-04-01 09:25:33 - app.services.chatbot - INFO - LLM requested 1 function calls
+2026-04-01 09:25:33 - app.services.chatbot - INFO - Function call arguments: {'query': 'operational achievements, key milestones, performance highlights, major accomplishments', 'chunk_types': ['semantic_chunk', 'table_chunk'], 'section_filters': ['Management Discussion and Analysis', "Director's Report", 'Highlights', 'Performance Highlights'], 'data_category': 'consolidated', 'retrieve_priority_tables': False}
+2026-04-01 09:25:33 - app.services.chatbot - INFO - Executing function: combined_search with args: {'query': 'operational achievements, key milestones, performance highlights, major accomplishments', 'chunk_types': ['semantic_chunk', 'table_chunk'], 'section_filters': ['Management Discussion and Analysis', "Director's Report", 'Highlights', 'Performance Highlights'], 'data_category': 'consolidated', 'retrieve_priority_tables': False}
+2026-04-01 09:25:33 - app.services.retrieval - INFO - Starting semantic search for document 33bee607-6d16-4e8a-8e47-dac530c53a60 with query: 'operational achievements, key milestones, performance highlights, major accomplishments...'
+2026-04-01 09:25:33 - app.services.retrieval - INFO - Applying section filters: ['Management Discussion and Analysis', "Director's Report", 'Highlights', 'Performance Highlights']
+2026-04-01 09:25:34 - app.services.retrieval - WARNING - No vectors found for semantic search - document may not be processed yet
+2026-04-01 09:25:34 - app.services.retrieval - INFO - Starting table search for document 33bee607-6d16-4e8a-8e47-dac530c53a60 with query: 'operational achievements, key milestones, performance highlights, major accomplishments...'
+2026-04-01 09:25:34 - app.services.retrieval - WARNING - No table vectors found for document 33bee607-6d16-4e8a-8e47-dac530c53a60
+2026-04-01 09:25:34 - app.services.chatbot - INFO - Executed combined_search in iteration 2, call 1: Found 0 sections and 0 tables
+2026-04-01 09:25:35 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 2105, Output: 78, Total: 2183, Cost: $0.004834
+2026-04-01 09:25:35 - app.services.chatbot - INFO - Evaluate and respond response: {"continue":"yes","remove_old_context_fully":"yes","feedback":"No relevant contexts or data were retrieved. If available, retry with broader search using keywords such as 'achievements', 'milestones', 'year in review', 'business overview', 'operations', and remove section filters to capture any summary or narrative on operational performance in the reporting period.","final_answer":null}
+2026-04-01 09:25:35 - app.services.chatbot - INFO - Evaluate and respond result: continue=yes, remove_old_context_fully=yes
+2026-04-01 09:25:35 - app.services.chatbot - INFO - Clearing function call context and continuing to iteration 3
+2026-04-01 09:25:35 - app.services.chatbot - INFO - Continuing to iteration 3 with feedback: No relevant contexts or data were retrieved. If available, retry with broader search using keywords such as 'achievements', 'milestones', 'year in review', 'business overview', 'operations', and remove section filters to capture any summary or narrative on operational performance in the reporting period.
+2026-04-01 09:25:35 - app.services.chatbot - INFO - LLM iteration 3
+2026-04-01 09:25:36 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 1378, Output: 47, Total: 1425, Cost: $0.003132
+2026-04-01 09:25:36 - app.services.chatbot - INFO - LLM response (iteration 3): None
+2026-04-01 09:25:36 - app.services.chatbot - INFO - LLM requested 1 function calls
+2026-04-01 09:25:36 - app.services.chatbot - INFO - Function call arguments: {'query': 'achievements, milestones, year in review, business overview, operations, operational achievements, operational milestones', 'data_category': 'consolidated', 'retrieve_priority_tables': False}
+2026-04-01 09:25:36 - app.services.chatbot - INFO - Executing function: combined_search with args: {'query': 'achievements, milestones, year in review, business overview, operations, operational achievements, operational milestones', 'data_category': 'consolidated', 'retrieve_priority_tables': False}
+2026-04-01 09:25:36 - app.services.retrieval - INFO - Starting semantic search for document 33bee607-6d16-4e8a-8e47-dac530c53a60 with query: 'achievements, milestones, year in review, business overview, operations, operational achievements, o...'
+2026-04-01 09:25:36 - app.services.retrieval - INFO - No chunk_types specified, searching all chunk types
+2026-04-01 09:25:36 - app.services.retrieval - WARNING - No vectors found for semantic search - document may not be processed yet
+2026-04-01 09:25:36 - app.services.retrieval - INFO - Starting table search for document 33bee607-6d16-4e8a-8e47-dac530c53a60 with query: 'achievements, milestones, year in review, business overview, operations, operational achievements, o...'
+2026-04-01 09:25:36 - app.services.retrieval - WARNING - No table vectors found for document 33bee607-6d16-4e8a-8e47-dac530c53a60
+2026-04-01 09:25:36 - app.services.chatbot - INFO - Executed combined_search in iteration 3, call 1: Found 0 sections and 0 tables
+2026-04-01 09:25:37 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 2057, Output: 83, Total: 2140, Cost: $0.004778
+2026-04-01 09:25:37 - app.services.chatbot - INFO - Evaluate and respond response: {"continue":"yes","remove_old_context_fully":"yes","feedback":"No operational achievements or milestones were found. Retry with a broader search, including narrative and summary sections such as 'management discussion', 'director's report', 'strategic review', and similar business overview topics, to capture any qualitative or narrative insights about achievements or milestones. Focus on consolidated data unless user requests otherwise.","final_answer":null}
+2026-04-01 09:25:37 - app.services.chatbot - INFO - Evaluate and respond result: continue=yes, remove_old_context_fully=yes
+2026-04-01 09:25:37 - app.services.chatbot - INFO - Clearing function call context and continuing to iteration 4
+2026-04-01 09:25:37 - app.services.chatbot - INFO - Continuing to iteration 4 with feedback: No operational achievements or milestones were found. Retry with a broader search, including narrative and summary sections such as 'management discussion', 'director's report', 'strategic review', and similar business overview topics, to capture any qualitative or narrative insights about achievements or milestones. Focus on consolidated data unless user requests otherwise.
+2026-04-01 09:25:37 - app.services.chatbot - WARNING - Reached max iterations (3) without final answer - generating response with accumulated context
+2026-04-01 09:25:39 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 970, Output: 144, Total: 1114, Cost: $0.003092
+2026-04-01 09:25:39 - app.services.chatbot - INFO - Generated final answer using accumulated context after 3 iterations
+2026-04-01 09:25:39 - app.services.token_tracker - INFO - Token usage saved to processed_docs/33bee607-6d16-4e8a-8e47-dac530c53a60/token_usage.json
+2026-04-01 09:25:39 - app.services.chatbot - INFO - Extracted metadata for 0 unique sources
+2026-04-01 09:25:42 - app.services.content_generation - INFO - Content generation completed successfully in 26.61s
+2026-04-01 09:25:42 - app.services.content_generation - INFO - Total tokens used: 30560 input, 1467 output
+2026-04-01 09:25:42 - app.services.content_generation - INFO - Total cost: $0.102652
+2026-04-01 09:25:42 - app.services.content_generation - INFO - Content saved to: /app/results/content-generation/8773db15-1b2c-4d54-8085-76d94f7aba17_20260401_092542_content.md
+2026-04-01 09:25:42 - app.services.content_generation - INFO - Response saved to: /app/results/content-generation/8773db15-1b2c-4d54-8085-76d94f7aba17_20260401_092542_response.json
+2026-04-01 09:25:42 - app.services.content_generation - INFO - ✅ Results saved successfully:
+2026-04-01 09:25:42 - app.services.content_generation - INFO -    📄 Content: /app/results/content-generation/8773db15-1b2c-4d54-8085-76d94f7aba17_20260401_092542_content.md
+2026-04-01 09:25:42 - app.services.content_generation - INFO -    📊 Response: /app/results/content-generation/8773db15-1b2c-4d54-8085-76d94f7aba17_20260401_092542_response.json
+2026-04-01 09:25:42 - app.routers.content_generation - INFO - Content generation completed for document 33bee607-6d16-4e8a-8e47-dac530c53a60 in 26.61s
+2026-04-01 09:25:42 - app.routers.content_generation - INFO - Generated 3 queries and consulted 3 sources
+2026-04-01 09:25:42 - app.routers.content_generation - INFO - Input tokens: 30560, Output tokens: 1467, Total cost: $0.102652
+2026-04-01 09:25:43 - root - INFO - Response: 200 user_id=kunal.bariwal@irisbusiness.com processing_time=27.1079s
+2026-04-01 11:56:22 - root - INFO - Request: GET http://iriscopilot.irisbusiness.com/api/v1/sessions/8773db15-1b2c-4d54-8085-76d94f7aba17 user_id=kunal.bariwal@irisbusiness.com
+2026-04-01 11:56:22 - app.services.database - INFO - No session found for conversation_id 8773db15-1b2c-4d54-8085-76d94f7aba17
+2026-04-01 11:56:22 - root - INFO - Response: 404 user_id=kunal.bariwal@irisbusiness.com processing_time=0.0045s
+2026-04-01 11:56:42 - root - INFO - Request: GET http://iriscopilot.irisbusiness.com/api/v1/sessions/8773db15-1b2c-4d54-8085-76d94f7aba17 user_id=kunal.bariwal@irisbusiness.com
+2026-04-01 11:56:42 - app.services.database - INFO - No session found for conversation_id 8773db15-1b2c-4d54-8085-76d94f7aba17
+2026-04-01 11:56:42 - root - INFO - Response: 404 user_id=kunal.bariwal@irisbusiness.com processing_time=0.0068s
+2026-04-01 11:56:56 - root - INFO - Request: GET http://iriscopilot.irisbusiness.com/api/v1/sessions/8773db15-1b2c-4d54-8085-76d94f7aba17 user_id=kunal.bariwal@irisbusiness.com
+2026-04-01 11:56:56 - app.services.database - INFO - No session found for conversation_id 8773db15-1b2c-4d54-8085-76d94f7aba17
+2026-04-01 11:56:56 - root - INFO - Response: 404 user_id=kunal.bariwal@irisbusiness.com processing_time=0.0072s
+2026-04-01 13:26:07 - root - INFO - Request: POST http://iriscopilot.irisbusiness.com/api/v1/query/document user_id=sharanya.balachandran@irisbusiness.com
+2026-04-01 13:26:07 - app.routers.query - INFO - Received query request for document 373da87f-464c-4557-b02f-1c4b70da0680, conversation_id: None, enable_reranking: None
+2026-04-01 13:26:07 - app.routers.query - INFO - Generated new conversation_id: 18f7f0fe-1c2a-4d62-84b0-a583fa7e23cb
+2026-04-01 13:26:08 - app.services.database - INFO - No conversation history found for document 373da87f-464c-4557-b02f-1c4b70da0680, conversation 18f7f0fe-1c2a-4d62-84b0-a583fa7e23cb
+2026-04-01 13:26:08 - app.core.auth - INFO - ✅ Azure credentials: USING ENVIRONMENT VARIABLES (.env)
+2026-04-01 13:26:08 - app.services.chatbot - INFO - Processing query for document 373da87f-464c-4557-b02f-1c4b70da0680: What is the major revenue driver for SAP business
+2026-04-01 13:26:08 - app.services.token_tracker - INFO - Token tracking initialized for document: 373da87f-464c-4557-b02f-1c4b70da0680
+2026-04-01 13:26:08 - app.services.chatbot - INFO - Starting new conversation - adding system prompt
+2026-04-01 13:26:08 - app.services.chatbot - INFO - LLM iteration 1
+2026-04-01 13:26:09 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 1471, Output: 34, Total: 1505, Cost: $0.003214
+2026-04-01 13:26:09 - app.services.chatbot - INFO - LLM response (iteration 1): None
+2026-04-01 13:26:09 - app.services.chatbot - INFO - LLM requested 1 function calls
+2026-04-01 13:26:09 - app.services.chatbot - INFO - Function call arguments: {'query': 'major revenue driver for SAP business', 'data_category': 'consolidated', 'retrieve_priority_tables': True}
+2026-04-01 13:26:09 - app.services.chatbot - INFO - Executing function: combined_search with args: {'query': 'major revenue driver for SAP business', 'data_category': 'consolidated', 'retrieve_priority_tables': True}
+2026-04-01 13:26:09 - app.services.retrieval - INFO - Starting semantic search for document 373da87f-464c-4557-b02f-1c4b70da0680 with query: 'major revenue driver for SAP business...'
+2026-04-01 13:26:09 - app.services.retrieval - INFO - No chunk_types specified, searching all chunk types
+2026-04-01 13:26:09 - app.services.vector_service - INFO - 🔍 VECTOR SEARCH: Retrieving 50 candidates for reranking (rerank_top_k=50, limit=20)
+2026-04-01 13:26:11 - app.services.vector_service - INFO - Created payload indexes for collection: iris_doc_sharanya.balachandran@irisbusiness.com (including section_title, data_category, store, and is_priority indexes)
+2026-04-01 13:26:11 - app.services.vector_service - INFO - Qdrant vector search took 0.154 seconds
+2026-04-01 13:26:11 - app.services.vector_service - INFO - Vector search found 50 results for query: 'major revenue driver for SAP business...' (total: 0.180s)
+2026-04-01 13:26:11 - app.services.vector_service - INFO - 📊 INITIAL RESULTS: Found 50 candidates from vector search
+2026-04-01 13:26:11 - app.services.vector_service - INFO - 🔄 RERANKING: Starting reranking of 50 candidates
+2026-04-01 13:26:11 - app.services.vector_service - INFO - Applying reranking to 50 candidates
+2026-04-01 13:26:11 - app.services.reranking - INFO - Starting reranking for 50 candidates with query: 'major revenue driver for SAP business...'
+2026-04-01 13:26:11 - app.services.reranking - INFO - Computing reranking scores for 50 pairs...
+2026-04-01 13:26:14 - app.services.reranking - INFO - Reranking computation took 3.137 seconds
+2026-04-01 13:26:14 - app.services.reranking - INFO - Reranking completed in 3.137 seconds. Returned 20 results from 50 candidates
+2026-04-01 13:26:14 - app.services.reranking - INFO - Rank improvements: #17→#1, #7→#2, #27→#3
+2026-04-01 13:26:14 - app.services.vector_service - INFO - ✅ RERANKING COMPLETE: Returned 20 final results (took 3.137s)
+2026-04-01 13:26:14 - app.services.vector_service - INFO - 📤 FINAL OUTPUT: Returning 20 reranked results to LLM
+2026-04-01 13:26:14 - app.services.retrieval - INFO - Semantic search completed in 5.05 seconds
+2026-04-01 13:26:14 - app.services.retrieval - INFO - Starting table search for document 373da87f-464c-4557-b02f-1c4b70da0680 with query: 'major revenue driver for SAP business...'
+2026-04-01 13:26:14 - app.services.vector_service - INFO - 🔍 VECTOR SEARCH: Retrieving 50 candidates for reranking (rerank_top_k=50, limit=20)
+2026-04-01 13:26:16 - app.services.vector_service - INFO - Created payload indexes for collection: iris_tables_sharanya.balachandran@irisbusiness.com (including section_title, data_category, store, and is_priority indexes)
+2026-04-01 13:26:16 - app.services.vector_service - INFO - Qdrant vector search took 0.078 seconds
+2026-04-01 13:26:16 - app.services.vector_service - INFO - Vector search found 1 results for query: 'major revenue driver for SAP business...' (total: 0.104s)
+2026-04-01 13:26:16 - app.services.vector_service - INFO - 📊 INITIAL RESULTS: Found 1 candidates from vector search
+2026-04-01 13:26:16 - app.services.vector_service - INFO - ⚠️ SKIPPING RERANKING: Insufficient candidates (1 < 3)
+2026-04-01 13:26:16 - app.services.vector_service - INFO - Skipping reranking: insufficient candidates (1)
+2026-04-01 13:26:16 - app.services.vector_service - INFO - 📤 FINAL OUTPUT: Returning 1 results to LLM
+2026-04-01 13:26:16 - app.services.retrieval - INFO - Table search completed in 1.67 seconds
+2026-04-01 13:26:16 - app.services.chatbot - INFO - Executed combined_search in iteration 1, call 1: Found 20 sections and 1 tables
+2026-04-01 13:26:18 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 24810, Output: 112, Total: 24922, Cost: $0.050516
+2026-04-01 13:26:18 - app.services.chatbot - INFO - Evaluate and respond response: {"continue":"no","remove_old_context_fully":"no","feedback":"","final_answer":"The major revenue driver for SAP business is its cloud and software business. This includes cloud offerings (such as Software as a Service (SaaS), Platform as a Service (PaaS), and Infrastructure as a Service (IaaS)), software license revenue for on-premise products, and software support services. In 2024, cloud and software revenue represented 87% of SAP's total revenue, making it the primary driver for SAP's business."}
+2026-04-01 13:26:18 - app.services.chatbot - INFO - Evaluate and respond result: continue=no, remove_old_context_fully=no
+2026-04-01 13:26:18 - app.services.chatbot - INFO - Iteration loop terminated after 1 iterations (evaluation: no)
+2026-04-01 13:26:18 - app.services.token_tracker - INFO - Token usage saved to processed_docs/373da87f-464c-4557-b02f-1c4b70da0680/token_usage.json
+2026-04-01 13:26:18 - app.services.chatbot - INFO - Extracted metadata for 19 unique sources
+2026-04-01 13:26:18 - app.services.context_manager - INFO - Context management: No cleanup needed (908/128000 tokens, 0.7%)
+2026-04-01 13:26:18 - app.services.database - INFO - Saved conversation history for document 373da87f-464c-4557-b02f-1c4b70da0680, conversation 18f7f0fe-1c2a-4d62-84b0-a583fa7e23cb
+2026-04-01 13:26:18 - app.services.conversation_persistence - INFO - Saved new conversation with system prompt and 3 messages
+2026-04-01 13:26:18 - app.routers.query - INFO - Query processed successfully for document 373da87f-464c-4557-b02f-1c4b70da0680 in 11.01s - Input tokens: 26281, Output tokens: 146, Total cost: $0.053730
+2026-04-01 13:26:18 - root - INFO - Response: 200 user_id=sharanya.balachandran@irisbusiness.com processing_time=11.0140s

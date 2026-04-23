@@ -1,0 +1,1 @@
+2026-04-21 17:21:57 - app.services.document_processor - ERROR - ❌ Critical error processing batch 26: Error code: 429 - {'error': {'message': 'Too Many Requests', 'type': 'too_many_requests', 'param': None, 'code': 'too_many_requests'}}

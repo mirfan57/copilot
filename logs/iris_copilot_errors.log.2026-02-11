@@ -1,0 +1,49 @@
+2026-02-11 05:17:34 - app.services.enhanced_table_processor - ERROR - Error in table extraction: "There is no item named 'word/#_bookmark1' in the archive"
+2026-02-11 05:18:22 - app.services.vector_service - ERROR - Error getting collection stats: Unexpected Response: 404 (Not Found)
+Raw response content:
+b'{"status":{"error":"Not found: Collection `iris_doc_ea7ca26b-64e3-479c-a00c-7aa0e145b1de` doesn\'t exist!"},"time":7.8e-6}'
+2026-02-11 05:18:22 - app.services.vector_service - ERROR - Error getting collection stats: Unexpected Response: 404 (Not Found)
+Raw response content:
+b'{"status":{"error":"Not found: Collection `iris_tables_ea7ca26b-64e3-479c-a00c-7aa0e145b1de` doesn\'t exist!"},"time":7.88e-6}'
+2026-02-11 05:18:25 - app.services.vector_service - ERROR - Error getting collection stats: Unexpected Response: 404 (Not Found)
+Raw response content:
+b'{"status":{"error":"Not found: Collection `iris_doc_ea7ca26b-64e3-479c-a00c-7aa0e145b1de` doesn\'t exist!"},"time":8.2e-6}'
+2026-02-11 05:18:25 - app.services.vector_service - ERROR - Error getting collection stats: Unexpected Response: 404 (Not Found)
+Raw response content:
+b'{"status":{"error":"Not found: Collection `iris_tables_ea7ca26b-64e3-479c-a00c-7aa0e145b1de` doesn\'t exist!"},"time":6.28e-6}'
+2026-02-11 05:18:28 - app.services.vector_service - ERROR - Error getting collection stats: Unexpected Response: 404 (Not Found)
+Raw response content:
+b'{"status":{"error":"Not found: Collection `iris_doc_ea7ca26b-64e3-479c-a00c-7aa0e145b1de` doesn\'t exist!"},"time":6.44e-6}'
+2026-02-11 05:18:28 - app.services.vector_service - ERROR - Error getting collection stats: Unexpected Response: 404 (Not Found)
+Raw response content:
+b'{"status":{"error":"Not found: Collection `iris_tables_ea7ca26b-64e3-479c-a00c-7aa0e145b1de` doesn\'t exist!"},"time":7.2e-6}'
+2026-02-11 05:18:30 - app.services.vector_service - ERROR - Error getting collection stats: Unexpected Response: 404 (Not Found)
+Raw response content:
+b'{"status":{"error":"Not found: Collection `iris_doc_ea7ca26b-64e3-479c-a00c-7aa0e145b1de` doesn\'t exist!"},"time":7.28e-6}'
+2026-02-11 05:18:30 - app.services.vector_service - ERROR - Error getting collection stats: Unexpected Response: 404 (Not Found)
+Raw response content:
+b'{"status":{"error":"Not found: Collection `iris_tables_ea7ca26b-64e3-479c-a00c-7aa0e145b1de` doesn\'t exist!"},"time":7.92e-6}'
+2026-02-11 05:18:32 - app.services.vector_service - ERROR - Error getting collection stats: Unexpected Response: 404 (Not Found)
+Raw response content:
+b'{"status":{"error":"Not found: Collection `iris_doc_ea7ca26b-64e3-479c-a00c-7aa0e145b1de` doesn\'t exist!"},"time":8.2e-6}'
+2026-02-11 05:18:32 - app.services.vector_service - ERROR - Error getting collection stats: Unexpected Response: 404 (Not Found)
+Raw response content:
+b'{"status":{"error":"Not found: Collection `iris_tables_ea7ca26b-64e3-479c-a00c-7aa0e145b1de` doesn\'t exist!"},"time":5.28e-6}'
+2026-02-11 05:18:35 - app.services.vector_service - ERROR - Error getting collection stats: Unexpected Response: 404 (Not Found)
+Raw response content:
+b'{"status":{"error":"Not found: Collection `iris_doc_ea7ca26b-64e3-479c-a00c-7aa0e145b1de` doesn\'t exist!"},"time":8.4e-6}'
+2026-02-11 05:18:35 - app.services.vector_service - ERROR - Error getting collection stats: Unexpected Response: 404 (Not Found)
+Raw response content:
+b'{"status":{"error":"Not found: Collection `iris_tables_ea7ca26b-64e3-479c-a00c-7aa0e145b1de` doesn\'t exist!"},"time":8.2e-6}'
+2026-02-11 05:18:37 - app.services.vector_service - ERROR - Error getting collection stats: Unexpected Response: 404 (Not Found)
+Raw response content:
+b'{"status":{"error":"Not found: Collection `iris_doc_ea7ca26b-64e3-479c-a00c-7aa0e145b1de` doesn\'t exist!"},"time":8.32e-6}'
+2026-02-11 05:18:37 - app.services.vector_service - ERROR - Error getting collection stats: Unexpected Response: 404 (Not Found)
+Raw response content:
+b'{"status":{"error":"Not found: Collection `iris_tables_ea7ca26b-64e3-479c-a00c-7aa0e145b1de` doesn\'t exist!"},"time":7.96e-6}'
+2026-02-11 05:18:39 - app.services.vector_service - ERROR - Error getting collection stats: Unexpected Response: 404 (Not Found)
+Raw response content:
+b'{"status":{"error":"Not found: Collection `iris_doc_ea7ca26b-64e3-479c-a00c-7aa0e145b1de` doesn\'t exist!"},"time":6.32e-6}'
+2026-02-11 05:18:39 - app.services.vector_service - ERROR - Error getting collection stats: Unexpected Response: 404 (Not Found)
+Raw response content:
+b'{"status":{"error":"Not found: Collection `iris_tables_ea7ca26b-64e3-479c-a00c-7aa0e145b1de` doesn\'t exist!"},"time":8.2e-6}'

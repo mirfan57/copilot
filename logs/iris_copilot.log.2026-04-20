@@ -1,0 +1,158 @@
+2026-04-20 01:31:15 - root - INFO - Request: GET http://4.242.57.122// user_id=n/a
+2026-04-20 01:31:15 - app.core.auth - INFO - No X-User-Id provided for GET //; user_id will be None
+2026-04-20 01:31:15 - app.core.auth - WARNING - API key missing for GET // user_id=None
+2026-04-20 01:31:15 - root - INFO - Response: 401 user_id=n/a processing_time=0.0014s
+2026-04-20 01:31:31 - root - INFO - Request: GET http://4.242.57.122//?phpinfo=1 user_id=n/a
+2026-04-20 01:31:31 - app.core.auth - INFO - No X-User-Id provided for GET //; user_id will be None
+2026-04-20 01:31:31 - app.core.auth - WARNING - API key missing for GET // user_id=None
+2026-04-20 01:31:31 - root - INFO - Response: 401 user_id=n/a processing_time=0.0010s
+2026-04-20 12:03:46 - root - INFO - Request: POST http://iriscopilot.irisbusiness.com/api/v1/content-generation/generate user_id=sharanya.balachandran@irisbusiness.com
+2026-04-20 12:03:46 - app.routers.content_generation - INFO - Received content generation request for document 53da2064-787f-4322-adce-c6241b1a4a49, conversation_id: None
+2026-04-20 12:03:46 - app.routers.content_generation - INFO - Content request: Generate the accounting policy for inventories in italian
+2026-04-20 12:03:46 - app.routers.content_generation - INFO - Generated new conversation_id: b79bb8f2-17c6-4d87-b802-28dbac3e38ea
+2026-04-20 12:03:47 - app.core.auth - INFO - ✅ Azure credentials: USING ENVIRONMENT VARIABLES (.env)
+2026-04-20 12:03:47 - app.services.content_generation - INFO - Starting content generation for document 53da2064-787f-4322-adce-c6241b1a4a49
+2026-04-20 12:03:48 - app.services.content_generation - INFO - Generated 3 search queries via function calling
+2026-04-20 12:03:48 - app.services.content_generation - INFO - Executing 3 queries in parallel (max 3 concurrent)
+2026-04-20 12:03:48 - app.services.content_generation - INFO - Executing query 1: Principi contabili italiani per la valutazione delle rimanenze di magazzino
+2026-04-20 12:03:48 - app.services.chatbot - INFO - Processing query for document 53da2064-787f-4322-adce-c6241b1a4a49: Principi contabili italiani per la valutazione delle rimanenze di magazzino
+2026-04-20 12:03:48 - app.services.token_tracker - INFO - Token tracking initialized for document: 53da2064-787f-4322-adce-c6241b1a4a49
+2026-04-20 12:03:48 - app.services.chatbot - INFO - Starting new conversation - adding system prompt
+2026-04-20 12:03:48 - app.services.chatbot - INFO - LLM iteration 1
+2026-04-20 12:03:49 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 1478, Output: 39, Total: 1517, Cost: $0.003268
+2026-04-20 12:03:49 - app.services.chatbot - INFO - LLM response (iteration 1): None
+2026-04-20 12:03:49 - app.services.chatbot - INFO - LLM requested 1 function calls
+2026-04-20 12:03:49 - app.services.chatbot - INFO - Function call arguments: {'query': 'Principi contabili italiani per la valutazione delle rimanenze di magazzino', 'data_category': 'consolidated'}
+2026-04-20 12:03:49 - app.services.chatbot - INFO - Executing function: combined_search with args: {'query': 'Principi contabili italiani per la valutazione delle rimanenze di magazzino', 'data_category': 'consolidated'}
+2026-04-20 12:03:49 - app.services.retrieval - INFO - Starting semantic search for document 53da2064-787f-4322-adce-c6241b1a4a49 with query: 'Principi contabili italiani per la valutazione delle rimanenze di magazzino...'
+2026-04-20 12:03:49 - app.services.retrieval - INFO - No chunk_types specified, searching all chunk types
+2026-04-20 12:03:50 - app.services.vector_service - INFO - 🔍 VECTOR SEARCH: Retrieving 50 candidates for reranking (rerank_top_k=50, limit=20)
+2026-04-20 12:03:51 - app.services.vector_service - INFO - Created payload indexes for collection: iris_doc_sharanya.balachandran@irisbusiness.com (including section_title, data_category, store, and is_priority indexes)
+2026-04-20 12:03:51 - app.services.content_generation - INFO - Executing query 2: Normativa OIC 13 sulle rimanenze: sintesi e applicazione pratica
+2026-04-20 12:03:51 - app.services.chatbot - INFO - Processing query for document 53da2064-787f-4322-adce-c6241b1a4a49: Normativa OIC 13 sulle rimanenze: sintesi e applicazione pratica
+2026-04-20 12:03:51 - app.services.token_tracker - INFO - Token tracking initialized for document: 53da2064-787f-4322-adce-c6241b1a4a49
+2026-04-20 12:03:51 - app.services.chatbot - INFO - Starting new conversation - adding system prompt
+2026-04-20 12:03:51 - app.services.chatbot - INFO - LLM iteration 1
+2026-04-20 12:03:53 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 1478, Output: 55, Total: 1533, Cost: $0.003396
+2026-04-20 12:03:53 - app.services.chatbot - INFO - LLM response (iteration 1): None
+2026-04-20 12:03:53 - app.services.chatbot - INFO - LLM requested 1 function calls
+2026-04-20 12:03:53 - app.services.chatbot - INFO - Function call arguments: {'query': 'Normativa OIC 13 sulle rimanenze: sintesi e applicazione pratica', 'data_category': 'consolidated', 'chunk_types': ['semantic_chunk', 'table_chunk'], 'retrieve_priority_tables': False}
+2026-04-20 12:03:53 - app.services.chatbot - INFO - Executing function: combined_search with args: {'query': 'Normativa OIC 13 sulle rimanenze: sintesi e applicazione pratica', 'data_category': 'consolidated', 'chunk_types': ['semantic_chunk', 'table_chunk'], 'retrieve_priority_tables': False}
+2026-04-20 12:03:53 - app.services.retrieval - INFO - Starting semantic search for document 53da2064-787f-4322-adce-c6241b1a4a49 with query: 'Normativa OIC 13 sulle rimanenze: sintesi e applicazione pratica...'
+2026-04-20 12:03:53 - app.services.vector_service - INFO - 🔍 VECTOR SEARCH: Retrieving 50 candidates for reranking (rerank_top_k=50, limit=20)
+2026-04-20 12:03:54 - app.services.vector_service - INFO - Created payload indexes for collection: iris_doc_sharanya.balachandran@irisbusiness.com (including section_title, data_category, store, and is_priority indexes)
+2026-04-20 12:03:54 - app.services.content_generation - INFO - Executing query 3: Esempi di policy contabile per le rimanenze secondo i principi italiani
+2026-04-20 12:03:54 - app.services.chatbot - INFO - Processing query for document 53da2064-787f-4322-adce-c6241b1a4a49: Esempi di policy contabile per le rimanenze secondo i principi italiani
+2026-04-20 12:03:54 - app.services.token_tracker - INFO - Token tracking initialized for document: 53da2064-787f-4322-adce-c6241b1a4a49
+2026-04-20 12:03:54 - app.services.chatbot - INFO - Starting new conversation - adding system prompt
+2026-04-20 12:03:54 - app.services.chatbot - INFO - LLM iteration 1
+2026-04-20 12:03:55 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 1477, Output: 48, Total: 1525, Cost: $0.003338
+2026-04-20 12:03:55 - app.services.chatbot - INFO - LLM response (iteration 1): None
+2026-04-20 12:03:55 - app.services.chatbot - INFO - LLM requested 1 function calls
+2026-04-20 12:03:55 - app.services.chatbot - INFO - Function call arguments: {'query': 'Esempi di policy contabile per le rimanenze secondo i principi italiani', 'chunk_types': ['semantic_chunk', 'table_chunk'], 'data_category': 'consolidated'}
+2026-04-20 12:03:55 - app.services.chatbot - INFO - Executing function: combined_search with args: {'query': 'Esempi di policy contabile per le rimanenze secondo i principi italiani', 'chunk_types': ['semantic_chunk', 'table_chunk'], 'data_category': 'consolidated'}
+2026-04-20 12:03:55 - app.services.retrieval - INFO - Starting semantic search for document 53da2064-787f-4322-adce-c6241b1a4a49 with query: 'Esempi di policy contabile per le rimanenze secondo i principi italiani...'
+2026-04-20 12:03:56 - app.services.vector_service - INFO - 🔍 VECTOR SEARCH: Retrieving 50 candidates for reranking (rerank_top_k=50, limit=20)
+2026-04-20 12:03:57 - app.services.vector_service - INFO - Created payload indexes for collection: iris_doc_sharanya.balachandran@irisbusiness.com (including section_title, data_category, store, and is_priority indexes)
+2026-04-20 12:03:58 - app.services.vector_service - INFO - Qdrant vector search took 0.229 seconds
+2026-04-20 12:03:58 - app.services.vector_service - INFO - Vector search found 50 results for query: 'Principi contabili italiani per la valutazione del...' (total: 6.720s)
+2026-04-20 12:03:58 - app.services.vector_service - INFO - 📊 INITIAL RESULTS: Found 50 candidates from vector search
+2026-04-20 12:03:58 - app.services.vector_service - INFO - 🔄 RERANKING: Starting reranking of 50 candidates
+2026-04-20 12:03:58 - app.services.vector_service - INFO - Applying reranking to 50 candidates
+2026-04-20 12:03:58 - app.services.reranking - INFO - Starting reranking for 50 candidates with query: 'Principi contabili italiani per la valutazione del...'
+2026-04-20 12:03:58 - app.services.reranking - INFO - Computing reranking scores for 50 pairs...
+2026-04-20 12:03:58 - app.services.vector_service - INFO - Qdrant vector search took 0.082 seconds
+2026-04-20 12:03:58 - app.services.vector_service - INFO - Vector search found 50 results for query: 'Esempi di policy contabile per le rimanenze second...' (total: 0.655s)
+2026-04-20 12:03:58 - app.services.vector_service - INFO - 📊 INITIAL RESULTS: Found 50 candidates from vector search
+2026-04-20 12:03:58 - app.services.vector_service - INFO - 🔄 RERANKING: Starting reranking of 50 candidates
+2026-04-20 12:03:58 - app.services.vector_service - INFO - Applying reranking to 50 candidates
+2026-04-20 12:03:58 - app.services.reranking - INFO - Starting reranking for 50 candidates with query: 'Esempi di policy contabile per le rimanenze second...'
+2026-04-20 12:03:58 - app.services.reranking - INFO - Computing reranking scores for 50 pairs...
+2026-04-20 12:03:58 - app.services.vector_service - INFO - Qdrant vector search took 0.082 seconds
+2026-04-20 12:03:58 - app.services.vector_service - INFO - Vector search found 50 results for query: 'Normativa OIC 13 sulle rimanenze: sintesi e applic...' (total: 3.689s)
+2026-04-20 12:03:58 - app.services.vector_service - INFO - 📊 INITIAL RESULTS: Found 50 candidates from vector search
+2026-04-20 12:03:58 - app.services.vector_service - INFO - 🔄 RERANKING: Starting reranking of 50 candidates
+2026-04-20 12:03:58 - app.services.vector_service - INFO - Applying reranking to 50 candidates
+2026-04-20 12:03:58 - app.services.reranking - INFO - Starting reranking for 50 candidates with query: 'Normativa OIC 13 sulle rimanenze: sintesi e applic...'
+2026-04-20 12:03:58 - app.services.reranking - INFO - Computing reranking scores for 50 pairs...
+2026-04-20 12:04:05 - app.services.reranking - INFO - Reranking computation took 7.353 seconds
+2026-04-20 12:04:05 - app.services.reranking - INFO - Reranking completed in 7.353 seconds. Returned 20 results from 50 candidates
+2026-04-20 12:04:05 - app.services.reranking - INFO - Rank improvements: #16→#2, #36→#3
+2026-04-20 12:04:05 - app.services.vector_service - INFO - ✅ RERANKING COMPLETE: Returned 20 final results (took 7.353s)
+2026-04-20 12:04:05 - app.services.vector_service - INFO - 📤 FINAL OUTPUT: Returning 20 reranked results to LLM
+2026-04-20 12:04:05 - app.services.retrieval - INFO - Semantic search completed in 12.76 seconds
+2026-04-20 12:04:05 - app.services.retrieval - INFO - Starting table search for document 53da2064-787f-4322-adce-c6241b1a4a49 with query: 'Normativa OIC 13 sulle rimanenze: sintesi e applicazione pratica...'
+2026-04-20 12:04:06 - app.services.vector_service - INFO - 🔍 VECTOR SEARCH: Retrieving 50 candidates for reranking (rerank_top_k=50, limit=20)
+2026-04-20 12:04:07 - app.services.vector_service - INFO - Created payload indexes for collection: iris_tables_sharanya.balachandran@irisbusiness.com (including section_title, data_category, store, and is_priority indexes)
+2026-04-20 12:04:07 - app.services.reranking - INFO - Reranking computation took 9.239 seconds
+2026-04-20 12:04:07 - app.services.reranking - INFO - Reranking completed in 9.239 seconds. Returned 20 results from 50 candidates
+2026-04-20 12:04:07 - app.services.reranking - INFO - Rank improvements: #12→#1, #6→#2, #41→#3
+2026-04-20 12:04:07 - app.services.vector_service - INFO - ✅ RERANKING COMPLETE: Returned 20 final results (took 9.240s)
+2026-04-20 12:04:07 - app.services.vector_service - INFO - 📤 FINAL OUTPUT: Returning 20 reranked results to LLM
+2026-04-20 12:04:07 - app.services.retrieval - INFO - Semantic search completed in 17.69 seconds
+2026-04-20 12:04:07 - app.services.retrieval - INFO - Starting table search for document 53da2064-787f-4322-adce-c6241b1a4a49 with query: 'Principi contabili italiani per la valutazione delle rimanenze di magazzino...'
+2026-04-20 12:04:07 - app.services.vector_service - INFO - 🔍 VECTOR SEARCH: Retrieving 50 candidates for reranking (rerank_top_k=50, limit=20)
+2026-04-20 12:04:08 - app.services.vector_service - INFO - Created payload indexes for collection: iris_tables_sharanya.balachandran@irisbusiness.com (including section_title, data_category, store, and is_priority indexes)
+2026-04-20 12:04:09 - app.services.reranking - INFO - Reranking computation took 10.647 seconds
+2026-04-20 12:04:09 - app.services.reranking - INFO - Reranking completed in 10.647 seconds. Returned 20 results from 50 candidates
+2026-04-20 12:04:09 - app.services.reranking - INFO - Rank improvements: #25→#1, #48→#2, #39→#3
+2026-04-20 12:04:09 - app.services.vector_service - INFO - ✅ RERANKING COMPLETE: Returned 20 final results (took 10.647s)
+2026-04-20 12:04:09 - app.services.vector_service - INFO - 📤 FINAL OUTPUT: Returning 20 reranked results to LLM
+2026-04-20 12:04:09 - app.services.retrieval - INFO - Semantic search completed in 13.04 seconds
+2026-04-20 12:04:09 - app.services.retrieval - INFO - Starting table search for document 53da2064-787f-4322-adce-c6241b1a4a49 with query: 'Esempi di policy contabile per le rimanenze secondo i principi italiani...'
+2026-04-20 12:04:09 - app.services.vector_service - INFO - 🔍 VECTOR SEARCH: Retrieving 50 candidates for reranking (rerank_top_k=50, limit=20)
+2026-04-20 12:04:10 - app.services.vector_service - INFO - Created payload indexes for collection: iris_tables_sharanya.balachandran@irisbusiness.com (including section_title, data_category, store, and is_priority indexes)
+2026-04-20 12:04:10 - app.services.vector_service - INFO - Qdrant vector search took 0.071 seconds
+2026-04-20 12:04:10 - app.services.vector_service - INFO - Vector search found 0 results for query: 'Principi contabili italiani per la valutazione del...' (total: 1.597s)
+2026-04-20 12:04:10 - app.services.vector_service - INFO - 📊 INITIAL RESULTS: Found 0 candidates from vector search
+2026-04-20 12:04:10 - app.services.vector_service - INFO - ⚠️ SKIPPING RERANKING: Insufficient candidates (0 < 3)
+2026-04-20 12:04:10 - app.services.vector_service - INFO - Skipping reranking: insufficient candidates (0)
+2026-04-20 12:04:10 - app.services.vector_service - INFO - 📤 FINAL OUTPUT: Returning 0 results to LLM
+2026-04-20 12:04:10 - app.services.retrieval - INFO - No table search results found for query: 'Principi contabili italiani per la valutazione delle rimanenze di magazzino'
+2026-04-20 12:04:10 - app.services.chatbot - INFO - Executed combined_search in iteration 1, call 1: Found 20 sections and 0 tables
+2026-04-20 12:04:14 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 31987, Output: 145, Total: 32132, Cost: $0.065134
+2026-04-20 12:04:14 - app.services.chatbot - INFO - Evaluate and respond response: {"continue":"no","remove_old_context_fully":"no","feedback":"","final_answer":"Le rimanenze di magazzino, secondo i principi contabili italiani (OIC), sono valutate al minore tra il costo di acquisto o di produzione e il valore netto di realizzo. Il valore netto di realizzo è rappresentato dall’ammontare che l’impresa si attende di ottenere dalla vendita delle rimanenze nel normale svolgimento dell’attività, al netto dei costi stimati per il completamento e per realizzare la vendita. Il costo delle rimanenze di merci e di prodotti petroliferi è determinato utilizzando il metodo del costo medio ponderato."}
+2026-04-20 12:04:14 - app.services.chatbot - INFO - Evaluate and respond result: continue=no, remove_old_context_fully=no
+2026-04-20 12:04:14 - app.services.chatbot - INFO - Iteration loop terminated after 1 iterations (evaluation: no)
+2026-04-20 12:04:14 - app.services.token_tracker - INFO - Token usage saved to processed_docs/53da2064-787f-4322-adce-c6241b1a4a49/token_usage.json
+2026-04-20 12:04:14 - app.services.chatbot - INFO - Extracted metadata for 15 unique sources
+2026-04-20 12:04:14 - app.services.vector_service - INFO - Qdrant vector search took 0.070 seconds
+2026-04-20 12:04:14 - app.services.vector_service - INFO - Vector search found 0 results for query: 'Esempi di policy contabile per le rimanenze second...' (total: 4.435s)
+2026-04-20 12:04:14 - app.services.vector_service - INFO - 📊 INITIAL RESULTS: Found 0 candidates from vector search
+2026-04-20 12:04:14 - app.services.vector_service - INFO - ⚠️ SKIPPING RERANKING: Insufficient candidates (0 < 3)
+2026-04-20 12:04:14 - app.services.vector_service - INFO - Skipping reranking: insufficient candidates (0)
+2026-04-20 12:04:14 - app.services.vector_service - INFO - 📤 FINAL OUTPUT: Returning 0 results to LLM
+2026-04-20 12:04:14 - app.services.retrieval - INFO - No table search results found for query: 'Esempi di policy contabile per le rimanenze secondo i principi italiani'
+2026-04-20 12:04:14 - app.services.chatbot - INFO - Executed combined_search in iteration 1, call 1: Found 20 sections and 0 tables
+2026-04-20 12:04:19 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 32450, Output: 197, Total: 32647, Cost: $0.066476
+2026-04-20 12:04:19 - app.services.chatbot - INFO - Evaluate and respond response: {"continue":"no","remove_old_context_fully":"no","feedback":"","final_answer":"Un esempio di policy contabile per le rimanenze, secondo i principi italiani (OIC e prassi nazionale), riportato nella nota integrativa è:\n\n\"Le rimanenze sono valutate al minore tra il costo di acquisto o di produzione e il valore netto di realizzo; quest’ultimo valore è rappresentato dall’ammontare che l’impresa si attende di ottenere dalla loro vendita nel normale svolgimento dell’attività, al netto dei costi stimati per il completamento e per realizzare la vendita. Il costo delle rimanenze di merci e di prodotti petroliferi è determinato applicando il metodo del costo medio ponderato.\"\n\nQuesta policy segue i principi previsti dall’OIC 13 e dagli standard italiani e può essere utilizzata come esempio applicativo in nota integrativa/statutario."}
+2026-04-20 12:04:19 - app.services.chatbot - INFO - Evaluate and respond result: continue=no, remove_old_context_fully=no
+2026-04-20 12:04:19 - app.services.chatbot - INFO - Iteration loop terminated after 1 iterations (evaluation: no)
+2026-04-20 12:04:19 - app.services.token_tracker - INFO - Token usage saved to processed_docs/53da2064-787f-4322-adce-c6241b1a4a49/token_usage.json
+2026-04-20 12:04:19 - app.services.chatbot - INFO - Extracted metadata for 16 unique sources
+2026-04-20 12:04:19 - app.services.vector_service - INFO - Qdrant vector search took 0.075 seconds
+2026-04-20 12:04:19 - app.services.vector_service - INFO - Vector search found 0 results for query: 'Normativa OIC 13 sulle rimanenze: sintesi e applic...' (total: 12.202s)
+2026-04-20 12:04:19 - app.services.vector_service - INFO - 📊 INITIAL RESULTS: Found 0 candidates from vector search
+2026-04-20 12:04:19 - app.services.vector_service - INFO - ⚠️ SKIPPING RERANKING: Insufficient candidates (0 < 3)
+2026-04-20 12:04:19 - app.services.vector_service - INFO - Skipping reranking: insufficient candidates (0)
+2026-04-20 12:04:19 - app.services.vector_service - INFO - 📤 FINAL OUTPUT: Returning 0 results to LLM
+2026-04-20 12:04:19 - app.services.retrieval - INFO - No table search results found for query: 'Normativa OIC 13 sulle rimanenze: sintesi e applicazione pratica'
+2026-04-20 12:04:19 - app.services.chatbot - INFO - Executed combined_search in iteration 1, call 1: Found 20 sections and 0 tables
+2026-04-20 12:04:26 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 32291, Output: 324, Total: 32615, Cost: $0.067174
+2026-04-20 12:04:26 - app.services.chatbot - INFO - Evaluate and respond response: {"continue":"no","remove_old_context_fully":"no","feedback":"","final_answer":"OIC 13 disciplina il trattamento contabile delle rimanenze di magazzino. Sintesi:\n- Le rimanenze sono valutate al minore tra il costo di acquisto o di produzione e il valore netto di realizzo. Il valore netto di realizzo è l’ammontare che l’impresa si attende di ottenere dalla vendita nel normale svolgimento dell’attività, al netto dei costi di completamento e vendita.\n- Il costo delle rimanenze di merci e di prodotti petroliferi viene determinato applicando il metodo del costo medio ponderato.\n- Se il valore netto di realizzo risulta inferiore al costo, la rimanenza viene svalutata e la perdita portata a conto economico. Se le cause della svalutazione vengono meno nei successivi esercizi, si effettuano riprese di valore fino a concorrenza del valore inizialmente iscritto.\n- L’applicazione pratica prevede la rilevazione delle rimanenze al costo o al valore netto di realizzo, a seconda di quale sia inferiore, e la verifica periodica della necessità di eventuali svalutazioni o riprese di valore. Nel caso specifico esaminato, il fondo svalutazione rimanenze al 31 dicembre 2023 e 2024 è pari a zero, il che indica che al termine di questi esercizi non si è rilevata la necessità di svalutazioni."}
+2026-04-20 12:04:26 - app.services.chatbot - INFO - Evaluate and respond result: continue=no, remove_old_context_fully=no
+2026-04-20 12:04:26 - app.services.chatbot - INFO - Iteration loop terminated after 1 iterations (evaluation: no)
+2026-04-20 12:04:26 - app.services.token_tracker - INFO - Token usage saved to processed_docs/53da2064-787f-4322-adce-c6241b1a4a49/token_usage.json
+2026-04-20 12:04:26 - app.services.chatbot - INFO - Extracted metadata for 14 unique sources
+2026-04-20 12:04:30 - app.services.content_generation - INFO - Content generation completed successfully in 43.67s
+2026-04-20 12:04:30 - app.services.content_generation - INFO - Total tokens used: 199444 input, 1688 output
+2026-04-20 12:04:30 - app.services.content_generation - INFO - Total cost: $0.456917
+2026-04-20 12:04:30 - app.services.content_generation - INFO - Content saved to: /app/results/content-generation/b79bb8f2-17c6-4d87-b802-28dbac3e38ea_20260420_120430_content.md
+2026-04-20 12:04:30 - app.services.content_generation - INFO - Response saved to: /app/results/content-generation/b79bb8f2-17c6-4d87-b802-28dbac3e38ea_20260420_120430_response.json
+2026-04-20 12:04:30 - app.services.content_generation - INFO - ✅ Results saved successfully:
+2026-04-20 12:04:30 - app.services.content_generation - INFO -    📄 Content: /app/results/content-generation/b79bb8f2-17c6-4d87-b802-28dbac3e38ea_20260420_120430_content.md
+2026-04-20 12:04:30 - app.services.content_generation - INFO -    📊 Response: /app/results/content-generation/b79bb8f2-17c6-4d87-b802-28dbac3e38ea_20260420_120430_response.json
+2026-04-20 12:04:30 - app.routers.content_generation - INFO - Content generation completed for document 53da2064-787f-4322-adce-c6241b1a4a49 in 43.67s
+2026-04-20 12:04:30 - app.routers.content_generation - INFO - Generated 3 queries and consulted 3 sources
+2026-04-20 12:04:30 - app.routers.content_generation - INFO - Input tokens: 199444, Output tokens: 1688, Total cost: $0.456917
+2026-04-20 12:04:31 - root - INFO - Response: 200 user_id=sharanya.balachandran@irisbusiness.com processing_time=44.8807s

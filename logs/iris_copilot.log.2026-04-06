@@ -1,0 +1,8 @@
+2026-04-06 20:55:11 - root - INFO - Request: GET http://4.242.57.122// user_id=n/a
+2026-04-06 20:55:11 - app.core.auth - INFO - No X-User-Id provided for GET //; user_id will be None
+2026-04-06 20:55:11 - app.core.auth - WARNING - API key missing for GET // user_id=None
+2026-04-06 20:55:11 - root - INFO - Response: 401 user_id=n/a processing_time=0.0016s
+2026-04-06 20:55:42 - root - INFO - Request: GET http://4.242.57.122//?phpinfo=1 user_id=n/a
+2026-04-06 20:55:42 - app.core.auth - INFO - No X-User-Id provided for GET //; user_id will be None
+2026-04-06 20:55:42 - app.core.auth - WARNING - API key missing for GET // user_id=None
+2026-04-06 20:55:42 - root - INFO - Response: 401 user_id=n/a processing_time=0.0009s

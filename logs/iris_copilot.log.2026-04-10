@@ -1,0 +1,266 @@
+2026-04-10 11:47:40 - root - INFO - Request: POST http://iriscopilot.irisbusiness.com/api/v1/content-generation/generate user_id=yash.bohra@irisbusiness.com
+2026-04-10 11:47:40 - app.routers.content_generation - INFO - Received content generation request for document 0ff962b8-30a4-4fdf-920d-d050f894f17d, conversation_id: None
+2026-04-10 11:47:40 - app.routers.content_generation - INFO - Content request: Generate some content on balance sheet in 200 words for management report
+2026-04-10 11:47:40 - app.routers.content_generation - INFO - Generated new conversation_id: 96329a0d-4c90-4fa2-a04b-b29c5bfe557a
+2026-04-10 11:47:41 - app.core.auth - INFO - ✅ Azure credentials: USING ENVIRONMENT VARIABLES (.env)
+2026-04-10 11:47:41 - app.services.content_generation - INFO - Starting content generation for document 0ff962b8-30a4-4fdf-920d-d050f894f17d
+2026-04-10 11:47:42 - app.services.content_generation - INFO - Generated 3 search queries via function calling
+2026-04-10 11:47:42 - app.services.content_generation - INFO - Executing 3 queries in parallel (max 3 concurrent)
+2026-04-10 11:47:42 - app.services.content_generation - INFO - Executing query 1: Key components and structure of a balance sheet for management reporting
+2026-04-10 11:47:42 - app.services.chatbot - INFO - Processing query for document 0ff962b8-30a4-4fdf-920d-d050f894f17d: Key components and structure of a balance sheet for management reporting
+2026-04-10 11:47:42 - app.services.token_tracker - INFO - Token tracking initialized for document: 0ff962b8-30a4-4fdf-920d-d050f894f17d
+2026-04-10 11:47:42 - app.services.chatbot - INFO - Starting new conversation - adding system prompt
+2026-04-10 11:47:42 - app.services.chatbot - INFO - LLM iteration 1
+2026-04-10 11:47:44 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 1474, Output: 49, Total: 1523, Cost: $0.003340
+2026-04-10 11:47:44 - app.services.chatbot - INFO - LLM response (iteration 1): None
+2026-04-10 11:47:44 - app.services.chatbot - INFO - LLM requested 1 function calls
+2026-04-10 11:47:44 - app.services.chatbot - INFO - Function call arguments: {'query': 'key components and structure of a balance sheet for management reporting', 'chunk_types': ['semantic_chunk', 'table_chunk'], 'data_category': 'consolidated', 'retrieve_priority_tables': True}
+2026-04-10 11:47:44 - app.services.chatbot - INFO - Executing function: combined_search with args: {'query': 'key components and structure of a balance sheet for management reporting', 'chunk_types': ['semantic_chunk', 'table_chunk'], 'data_category': 'consolidated', 'retrieve_priority_tables': True}
+2026-04-10 11:47:44 - app.services.retrieval - INFO - Starting semantic search for document 0ff962b8-30a4-4fdf-920d-d050f894f17d with query: 'key components and structure of a balance sheet for management reporting...'
+2026-04-10 11:47:45 - app.services.vector_service - INFO - 🔍 VECTOR SEARCH: Retrieving 50 candidates for reranking (rerank_top_k=50, limit=20)
+2026-04-10 11:47:46 - app.services.vector_service - INFO - Created payload indexes for collection: iris_doc_yash.bohra@irisbusiness.com (including section_title, data_category, store, and is_priority indexes)
+2026-04-10 11:47:46 - app.services.content_generation - INFO - Executing query 2: Purpose and importance of the balance sheet in financial management
+2026-04-10 11:47:46 - app.services.chatbot - INFO - Processing query for document 0ff962b8-30a4-4fdf-920d-d050f894f17d: Purpose and importance of the balance sheet in financial management
+2026-04-10 11:47:46 - app.services.token_tracker - INFO - Token tracking initialized for document: 0ff962b8-30a4-4fdf-920d-d050f894f17d
+2026-04-10 11:47:46 - app.services.chatbot - INFO - Starting new conversation - adding system prompt
+2026-04-10 11:47:46 - app.services.chatbot - INFO - LLM iteration 1
+2026-04-10 11:47:47 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 1473, Output: 48, Total: 1521, Cost: $0.003330
+2026-04-10 11:47:47 - app.services.chatbot - INFO - LLM response (iteration 1): None
+2026-04-10 11:47:47 - app.services.chatbot - INFO - LLM requested 1 function calls
+2026-04-10 11:47:47 - app.services.chatbot - INFO - Function call arguments: {'query': 'purpose and importance of the balance sheet in financial management', 'chunk_types': ['semantic_chunk', 'table_chunk'], 'data_category': 'consolidated', 'retrieve_priority_tables': False}
+2026-04-10 11:47:47 - app.services.chatbot - INFO - Executing function: combined_search with args: {'query': 'purpose and importance of the balance sheet in financial management', 'chunk_types': ['semantic_chunk', 'table_chunk'], 'data_category': 'consolidated', 'retrieve_priority_tables': False}
+2026-04-10 11:47:47 - app.services.retrieval - INFO - Starting semantic search for document 0ff962b8-30a4-4fdf-920d-d050f894f17d with query: 'purpose and importance of the balance sheet in financial management...'
+2026-04-10 11:47:48 - app.services.vector_service - INFO - 🔍 VECTOR SEARCH: Retrieving 50 candidates for reranking (rerank_top_k=50, limit=20)
+2026-04-10 11:47:49 - app.services.vector_service - INFO - Created payload indexes for collection: iris_doc_yash.bohra@irisbusiness.com (including section_title, data_category, store, and is_priority indexes)
+2026-04-10 11:47:49 - app.services.content_generation - INFO - Executing query 3: How to interpret balance sheet figures for management decision-making
+2026-04-10 11:47:49 - app.services.chatbot - INFO - Processing query for document 0ff962b8-30a4-4fdf-920d-d050f894f17d: How to interpret balance sheet figures for management decision-making
+2026-04-10 11:47:49 - app.services.token_tracker - INFO - Token tracking initialized for document: 0ff962b8-30a4-4fdf-920d-d050f894f17d
+2026-04-10 11:47:49 - app.services.chatbot - INFO - Starting new conversation - adding system prompt
+2026-04-10 11:47:49 - app.services.chatbot - INFO - LLM iteration 1
+2026-04-10 11:47:50 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 1473, Output: 32, Total: 1505, Cost: $0.003202
+2026-04-10 11:47:50 - app.services.chatbot - INFO - LLM response (iteration 1): None
+2026-04-10 11:47:50 - app.services.chatbot - INFO - LLM requested 1 function calls
+2026-04-10 11:47:50 - app.services.chatbot - INFO - Function call arguments: {'query': 'How to interpret balance sheet figures for management decision-making', 'data_category': 'consolidated'}
+2026-04-10 11:47:50 - app.services.chatbot - INFO - Executing function: combined_search with args: {'query': 'How to interpret balance sheet figures for management decision-making', 'data_category': 'consolidated'}
+2026-04-10 11:47:50 - app.services.retrieval - INFO - Starting semantic search for document 0ff962b8-30a4-4fdf-920d-d050f894f17d with query: 'How to interpret balance sheet figures for management decision-making...'
+2026-04-10 11:47:50 - app.services.retrieval - INFO - No chunk_types specified, searching all chunk types
+2026-04-10 11:47:50 - app.services.vector_service - INFO - 🔍 VECTOR SEARCH: Retrieving 50 candidates for reranking (rerank_top_k=50, limit=20)
+2026-04-10 11:47:52 - app.services.vector_service - INFO - Created payload indexes for collection: iris_doc_yash.bohra@irisbusiness.com (including section_title, data_category, store, and is_priority indexes)
+2026-04-10 11:47:52 - app.services.vector_service - INFO - Qdrant vector search took 0.153 seconds
+2026-04-10 11:47:52 - app.services.vector_service - INFO - Vector search found 50 results for query: 'purpose and importance of the balance sheet in fin...' (total: 2.948s)
+2026-04-10 11:47:52 - app.services.vector_service - INFO - 📊 INITIAL RESULTS: Found 50 candidates from vector search
+2026-04-10 11:47:52 - app.services.vector_service - INFO - 🔄 RERANKING: Starting reranking of 50 candidates
+2026-04-10 11:47:52 - app.services.vector_service - INFO - Applying reranking to 50 candidates
+2026-04-10 11:47:52 - app.services.reranking - INFO - Starting reranking for 50 candidates with query: 'purpose and importance of the balance sheet in fin...'
+2026-04-10 11:47:52 - app.services.reranking - INFO - Computing reranking scores for 50 pairs...
+2026-04-10 11:47:52 - app.services.vector_service - INFO - Qdrant vector search took 0.080 seconds
+2026-04-10 11:47:52 - app.services.vector_service - INFO - Vector search found 50 results for query: 'How to interpret balance sheet figures for managem...' (total: 0.293s)
+2026-04-10 11:47:52 - app.services.vector_service - INFO - 📊 INITIAL RESULTS: Found 50 candidates from vector search
+2026-04-10 11:47:52 - app.services.vector_service - INFO - 🔄 RERANKING: Starting reranking of 50 candidates
+2026-04-10 11:47:52 - app.services.vector_service - INFO - Applying reranking to 50 candidates
+2026-04-10 11:47:52 - app.services.reranking - INFO - Starting reranking for 50 candidates with query: 'How to interpret balance sheet figures for managem...'
+2026-04-10 11:47:52 - app.services.reranking - INFO - Computing reranking scores for 50 pairs...
+2026-04-10 11:47:52 - app.services.vector_service - INFO - Qdrant vector search took 0.081 seconds
+2026-04-10 11:47:52 - app.services.vector_service - INFO - Vector search found 50 results for query: 'key components and structure of a balance sheet fo...' (total: 6.161s)
+2026-04-10 11:47:52 - app.services.vector_service - INFO - 📊 INITIAL RESULTS: Found 50 candidates from vector search
+2026-04-10 11:47:52 - app.services.vector_service - INFO - 🔄 RERANKING: Starting reranking of 50 candidates
+2026-04-10 11:47:52 - app.services.vector_service - INFO - Applying reranking to 50 candidates
+2026-04-10 11:47:52 - app.services.reranking - INFO - Starting reranking for 50 candidates with query: 'key components and structure of a balance sheet fo...'
+2026-04-10 11:47:52 - app.services.reranking - INFO - Computing reranking scores for 50 pairs...
+2026-04-10 11:47:59 - app.services.reranking - INFO - Reranking computation took 7.231 seconds
+2026-04-10 11:47:59 - app.services.reranking - INFO - Reranking completed in 7.231 seconds. Returned 20 results from 50 candidates
+2026-04-10 11:47:59 - app.services.reranking - INFO - Rank improvements: #19→#1, #9→#2, #20→#3
+2026-04-10 11:47:59 - app.services.vector_service - INFO - ✅ RERANKING COMPLETE: Returned 20 final results (took 7.231s)
+2026-04-10 11:47:59 - app.services.vector_service - INFO - 📤 FINAL OUTPUT: Returning 20 reranked results to LLM
+2026-04-10 11:47:59 - app.services.retrieval - INFO - Semantic search completed in 9.22 seconds
+2026-04-10 11:47:59 - app.services.retrieval - INFO - Starting table search for document 0ff962b8-30a4-4fdf-920d-d050f894f17d with query: 'How to interpret balance sheet figures for management decision-making...'
+2026-04-10 11:48:00 - app.services.vector_service - INFO - 🔍 VECTOR SEARCH: Retrieving 50 candidates for reranking (rerank_top_k=50, limit=20)
+2026-04-10 11:48:01 - app.services.vector_service - INFO - Created payload indexes for collection: iris_tables_yash.bohra@irisbusiness.com (including section_title, data_category, store, and is_priority indexes)
+2026-04-10 11:48:01 - app.services.reranking - INFO - Reranking computation took 8.886 seconds
+2026-04-10 11:48:01 - app.services.reranking - INFO - Reranking completed in 8.886 seconds. Returned 20 results from 50 candidates
+2026-04-10 11:48:01 - app.services.reranking - INFO - Rank improvements: #42→#1, #18→#2, #50→#3
+2026-04-10 11:48:01 - app.services.vector_service - INFO - ✅ RERANKING COMPLETE: Returned 20 final results (took 8.886s)
+2026-04-10 11:48:01 - app.services.vector_service - INFO - 📤 FINAL OUTPUT: Returning 20 reranked results to LLM
+2026-04-10 11:48:01 - app.services.retrieval - INFO - Semantic search completed in 13.53 seconds
+2026-04-10 11:48:01 - app.services.retrieval - INFO - Starting table search for document 0ff962b8-30a4-4fdf-920d-d050f894f17d with query: 'purpose and importance of the balance sheet in financial management...'
+2026-04-10 11:48:01 - app.services.vector_service - INFO - 🔍 VECTOR SEARCH: Retrieving 50 candidates for reranking (rerank_top_k=50, limit=20)
+2026-04-10 11:48:02 - app.services.vector_service - INFO - Created payload indexes for collection: iris_tables_yash.bohra@irisbusiness.com (including section_title, data_category, store, and is_priority indexes)
+2026-04-10 11:48:02 - app.services.reranking - INFO - Reranking computation took 10.266 seconds
+2026-04-10 11:48:02 - app.services.reranking - INFO - Reranking completed in 10.267 seconds. Returned 20 results from 50 candidates
+2026-04-10 11:48:02 - app.services.reranking - INFO - Rank improvements: #43→#1, #25→#2, #7→#3
+2026-04-10 11:48:02 - app.services.vector_service - INFO - ✅ RERANKING COMPLETE: Returned 20 final results (took 10.267s)
+2026-04-10 11:48:02 - app.services.vector_service - INFO - 📤 FINAL OUTPUT: Returning 20 reranked results to LLM
+2026-04-10 11:48:02 - app.services.retrieval - INFO - Semantic search completed in 18.18 seconds
+2026-04-10 11:48:02 - app.services.retrieval - INFO - Starting table search for document 0ff962b8-30a4-4fdf-920d-d050f894f17d with query: 'key components and structure of a balance sheet for management reporting...'
+2026-04-10 11:48:03 - app.services.vector_service - INFO - 🔍 VECTOR SEARCH: Retrieving 50 candidates for reranking (rerank_top_k=50, limit=20)
+2026-04-10 11:48:04 - app.services.vector_service - INFO - Created payload indexes for collection: iris_tables_yash.bohra@irisbusiness.com (including section_title, data_category, store, and is_priority indexes)
+2026-04-10 11:48:04 - app.services.vector_service - INFO - Qdrant vector search took 0.077 seconds
+2026-04-10 11:48:04 - app.services.vector_service - INFO - Vector search found 0 results for query: 'How to interpret balance sheet figures for managem...' (total: 3.224s)
+2026-04-10 11:48:04 - app.services.vector_service - INFO - 📊 INITIAL RESULTS: Found 0 candidates from vector search
+2026-04-10 11:48:04 - app.services.vector_service - INFO - ⚠️ SKIPPING RERANKING: Insufficient candidates (0 < 3)
+2026-04-10 11:48:04 - app.services.vector_service - INFO - Skipping reranking: insufficient candidates (0)
+2026-04-10 11:48:04 - app.services.vector_service - INFO - 📤 FINAL OUTPUT: Returning 0 results to LLM
+2026-04-10 11:48:04 - app.services.retrieval - INFO - No table search results found for query: 'How to interpret balance sheet figures for management decision-making'
+2026-04-10 11:48:04 - app.services.chatbot - INFO - Executed combined_search in iteration 1, call 1: Found 20 sections and 0 tables
+2026-04-10 11:48:11 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 23660, Output: 372, Total: 24032, Cost: $0.050296
+2026-04-10 11:48:11 - app.services.chatbot - INFO - Evaluate and respond response: {"continue":"no","remove_old_context_fully":"no","feedback":"","final_answer":"To interpret balance sheet figures for management decision-making, management should focus on several key aspects:\n\n1. **Liquidity Analysis**: Assess current assets versus current liabilities to gauge the company’s ability to meet short-term obligations. Ratios like the current ratio and quick ratio provide insights into liquidity.\n\n2. **Solvency/Financial Stability**: Examine the proportion of equity versus debt (leverage) to understand long-term financial health. The debt-to-equity ratio and interest coverage ratio are important for risk assessment.\n\n3. **Asset Management**: Analyze how efficiently assets are being utilized to generate revenue. Review metrics such as asset turnover ratios, working capital, and the composition of assets (e.g., level of receivables, inventory, and cash).\n\n4. **Capital Structure and Equity**: Evaluate changes in equity, retained earnings, and reserves to understand dividend policy impacts, reinvestment capacity, and financial flexibility.\n\n5. **Risk Identification**: Use the balance sheet to identify concentrations of risk (e.g., high receivables, significant borrowings, or pending liabilities), which can affect future performance and decision-making.\n\n6. **Going Concern and Viability**: Periodic review of balance sheet figures, in context with financial ratios, helps management determine if the company can meet its liabilities as they fall due and continue as a going concern.\n\n7. **Strategic Planning and Resource Allocation**: Balance sheet analysis supports decisions regarding investments, capital expenditures, financing, and cost management by highlighting areas of strength and concern.\n\nEffective management utilizes these balance sheet insights in conjunction with risk management processes, scenario planning, and regular review procedures to support informed, strategic decision-making."}
+2026-04-10 11:48:11 - app.services.chatbot - INFO - Evaluate and respond result: continue=no, remove_old_context_fully=no
+2026-04-10 11:48:11 - app.services.chatbot - INFO - Iteration loop terminated after 1 iterations (evaluation: no)
+2026-04-10 11:48:11 - app.services.token_tracker - INFO - Token usage saved to processed_docs/0ff962b8-30a4-4fdf-920d-d050f894f17d/token_usage.json
+2026-04-10 11:48:11 - app.services.chatbot - INFO - Extracted metadata for 17 unique sources
+2026-04-10 11:48:11 - app.services.vector_service - INFO - Qdrant vector search took 0.234 seconds
+2026-04-10 11:48:11 - app.services.vector_service - INFO - Vector search found 4 results for query: 'purpose and importance of the balance sheet in fin...' (total: 8.636s)
+2026-04-10 11:48:11 - app.services.vector_service - INFO - 📊 INITIAL RESULTS: Found 4 candidates from vector search
+2026-04-10 11:48:11 - app.services.vector_service - INFO - 🔄 RERANKING: Starting reranking of 4 candidates
+2026-04-10 11:48:11 - app.services.vector_service - INFO - Applying reranking to 4 candidates
+2026-04-10 11:48:11 - app.services.reranking - INFO - Starting reranking for 4 candidates with query: 'purpose and importance of the balance sheet in fin...'
+2026-04-10 11:48:11 - app.services.reranking - INFO - Computing reranking scores for 4 pairs...
+2026-04-10 11:48:11 - app.services.vector_service - INFO - Qdrant vector search took 0.079 seconds
+2026-04-10 11:48:11 - app.services.vector_service - INFO - Vector search found 0 results for query: 'key components and structure of a balance sheet fo...' (total: 7.183s)
+2026-04-10 11:48:11 - app.services.vector_service - INFO - 📊 INITIAL RESULTS: Found 0 candidates from vector search
+2026-04-10 11:48:11 - app.services.vector_service - INFO - ⚠️ SKIPPING RERANKING: Insufficient candidates (0 < 3)
+2026-04-10 11:48:11 - app.services.vector_service - INFO - Skipping reranking: insufficient candidates (0)
+2026-04-10 11:48:11 - app.services.vector_service - INFO - 📤 FINAL OUTPUT: Returning 0 results to LLM
+2026-04-10 11:48:11 - app.services.retrieval - INFO - No table search results found for query: 'key components and structure of a balance sheet for management reporting'
+2026-04-10 11:48:11 - app.services.chatbot - INFO - Executed combined_search in iteration 1, call 1: Found 20 sections and 0 tables
+2026-04-10 11:48:18 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 23872, Output: 349, Total: 24221, Cost: $0.050536
+2026-04-10 11:48:18 - app.services.chatbot - INFO - Evaluate and respond response: {"continue":"no","remove_old_context_fully":"no","feedback":"","final_answer":"The key components and structure of a consolidated balance sheet for management reporting include the following sections:\n\nASSETS:\n1. Non-current assets:\n   - Property, plant and equipment\n   - Capital work-in-progress\n   - Right-of-use assets\n   - Goodwill (if applicable for consolidated/group)\n   - Intangible assets\n   - Intangible assets under development\n   - Financial assets (Investments, Other financial assets)\n   - Deferred tax assets (net)\n   - Non-current tax assets (net)\n   - Other non-current assets\n2. Current assets:\n   - Financial assets (Investments, Trade receivables - Billed, Unbilled, Cash and cash equivalents, Bank balances other than cash, Other financial assets)\n   - Loans\n   - Other current assets\n\nEQUITY AND LIABILITIES:\n1. Equity:\n   - Equity share capital\n   - Other equity (such as retained earnings, reserves, OCI balances, etc.)\n2. Liabilities:\n   a. Non-current liabilities:\n      - Financial liabilities (Borrowings, Lease liabilities, Other financial liabilities)\n      - Provisions\n      - Other non-current liabilities\n   b. Current liabilities:\n      - Financial liabilities (Borrowings, Lease liabilities, Trade payables, Other financial liabilities)\n      - Provisions\n      - Other current liabilities\n\nThe balance sheet presents total assets and total equity & liabilities, which should match to ensure the balance sheet balances. This format complies with Ind AS and Companies Act requirements for consolidated/group financial statements."}
+2026-04-10 11:48:18 - app.services.chatbot - INFO - Evaluate and respond result: continue=no, remove_old_context_fully=no
+2026-04-10 11:48:18 - app.services.chatbot - INFO - Iteration loop terminated after 1 iterations (evaluation: no)
+2026-04-10 11:48:18 - app.services.token_tracker - INFO - Token usage saved to processed_docs/0ff962b8-30a4-4fdf-920d-d050f894f17d/token_usage.json
+2026-04-10 11:48:18 - app.services.chatbot - INFO - Extracted metadata for 17 unique sources
+2026-04-10 11:48:18 - app.services.reranking - INFO - Reranking computation took 6.800 seconds
+2026-04-10 11:48:18 - app.services.reranking - INFO - Reranking completed in 6.800 seconds. Returned 4 results from 4 candidates
+2026-04-10 11:48:18 - app.services.reranking - INFO - Rank improvements: #2→#1, #1→#2, #4→#3
+2026-04-10 11:48:18 - app.services.vector_service - INFO - ✅ RERANKING COMPLETE: Returned 4 final results (took 6.800s)
+2026-04-10 11:48:18 - app.services.vector_service - INFO - 📤 FINAL OUTPUT: Returning 4 reranked results to LLM
+2026-04-10 11:48:18 - app.services.retrieval - INFO - Table search completed in 16.98 seconds
+2026-04-10 11:48:18 - app.services.chatbot - INFO - Executed combined_search in iteration 1, call 1: Found 20 sections and 4 tables
+2026-04-10 11:48:24 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 30796, Output: 264, Total: 31060, Cost: $0.063704
+2026-04-10 11:48:24 - app.services.chatbot - INFO - Evaluate and respond response: {"continue":"no","remove_old_context_fully":"no","feedback":"","final_answer":"The balance sheet is a crucial financial statement in financial management because it provides a snapshot of an organization’s financial position at a specific point in time. Its purpose and importance include:\n\n1. Presenting the company’s assets, liabilities, and equity, helping stakeholders understand what the company owns and owes.\n2. Displaying solvency and liquidity, supporting decisions related to the company’s ability to meet its obligations as they fall due (as noted in the auditor’s emphasis regarding liability management and solvency assessments—see, for example, Page 125).\n3. Supporting compliance and transparency, as it must agree with the company’s books and comply with relevant accounting standards and legal requirements (referenced on Pages 111, 119).\n4. Enabling investors, creditors, and management to assess financial health, structure, and risk exposure, informing future business decisions and strategic planning.\n5. Assisting in safeguarding assets through proper internal controls over recording and reporting (as per discussions of internal controls with reference to financial statements—see Pages 116, 129).\n\nIn summary, the balance sheet is essential for evaluating the financial soundness, operational sustainability, and overall risk profile of an organization."}
+2026-04-10 11:48:24 - app.services.chatbot - INFO - Evaluate and respond result: continue=no, remove_old_context_fully=no
+2026-04-10 11:48:24 - app.services.chatbot - INFO - Iteration loop terminated after 1 iterations (evaluation: no)
+2026-04-10 11:48:24 - app.services.token_tracker - INFO - Token usage saved to processed_docs/0ff962b8-30a4-4fdf-920d-d050f894f17d/token_usage.json
+2026-04-10 11:48:24 - app.services.chatbot - INFO - Extracted metadata for 19 unique sources
+2026-04-10 11:48:26 - app.services.content_generation - INFO - Content generation completed successfully in 45.66s
+2026-04-10 11:48:26 - app.services.content_generation - INFO - Total tokens used: 156060 input, 2505 output
+2026-04-10 11:48:26 - app.services.content_generation - INFO - Total cost: $0.376945
+2026-04-10 11:48:26 - app.services.content_generation - INFO - Content saved to: /app/results/content-generation/96329a0d-4c90-4fa2-a04b-b29c5bfe557a_20260410_114826_content.md
+2026-04-10 11:48:26 - app.services.content_generation - INFO - Response saved to: /app/results/content-generation/96329a0d-4c90-4fa2-a04b-b29c5bfe557a_20260410_114826_response.json
+2026-04-10 11:48:26 - app.services.content_generation - INFO - ✅ Results saved successfully:
+2026-04-10 11:48:26 - app.services.content_generation - INFO -    📄 Content: /app/results/content-generation/96329a0d-4c90-4fa2-a04b-b29c5bfe557a_20260410_114826_content.md
+2026-04-10 11:48:26 - app.services.content_generation - INFO -    📊 Response: /app/results/content-generation/96329a0d-4c90-4fa2-a04b-b29c5bfe557a_20260410_114826_response.json
+2026-04-10 11:48:26 - app.routers.content_generation - INFO - Content generation completed for document 0ff962b8-30a4-4fdf-920d-d050f894f17d in 45.66s
+2026-04-10 11:48:26 - app.routers.content_generation - INFO - Generated 3 queries and consulted 3 sources
+2026-04-10 11:48:26 - app.routers.content_generation - INFO - Input tokens: 156060, Output tokens: 2505, Total cost: $0.376945
+2026-04-10 11:48:27 - root - INFO - Response: 200 user_id=yash.bohra@irisbusiness.com processing_time=46.6178s
+2026-04-10 12:01:28 - root - INFO - Request: POST http://iriscopilot.irisbusiness.com/api/v1/query/document user_id=yash.bohra@irisbusiness.com
+2026-04-10 12:01:28 - app.routers.query - INFO - Received query request for document 0ff962b8-30a4-4fdf-920d-d050f894f17d, conversation_id: 96329a0d-4c90-4fa2-a04b-b29c5bfe557a, enable_reranking: None
+2026-04-10 12:01:28 - app.routers.query - INFO - Using provided conversation_id: 96329a0d-4c90-4fa2-a04b-b29c5bfe557a
+2026-04-10 12:01:28 - app.services.database - INFO - No conversation history found for document 0ff962b8-30a4-4fdf-920d-d050f894f17d, conversation 96329a0d-4c90-4fa2-a04b-b29c5bfe557a
+2026-04-10 12:01:28 - app.core.auth - INFO - ✅ Azure credentials: USING ENVIRONMENT VARIABLES (.env)
+2026-04-10 12:01:28 - app.services.chatbot - INFO - Processing query for document 0ff962b8-30a4-4fdf-920d-d050f894f17d: What is YoY revenue trend
+2026-04-10 12:01:28 - app.services.token_tracker - INFO - Token tracking initialized for document: 0ff962b8-30a4-4fdf-920d-d050f894f17d
+2026-04-10 12:01:28 - app.services.chatbot - INFO - Starting new conversation - adding system prompt
+2026-04-10 12:01:28 - app.services.chatbot - INFO - LLM iteration 1
+2026-04-10 12:01:30 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 1469, Output: 43, Total: 1512, Cost: $0.003282
+2026-04-10 12:01:30 - app.services.chatbot - INFO - LLM response (iteration 1): None
+2026-04-10 12:01:30 - app.services.chatbot - INFO - LLM requested 1 function calls
+2026-04-10 12:01:30 - app.services.chatbot - INFO - Function call arguments: {'query': 'Year-over-year revenue trend', 'chunk_types': ['table_chunk', 'semantic_chunk'], 'data_category': 'consolidated', 'retrieve_priority_tables': True}
+2026-04-10 12:01:30 - app.services.chatbot - INFO - Executing function: combined_search with args: {'query': 'Year-over-year revenue trend', 'chunk_types': ['table_chunk', 'semantic_chunk'], 'data_category': 'consolidated', 'retrieve_priority_tables': True}
+2026-04-10 12:01:30 - app.services.retrieval - INFO - Starting semantic search for document 0ff962b8-30a4-4fdf-920d-d050f894f17d with query: 'Year-over-year revenue trend...'
+2026-04-10 12:01:30 - app.services.vector_service - INFO - 🔍 VECTOR SEARCH: Retrieving 50 candidates for reranking (rerank_top_k=50, limit=20)
+2026-04-10 12:01:31 - app.services.vector_service - INFO - Created payload indexes for collection: iris_doc_yash.bohra@irisbusiness.com (including section_title, data_category, store, and is_priority indexes)
+2026-04-10 12:01:31 - app.services.vector_service - INFO - Qdrant vector search took 0.168 seconds
+2026-04-10 12:01:31 - app.services.vector_service - INFO - Vector search found 50 results for query: 'Year-over-year revenue trend...' (total: 0.194s)
+2026-04-10 12:01:31 - app.services.vector_service - INFO - 📊 INITIAL RESULTS: Found 50 candidates from vector search
+2026-04-10 12:01:31 - app.services.vector_service - INFO - 🔄 RERANKING: Starting reranking of 50 candidates
+2026-04-10 12:01:31 - app.services.vector_service - INFO - Applying reranking to 50 candidates
+2026-04-10 12:01:31 - app.services.reranking - INFO - Starting reranking for 50 candidates with query: 'Year-over-year revenue trend...'
+2026-04-10 12:01:31 - app.services.reranking - INFO - Computing reranking scores for 50 pairs...
+2026-04-10 12:01:34 - app.services.reranking - INFO - Reranking computation took 2.999 seconds
+2026-04-10 12:01:34 - app.services.reranking - INFO - Reranking completed in 3.000 seconds. Returned 20 results from 50 candidates
+2026-04-10 12:01:34 - app.services.reranking - INFO - Rank improvements: #12→#1, #18→#2, #10→#3
+2026-04-10 12:01:34 - app.services.vector_service - INFO - ✅ RERANKING COMPLETE: Returned 20 final results (took 3.000s)
+2026-04-10 12:01:34 - app.services.vector_service - INFO - 📤 FINAL OUTPUT: Returning 20 reranked results to LLM
+2026-04-10 12:01:34 - app.services.retrieval - INFO - Semantic search completed in 4.79 seconds
+2026-04-10 12:01:34 - app.services.retrieval - INFO - Starting table search for document 0ff962b8-30a4-4fdf-920d-d050f894f17d with query: 'Year-over-year revenue trend...'
+2026-04-10 12:01:35 - app.services.vector_service - INFO - 🔍 VECTOR SEARCH: Retrieving 50 candidates for reranking (rerank_top_k=50, limit=20)
+2026-04-10 12:01:36 - app.services.vector_service - INFO - Created payload indexes for collection: iris_tables_yash.bohra@irisbusiness.com (including section_title, data_category, store, and is_priority indexes)
+2026-04-10 12:01:36 - app.services.vector_service - INFO - Qdrant vector search took 0.071 seconds
+2026-04-10 12:01:36 - app.services.vector_service - INFO - Vector search found 0 results for query: 'Year-over-year revenue trend...' (total: 0.095s)
+2026-04-10 12:01:36 - app.services.vector_service - INFO - 📊 INITIAL RESULTS: Found 0 candidates from vector search
+2026-04-10 12:01:36 - app.services.vector_service - INFO - ⚠️ SKIPPING RERANKING: Insufficient candidates (0 < 3)
+2026-04-10 12:01:36 - app.services.vector_service - INFO - Skipping reranking: insufficient candidates (0)
+2026-04-10 12:01:36 - app.services.vector_service - INFO - 📤 FINAL OUTPUT: Returning 0 results to LLM
+2026-04-10 12:01:36 - app.services.retrieval - INFO - No table search results found for query: 'Year-over-year revenue trend'
+2026-04-10 12:01:36 - app.services.chatbot - INFO - Executed combined_search in iteration 1, call 1: Found 20 sections and 0 tables
+2026-04-10 12:01:39 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 23825, Output: 80, Total: 23905, Cost: $0.048290
+2026-04-10 12:01:39 - app.services.chatbot - INFO - Evaluate and respond response: {"continue":"no","remove_old_context_fully":"no","feedback":"","final_answer":"The consolidated revenue for the year ended 31 March 2025 was Rs. 765,210.68 lakhs, up from Rs. 592,786.10 lakhs in the previous year. This represents a year-over-year (YoY) revenue growth of approximately 29%."}
+2026-04-10 12:01:39 - app.services.chatbot - INFO - Evaluate and respond result: continue=no, remove_old_context_fully=no
+2026-04-10 12:01:39 - app.services.chatbot - INFO - Iteration loop terminated after 1 iterations (evaluation: no)
+2026-04-10 12:01:39 - app.services.token_tracker - INFO - Token usage saved to processed_docs/0ff962b8-30a4-4fdf-920d-d050f894f17d/token_usage.json
+2026-04-10 12:01:39 - app.services.chatbot - INFO - Extracted metadata for 15 unique sources
+2026-04-10 12:01:39 - app.services.context_manager - INFO - Context management: No cleanup needed (875/128000 tokens, 0.7%)
+2026-04-10 12:01:39 - app.services.database - INFO - Saved conversation history for document 0ff962b8-30a4-4fdf-920d-d050f894f17d, conversation 96329a0d-4c90-4fa2-a04b-b29c5bfe557a
+2026-04-10 12:01:39 - app.services.conversation_persistence - INFO - Saved new conversation with system prompt and 3 messages
+2026-04-10 12:01:39 - app.routers.query - INFO - Query processed successfully for document 0ff962b8-30a4-4fdf-920d-d050f894f17d in 11.15s - Input tokens: 25294, Output tokens: 123, Total cost: $0.051572
+2026-04-10 12:01:39 - root - INFO - Response: 200 user_id=yash.bohra@irisbusiness.com processing_time=11.1558s
+2026-04-10 12:51:33 - root - INFO - Request: POST http://iriscopilot.irisbusiness.com/api/v1/query/document user_id=yash.bohra@irisbusiness.com
+2026-04-10 12:51:33 - app.routers.query - INFO - Received query request for document 0ff962b8-30a4-4fdf-920d-d050f894f17d, conversation_id: 96329a0d-4c90-4fa2-a04b-b29c5bfe557a, enable_reranking: None
+2026-04-10 12:51:33 - app.routers.query - INFO - Using provided conversation_id: 96329a0d-4c90-4fa2-a04b-b29c5bfe557a
+2026-04-10 12:51:34 - app.services.database - INFO - Retrieved conversation history for document 0ff962b8-30a4-4fdf-920d-d050f894f17d, conversation 96329a0d-4c90-4fa2-a04b-b29c5bfe557a
+2026-04-10 12:51:34 - app.routers.query - INFO - Retrieved 3 messages from conversation history
+2026-04-10 12:51:34 - app.routers.query - INFO - Retrieved stored system prompt for conversation 96329a0d-4c90-4fa2-a04b-b29c5bfe557a
+2026-04-10 12:51:34 - app.core.auth - INFO - ✅ Azure credentials: USING ENVIRONMENT VARIABLES (.env)
+2026-04-10 12:51:34 - app.services.chatbot - INFO - Processing query for document 0ff962b8-30a4-4fdf-920d-d050f894f17d: What is YoY revenue trend
+2026-04-10 12:51:34 - app.services.token_tracker - INFO - Token tracking initialized for document: 0ff962b8-30a4-4fdf-920d-d050f894f17d
+2026-04-10 12:51:34 - app.services.chatbot - INFO - Using existing conversation history with 3 messages
+2026-04-10 12:51:34 - app.services.context_manager - INFO - Context management: No cleanup needed (875/128000 tokens, 0.7%)
+2026-04-10 12:51:34 - app.services.chatbot - INFO - LLM iteration 1
+2026-04-10 12:51:35 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 1572, Output: 50, Total: 1622, Cost: $0.003544
+2026-04-10 12:51:35 - app.services.chatbot - INFO - LLM response (iteration 1): None
+2026-04-10 12:51:35 - app.services.chatbot - INFO - LLM requested 1 function calls
+2026-04-10 12:51:35 - app.services.chatbot - INFO - Function call arguments: {'query': 'year-over-year (YoY) revenue trend, total revenue for current and prior year, percentage growth or decline', 'data_category': 'consolidated', 'retrieve_priority_tables': True}
+2026-04-10 12:51:35 - app.services.chatbot - INFO - Executing function: combined_search with args: {'query': 'year-over-year (YoY) revenue trend, total revenue for current and prior year, percentage growth or decline', 'data_category': 'consolidated', 'retrieve_priority_tables': True}
+2026-04-10 12:51:35 - app.services.retrieval - INFO - Starting semantic search for document 0ff962b8-30a4-4fdf-920d-d050f894f17d with query: 'year-over-year (YoY) revenue trend, total revenue for current and prior year, percentage growth or d...'
+2026-04-10 12:51:35 - app.services.retrieval - INFO - No chunk_types specified, searching all chunk types
+2026-04-10 12:51:35 - app.services.vector_service - INFO - 🔍 VECTOR SEARCH: Retrieving 50 candidates for reranking (rerank_top_k=50, limit=20)
+2026-04-10 12:51:37 - app.services.vector_service - INFO - Created payload indexes for collection: iris_doc_yash.bohra@irisbusiness.com (including section_title, data_category, store, and is_priority indexes)
+2026-04-10 12:51:38 - app.services.vector_service - INFO - Qdrant vector search took 0.151 seconds
+2026-04-10 12:51:38 - app.services.vector_service - INFO - Vector search found 50 results for query: 'year-over-year (YoY) revenue trend, total revenue ...' (total: 0.667s)
+2026-04-10 12:51:38 - app.services.vector_service - INFO - 📊 INITIAL RESULTS: Found 50 candidates from vector search
+2026-04-10 12:51:38 - app.services.vector_service - INFO - 🔄 RERANKING: Starting reranking of 50 candidates
+2026-04-10 12:51:38 - app.services.vector_service - INFO - Applying reranking to 50 candidates
+2026-04-10 12:51:38 - app.services.reranking - INFO - Starting reranking for 50 candidates with query: 'year-over-year (YoY) revenue trend, total revenue ...'
+2026-04-10 12:51:38 - app.services.reranking - INFO - Computing reranking scores for 50 pairs...
+2026-04-10 12:51:41 - app.services.reranking - INFO - Reranking computation took 3.046 seconds
+2026-04-10 12:51:41 - app.services.reranking - INFO - Reranking completed in 3.046 seconds. Returned 20 results from 50 candidates
+2026-04-10 12:51:41 - app.services.reranking - INFO - Rank improvements: #5→#1, #31→#2, #1→#3
+2026-04-10 12:51:41 - app.services.vector_service - INFO - ✅ RERANKING COMPLETE: Returned 20 final results (took 3.046s)
+2026-04-10 12:51:41 - app.services.vector_service - INFO - 📤 FINAL OUTPUT: Returning 20 reranked results to LLM
+2026-04-10 12:51:41 - app.services.retrieval - INFO - Semantic search completed in 5.43 seconds
+2026-04-10 12:51:41 - app.services.retrieval - INFO - Starting table search for document 0ff962b8-30a4-4fdf-920d-d050f894f17d with query: 'year-over-year (YoY) revenue trend, total revenue for current and prior year, percentage growth or d...'
+2026-04-10 12:51:41 - app.services.vector_service - INFO - 🔍 VECTOR SEARCH: Retrieving 50 candidates for reranking (rerank_top_k=50, limit=20)
+2026-04-10 12:51:42 - app.services.vector_service - INFO - Created payload indexes for collection: iris_tables_yash.bohra@irisbusiness.com (including section_title, data_category, store, and is_priority indexes)
+2026-04-10 12:51:42 - app.services.vector_service - INFO - Qdrant vector search took 0.077 seconds
+2026-04-10 12:51:42 - app.services.vector_service - INFO - Vector search found 0 results for query: 'year-over-year (YoY) revenue trend, total revenue ...' (total: 0.106s)
+2026-04-10 12:51:42 - app.services.vector_service - INFO - 📊 INITIAL RESULTS: Found 0 candidates from vector search
+2026-04-10 12:51:42 - app.services.vector_service - INFO - ⚠️ SKIPPING RERANKING: Insufficient candidates (0 < 3)
+2026-04-10 12:51:42 - app.services.vector_service - INFO - Skipping reranking: insufficient candidates (0)
+2026-04-10 12:51:42 - app.services.vector_service - INFO - 📤 FINAL OUTPUT: Returning 0 results to LLM
+2026-04-10 12:51:42 - app.services.retrieval - INFO - No table search results found for query: 'year-over-year (YoY) revenue trend, total revenue for current and prior year, percentage growth or decline'
+2026-04-10 12:51:42 - app.services.chatbot - INFO - Executed combined_search in iteration 1, call 1: Found 20 sections and 0 tables
+2026-04-10 12:51:46 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 15647, Output: 83, Total: 15730, Cost: $0.031958
+2026-04-10 12:51:46 - app.services.chatbot - INFO - Evaluate and respond response: {"continue":"no","remove_old_context_fully":"no","feedback":"","final_answer":"The year-over-year (YoY) revenue trend shows that consolidated revenue increased from Rs. 592,786.10 lakhs for the year ended March 2024 to Rs. 765,210.68 lakhs for the year ended March 2025, representing a growth of approximately 29%."}
+2026-04-10 12:51:46 - app.services.chatbot - INFO - Evaluate and respond result: continue=no, remove_old_context_fully=no
+2026-04-10 12:51:46 - app.services.chatbot - INFO - Iteration loop terminated after 1 iterations (evaluation: no)
+2026-04-10 12:51:46 - app.services.token_tracker - INFO - Token usage saved to processed_docs/0ff962b8-30a4-4fdf-920d-d050f894f17d/token_usage.json
+2026-04-10 12:51:46 - app.services.chatbot - INFO - Extracted metadata for 15 unique sources
+2026-04-10 12:51:46 - app.services.context_manager - INFO - Context management: No cleanup needed (980/128000 tokens, 0.8%)
+2026-04-10 12:51:46 - app.services.database - INFO - Saved conversation history for document 0ff962b8-30a4-4fdf-920d-d050f894f17d, conversation 96329a0d-4c90-4fa2-a04b-b29c5bfe557a
+2026-04-10 12:51:46 - app.services.conversation_persistence - INFO - Updated existing conversation with 5 total messages
+2026-04-10 12:51:46 - app.routers.query - INFO - Query processed successfully for document 0ff962b8-30a4-4fdf-920d-d050f894f17d in 13.04s - Input tokens: 17219, Output tokens: 133, Total cost: $0.035502
+2026-04-10 12:51:46 - root - INFO - Response: 200 user_id=yash.bohra@irisbusiness.com processing_time=13.0501s
+2026-04-10 23:44:38 - root - INFO - Request: GET http://4.242.57.122/redoc user_id=n/a
+2026-04-10 23:44:38 - root - INFO - Response: 200 user_id=n/a processing_time=0.0008s

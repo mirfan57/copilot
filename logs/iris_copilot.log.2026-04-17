@@ -1,0 +1,58 @@
+2026-04-17 18:04:29 - root - INFO - Request: GET http://4.242.57.122/openapi.json user_id=n/a
+2026-04-17 18:04:29 - root - INFO - Response: 200 user_id=n/a processing_time=0.1753s
+2026-04-17 18:04:30 - root - INFO - Request: GET http://4.242.57.122/openapi.json user_id=n/a
+2026-04-17 18:04:30 - root - INFO - Response: 200 user_id=n/a processing_time=0.0015s
+2026-04-17 18:04:30 - root - INFO - Request: GET http://4.242.57.122/openapi.json user_id=n/a
+2026-04-17 18:04:30 - root - INFO - Response: 200 user_id=n/a processing_time=0.0014s
+2026-04-17 18:04:31 - root - INFO - Request: GET http://4.242.57.122/openapi.json?v=1 user_id=n/a
+2026-04-17 18:04:31 - root - INFO - Response: 200 user_id=n/a processing_time=0.0048s
+2026-04-17 18:04:31 - root - INFO - Request: GET http://4.242.57.122/openapi.json  user_id=n/a
+2026-04-17 18:04:31 - root - INFO - Response: 404 user_id=n/a processing_time=0.0009s
+2026-04-17 18:04:31 - root - INFO - Request: GET http://4.242.57.122/docs user_id=n/a
+2026-04-17 18:04:31 - root - INFO - Response: 200 user_id=n/a processing_time=0.0009s
+2026-04-17 18:04:32 - root - INFO - Request: GET http://4.242.57.122/docs user_id=n/a
+2026-04-17 18:04:32 - root - INFO - Response: 200 user_id=n/a processing_time=0.0009s
+2026-04-17 18:04:32 - root - INFO - Request: GET http://4.242.57.122/openapi.json.txt user_id=n/a
+2026-04-17 18:04:32 - root - INFO - Response: 404 user_id=n/a processing_time=0.0007s
+2026-04-17 18:04:32 - root - INFO - Request: GET http://4.242.57.122/docs user_id=n/a
+2026-04-17 18:04:32 - root - INFO - Response: 200 user_id=n/a processing_time=0.0009s
+2026-04-17 18:04:32 - root - INFO - Request: GET http://4.242.57.122/openapi.json~ user_id=n/a
+2026-04-17 18:04:32 - root - INFO - Response: 404 user_id=n/a processing_time=0.0010s
+2026-04-17 18:04:32 - root - INFO - Request: GET http://4.242.57.122/docs?v=1 user_id=n/a
+2026-04-17 18:04:32 - root - INFO - Response: 200 user_id=n/a processing_time=0.0009s
+2026-04-17 18:04:32 - root - INFO - Request: GET http://4.242.57.122/redoc user_id=n/a
+2026-04-17 18:04:32 - root - INFO - Response: 200 user_id=n/a processing_time=0.0008s
+2026-04-17 18:04:33 - root - INFO - Request: GET http://4.242.57.122/redoc user_id=n/a
+2026-04-17 18:04:33 - root - INFO - Response: 200 user_id=n/a processing_time=0.0009s
+2026-04-17 18:04:33 - root - INFO - Request: GET http://4.242.57.122/docs  user_id=n/a
+2026-04-17 18:04:33 - app.core.auth - INFO - No X-User-Id provided for GET /docs ; user_id will be None
+2026-04-17 18:04:33 - app.core.auth - WARNING - API key missing for GET /docs  user_id=None
+2026-04-17 18:04:33 - root - INFO - Response: 401 user_id=n/a processing_time=0.0011s
+2026-04-17 18:04:33 - root - INFO - Request: GET http://4.242.57.122/redoc user_id=n/a
+2026-04-17 18:04:33 - root - INFO - Response: 200 user_id=n/a processing_time=0.0009s
+2026-04-17 18:04:33 - root - INFO - Request: GET http://4.242.57.122/redoc?v=1 user_id=n/a
+2026-04-17 18:04:33 - root - INFO - Response: 200 user_id=n/a processing_time=0.0011s
+2026-04-17 18:04:33 - root - INFO - Request: GET http://4.242.57.122/docs.txt user_id=n/a
+2026-04-17 18:04:33 - app.core.auth - INFO - No X-User-Id provided for GET /docs.txt; user_id will be None
+2026-04-17 18:04:33 - app.core.auth - WARNING - API key missing for GET /docs.txt user_id=None
+2026-04-17 18:04:33 - root - INFO - Response: 401 user_id=n/a processing_time=0.0010s
+2026-04-17 18:04:34 - root - INFO - Request: GET http://4.242.57.122/redoc  user_id=n/a
+2026-04-17 18:04:34 - app.core.auth - INFO - No X-User-Id provided for GET /redoc ; user_id will be None
+2026-04-17 18:04:34 - app.core.auth - WARNING - API key missing for GET /redoc  user_id=None
+2026-04-17 18:04:34 - root - INFO - Response: 401 user_id=n/a processing_time=0.0010s
+2026-04-17 18:04:34 - root - INFO - Request: GET http://4.242.57.122/docs~ user_id=n/a
+2026-04-17 18:04:34 - app.core.auth - INFO - No X-User-Id provided for GET /docs~; user_id will be None
+2026-04-17 18:04:34 - app.core.auth - WARNING - API key missing for GET /docs~ user_id=None
+2026-04-17 18:04:34 - root - INFO - Response: 401 user_id=n/a processing_time=0.0010s
+2026-04-17 18:04:34 - root - INFO - Request: GET http://4.242.57.122/redoc.txt user_id=n/a
+2026-04-17 18:04:34 - app.core.auth - INFO - No X-User-Id provided for GET /redoc.txt; user_id will be None
+2026-04-17 18:04:34 - app.core.auth - WARNING - API key missing for GET /redoc.txt user_id=None
+2026-04-17 18:04:34 - root - INFO - Response: 401 user_id=n/a processing_time=0.0010s
+2026-04-17 18:04:35 - root - INFO - Request: GET http://4.242.57.122/redoc~ user_id=n/a
+2026-04-17 18:04:35 - app.core.auth - INFO - No X-User-Id provided for GET /redoc~; user_id will be None
+2026-04-17 18:04:35 - app.core.auth - WARNING - API key missing for GET /redoc~ user_id=None
+2026-04-17 18:04:35 - root - INFO - Response: 401 user_id=n/a processing_time=0.0011s
+2026-04-17 18:04:46 - root - INFO - Request: GET http://4.242.57.122//openapi.json user_id=n/a
+2026-04-17 18:04:46 - app.core.auth - INFO - No X-User-Id provided for GET //openapi.json; user_id will be None
+2026-04-17 18:04:46 - app.core.auth - WARNING - API key missing for GET //openapi.json user_id=None
+2026-04-17 18:04:46 - root - INFO - Response: 401 user_id=n/a processing_time=0.0010s

@@ -1,0 +1,61 @@
+2026-03-31 07:57:25 - root - INFO - Request: GET http://4.242.57.122/docs/.env user_id=n/a
+2026-03-31 07:57:25 - root - INFO - Response: 404 user_id=n/a processing_time=0.0017s
+2026-03-31 08:45:08 - root - INFO - Request: POST http://iriscopilot.irisbusiness.com/api/v1/query/document user_id=medha.ganti@irisbusiness.com
+2026-03-31 08:45:08 - app.routers.query - INFO - Received query request for document 0f8765e8-06de-4721-a5e2-b798da51fcb5, conversation_id: None, enable_reranking: None
+2026-03-31 08:45:08 - app.routers.query - INFO - Generated new conversation_id: ab7674a1-0ae7-46a1-8b4c-24e47fd3f237
+2026-03-31 08:45:09 - app.services.database - INFO - No conversation history found for document 0f8765e8-06de-4721-a5e2-b798da51fcb5, conversation ab7674a1-0ae7-46a1-8b4c-24e47fd3f237
+2026-03-31 08:45:09 - app.core.auth - INFO - ✅ Azure credentials: USING ENVIRONMENT VARIABLES (.env)
+2026-03-31 08:45:09 - app.services.chatbot - INFO - Processing query for document 0f8765e8-06de-4721-a5e2-b798da51fcb5: his year marks the 25th annual report we're publishing. what is the total shareholder return for the last 25 years?
+2026-03-31 08:45:09 - app.services.token_tracker - INFO - Token tracking initialized for document: 0f8765e8-06de-4721-a5e2-b798da51fcb5
+2026-03-31 08:45:09 - app.services.chatbot - INFO - Starting new conversation - adding system prompt
+2026-03-31 08:45:09 - app.services.chatbot - INFO - LLM iteration 1
+2026-03-31 08:45:10 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 3814, Output: 37, Total: 3851, Cost: $0.007924
+2026-03-31 08:45:10 - app.services.chatbot - INFO - LLM response (iteration 1): None
+2026-03-31 08:45:10 - app.services.chatbot - INFO - LLM requested 1 function calls
+2026-03-31 08:45:10 - app.services.chatbot - INFO - Function call arguments: {'query': 'total shareholder return for the last 25 years', 'data_category': 'consolidated', 'retrieve_priority_tables': False}
+2026-03-31 08:45:10 - app.services.chatbot - INFO - Executing function: combined_search with args: {'query': 'total shareholder return for the last 25 years', 'data_category': 'consolidated', 'retrieve_priority_tables': False}
+2026-03-31 08:45:10 - app.services.retrieval - INFO - Starting semantic search for document 0f8765e8-06de-4721-a5e2-b798da51fcb5 with query: 'total shareholder return for the last 25 years...'
+2026-03-31 08:45:10 - app.services.retrieval - INFO - No chunk_types specified, searching all chunk types
+2026-03-31 08:45:10 - app.services.vector_service - INFO - 🔍 VECTOR SEARCH: Retrieving 50 candidates for reranking (rerank_top_k=50, limit=20)
+2026-03-31 08:45:12 - app.services.vector_service - INFO - Created payload indexes for collection: iris_doc_medha.ganti@irisbusiness.com (including section_title, data_category, store, and is_priority indexes)
+2026-03-31 08:45:13 - app.services.vector_service - INFO - Qdrant vector search took 0.157 seconds
+2026-03-31 08:45:13 - app.services.vector_service - INFO - Vector search found 50 results for query: 'total shareholder return for the last 25 years...' (total: 0.672s)
+2026-03-31 08:45:13 - app.services.vector_service - INFO - 📊 INITIAL RESULTS: Found 50 candidates from vector search
+2026-03-31 08:45:13 - app.services.vector_service - INFO - 🔄 RERANKING: Starting reranking of 50 candidates
+2026-03-31 08:45:13 - app.services.vector_service - INFO - Applying reranking to 50 candidates
+2026-03-31 08:45:13 - app.services.reranking - INFO - Starting reranking for 50 candidates with query: 'total shareholder return for the last 25 years...'
+2026-03-31 08:45:13 - app.services.reranking - INFO - Computing reranking scores for 50 pairs...
+2026-03-31 08:45:16 - app.services.reranking - INFO - Reranking computation took 2.914 seconds
+2026-03-31 08:45:16 - app.services.reranking - INFO - Reranking completed in 2.914 seconds. Returned 20 results from 50 candidates
+2026-03-31 08:45:16 - app.services.reranking - INFO - Rank improvements: #6→#1, #18→#2, #10→#3
+2026-03-31 08:45:16 - app.services.vector_service - INFO - ✅ RERANKING COMPLETE: Returned 20 final results (took 2.914s)
+2026-03-31 08:45:16 - app.services.vector_service - INFO - 📤 FINAL OUTPUT: Returning 20 reranked results to LLM
+2026-03-31 08:45:16 - app.services.retrieval - INFO - Semantic search completed in 5.36 seconds
+2026-03-31 08:45:16 - app.services.retrieval - INFO - Starting table search for document 0f8765e8-06de-4721-a5e2-b798da51fcb5 with query: 'total shareholder return for the last 25 years...'
+2026-03-31 08:45:16 - app.services.vector_service - INFO - 🔍 VECTOR SEARCH: Retrieving 50 candidates for reranking (rerank_top_k=50, limit=20)
+2026-03-31 08:45:17 - app.services.vector_service - INFO - Created payload indexes for collection: iris_tables_medha.ganti@irisbusiness.com (including section_title, data_category, store, and is_priority indexes)
+2026-03-31 08:45:17 - app.services.vector_service - INFO - Qdrant vector search took 0.153 seconds
+2026-03-31 08:45:17 - app.services.vector_service - INFO - Vector search found 50 results for query: 'total shareholder return for the last 25 years...' (total: 0.178s)
+2026-03-31 08:45:17 - app.services.vector_service - INFO - 📊 INITIAL RESULTS: Found 50 candidates from vector search
+2026-03-31 08:45:17 - app.services.vector_service - INFO - 🔄 RERANKING: Starting reranking of 50 candidates
+2026-03-31 08:45:17 - app.services.vector_service - INFO - Applying reranking to 50 candidates
+2026-03-31 08:45:17 - app.services.reranking - INFO - Starting reranking for 50 candidates with query: 'total shareholder return for the last 25 years...'
+2026-03-31 08:45:17 - app.services.reranking - INFO - Computing reranking scores for 50 pairs...
+2026-03-31 08:45:20 - app.services.reranking - INFO - Reranking computation took 2.407 seconds
+2026-03-31 08:45:20 - app.services.reranking - INFO - Reranking completed in 2.407 seconds. Returned 20 results from 50 candidates
+2026-03-31 08:45:20 - app.services.reranking - INFO - Rank improvements: #15→#2, #46→#3
+2026-03-31 08:45:20 - app.services.vector_service - INFO - ✅ RERANKING COMPLETE: Returned 20 final results (took 2.407s)
+2026-03-31 08:45:20 - app.services.vector_service - INFO - 📤 FINAL OUTPUT: Returning 20 reranked results to LLM
+2026-03-31 08:45:20 - app.services.retrieval - INFO - Table search completed in 4.19 seconds
+2026-03-31 08:45:20 - app.services.chatbot - INFO - Executed combined_search in iteration 1, call 1: Found 20 sections and 20 tables
+2026-03-31 08:45:23 - app.services.token_tracker - INFO - Token usage tracked: gpt-4.1 - Input: 57086, Output: 77, Total: 57163, Cost: $0.114788
+2026-03-31 08:45:23 - app.services.chatbot - INFO - Evaluate and respond response: {"continue":"no","remove_old_context_fully":"no","feedback":"","final_answer":"The total shareholder return (TSR) for the last 25 years is 20.6% compound annual growth rate (CAGR). This represents best-in-class TSR as noted in the annual report, and includes dividends paid for 89 consecutive quarters as of March 2025."}
+2026-03-31 08:45:23 - app.services.chatbot - INFO - Evaluate and respond result: continue=no, remove_old_context_fully=no
+2026-03-31 08:45:23 - app.services.chatbot - INFO - Iteration loop terminated after 1 iterations (evaluation: no)
+2026-03-31 08:45:23 - app.services.token_tracker - INFO - Token usage saved to processed_docs/0f8765e8-06de-4721-a5e2-b798da51fcb5/token_usage.json
+2026-03-31 08:45:23 - app.services.chatbot - INFO - Extracted metadata for 35 unique sources
+2026-03-31 08:45:23 - app.services.context_manager - INFO - Context management: No cleanup needed (894/128000 tokens, 0.7%)
+2026-03-31 08:45:23 - app.services.database - INFO - Saved conversation history for document 0f8765e8-06de-4721-a5e2-b798da51fcb5, conversation ab7674a1-0ae7-46a1-8b4c-24e47fd3f237
+2026-03-31 08:45:23 - app.services.conversation_persistence - INFO - Saved new conversation with system prompt and 3 messages
+2026-03-31 08:45:23 - app.routers.query - INFO - Query processed successfully for document 0f8765e8-06de-4721-a5e2-b798da51fcb5 in 14.82s - Input tokens: 60900, Output tokens: 114, Total cost: $0.122712
+2026-03-31 08:45:23 - root - INFO - Response: 200 user_id=medha.ganti@irisbusiness.com processing_time=14.8268s

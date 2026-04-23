@@ -1,0 +1,6 @@
+2026-04-07 12:00:55 - app.services.document_processor - ERROR - ❌ Critical error processing batch 15: Error code: 429 - {'error': {'message': 'Too Many Requests', 'type': 'too_many_requests', 'param': None, 'code': 'too_many_requests'}}
+2026-04-07 12:00:55 - app.services.document_processor - ERROR - ❌ Critical error processing batch 11: Error code: 429 - {'error': {'message': 'Too Many Requests', 'type': 'too_many_requests', 'param': None, 'code': 'too_many_requests'}}
+2026-04-07 12:00:55 - app.services.document_processor - ERROR - ❌ Critical error processing batch 30: Error code: 429 - {'error': {'message': 'Too Many Requests', 'type': 'too_many_requests', 'param': None, 'code': 'too_many_requests'}}
+2026-04-07 12:00:55 - app.services.document_processor - ERROR - ❌ Critical error processing batch 25: Error code: 429 - {'error': {'message': 'Too Many Requests', 'type': 'too_many_requests', 'param': None, 'code': 'too_many_requests'}}
+2026-04-07 12:00:55 - app.services.document_processor - ERROR - ❌ Critical error processing batch 13: Error code: 429 - {'error': {'message': 'Too Many Requests', 'type': 'too_many_requests', 'param': None, 'code': 'too_many_requests'}}
+2026-04-07 13:21:31 - app.services.reranking - ERROR - Error during reranking: 
